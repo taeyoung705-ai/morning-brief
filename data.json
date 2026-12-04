@@ -1,60 +1,27 @@
 {
-  "generated_at": "2026-12-03T23:46:26.686675+00:00",
+  "generated_at": "2026-12-04T12:57:40.755075+00:00",
   "interests": "- 국제 정세를 파악할 수 있는 해외 뉴스\n- 공신력 있는 해외 매체의 분석/해설 영상\n- 혁신적인 사업, 새로운 기술 아이디어\n- 실제 혁신 기업의 케이스 스터디\n- 글로벌 테크 트렌드\n- 해외 스타트업의 기술혁신 트렌드\n- 국내 스타트업 기업 트렌드",
   "sections": {
     "world": [
       {
         "category": "world",
         "kind": "article",
-        "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-        "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-        "source": "The Guardian World",
-        "published": "2026-12-03T23:31:49+00:00",
-        "summary": "Justice delivers blow to country’s largest supermarket chain, finding it contravened consumer law Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector.Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Austr",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
-        "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+        "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+        "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
         "source": "NYT World",
-        "published": "2026-12-03T23:31:14+00:00",
-        "summary": "A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.",
+        "published": "2026-12-04T12:50:51+00:00",
+        "summary": "The authorities said that the situation was under control.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-        "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "2026-12-03T23:15:32+00:00",
-        "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "US Muslim groups report bomb threat against mosques in North Carolina",
-        "url": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-03T23:10:25+00:00",
-        "summary": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
-        "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-03T23:06:42+00:00",
-        "summary": "UNESCO&#039;s decision is a symbolic victory for Algeria in its long-running cultural tug-of-war with regional rival Morocco.",
+        "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
+        "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+        "source": "NYT World",
+        "published": "2026-12-04T12:50:15+00:00",
+        "summary": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
         "thumbnail": "",
         "extras": {}
       },
@@ -64,7 +31,7 @@
         "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "2026-12-03T23:02:31+00:00",
+        "published": "2026-12-04T12:41:08+00:00",
         "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
         "thumbnail": "",
         "extras": {}
@@ -72,22 +39,55 @@
       {
         "category": "world",
         "kind": "article",
-        "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
-        "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-03T22:45:20+00:00",
-        "summary": "Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner.",
+        "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+        "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+        "source": "NYT World",
+        "published": "2026-12-04T12:38:51+00:00",
+        "summary": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "2026-12-03T22:21:29+00:00",
-        "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+        "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+        "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-04T12:38:40+00:00",
+        "summary": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+        "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+        "source": "The Guardian World",
+        "published": "2026-12-04T12:28:42+00:00",
+        "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid UkraineBack to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot again in the next hour as they will be holding a press conference in Paris.We will bring you that when it happens. Continue r",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-04T12:27:00+00:00",
+        "summary": "The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
+        "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
+        "source": "NYT World",
+        "published": "2026-12-04T12:21:51+00:00",
+        "summary": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
         "thumbnail": "",
         "extras": {}
       }
@@ -96,88 +96,88 @@
       {
         "category": "tech",
         "kind": "article",
-        "title": "Silicon Valley, is this your king?",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-        "source": "The Verge",
-        "published": "2026-12-03T23:15:00+00:00",
-        "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Jensen Huang Bombs in the Senate",
-        "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-        "source": "Hacker News Front",
-        "published": "2026-12-03T23:09:47+00:00",
-        "summary": "Article URL: https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031\nComments URL: https://news.ycombinator.com/item?id=50753804\nPoints: 40\n# Comments: 33",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Rumors of the encryption AI apocalypse keep coming",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-        "source": "The Verge",
-        "published": "2026-12-03T22:59:14+00:00",
-        "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors [&#8230;]",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "The NSA's six steps to prepare for post-quantum cryptography",
-        "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+        "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+        "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
         "source": "Ars Technica",
-        "published": "2026-12-03T22:46:16+00:00",
-        "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+        "published": "2026-12-04T12:00:10+00:00",
+        "summary": "Help yourself to prizes by helping us raise money for good causes.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-        "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-        "source": "TechCrunch",
-        "published": "2026-12-03T22:46:02+00:00",
-        "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+        "title": "Reframing reality",
+        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+        "source": "The Verge",
+        "published": "2026-12-04T12:00:00+00:00",
+        "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-        "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-        "source": "Ars Technica",
-        "published": "2026-12-03T22:27:30+00:00",
-        "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+        "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+        "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+        "source": "Wired",
+        "published": "2026-12-04T12:00:00+00:00",
+        "summary": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Video-rate wavefront capture and replay: toward holographic telepresence",
-        "url": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
-        "source": "Hacker News Front",
-        "published": "2026-12-03T22:22:58+00:00",
-        "summary": "Article URL: https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001\nComments URL: https://news.ycombinator.com/item?id=50753330\nPoints: 7\n# Comments: 2",
+        "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
+        "url": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
+        "source": "Wired",
+        "published": "2026-12-04T11:36:00+00:00",
+        "summary": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-        "source": "TechCrunch",
-        "published": "2026-12-03T22:22:38+00:00",
-        "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "title": "Googlebooks now let you remap Caps Lock",
+        "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+        "source": "The Verge",
+        "published": "2026-12-04T11:02:49+00:00",
+        "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the [&#8230;]",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "AI Kids Toys Are Close to Extinction This Christmas",
+        "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+        "source": "Wired",
+        "published": "2026-12-04T11:00:00+00:00",
+        "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "CMF Speaker S and Speaker M Review: Pint-Sized Fun",
+        "url": "https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
+        "source": "Wired",
+        "published": "2026-12-04T11:00:00+00:00",
+        "summary": "Nothing’s offshoot brand brings some much-needed color and customization to the sea of same-looking portable Bluetooth speakers.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+        "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+        "source": "Wired",
+        "published": "2026-12-04T10:30:00+00:00",
+        "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
         "thumbnail": "",
         "extras": {}
       }
@@ -186,93 +186,138 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "“AI 에이전트 고객 서비스의 목표는 응대 아닌 신뢰”",
-        "url": "https://byline.network/2026/12/3-497/",
+        "title": "[단독] 쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축",
+        "url": "https://byline.network/2026/12/04_29218283/",
         "source": "ByLine Network",
-        "published": "2026-12-03T23:12:14+00:00",
-        "summary": "“고객 서비스 업계는 오랫동안 고객을 상담원에게 연결하고, 가능한 한 빨리 통화를 끝내거나 다른 곳으로 돌리는 데 집중했다. 이는 좋은 고객 서비스를 제공하는 방법도, 기업에 도움이 되는 방법도 아니다. 고객서비스는 이제 AI를 활용해 더 나은 고객 경험을 훨씬 더 낮은 비용으로 제공할 수 있게 됐다.” -파스칼 드마이오 AWS 아마존 커넥트 커스터머 부사장 겸 총괄",
+        "published": "2026-12-04T09:51:28+00:00",
+        "summary": "쿠팡이 내년 10월부터 직매입 상품의 대금 지급기한을 기존 최대 60일에서 35일로 단축한다. 대규모유통업법 개정에 따른 조치다. 이와 함께 협력사와 매월 공급가 등을 협의하도록 계약 조항을 정비하고, 협의 과정에 자동화 시스템을 도입한다.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "AI에 맞춰 클라우드의 모든 것을 재설계하는 AWS",
-        "url": "https://byline.network/2026/12/3-496/",
+        "title": "서브컬처에 꽂힌 게임사들…AGF 2026 역대 최대 개막",
+        "url": "https://byline.network/2026/12/4-513/",
         "source": "ByLine Network",
-        "published": "2026-12-03T23:11:31+00:00",
-        "summary": "AWS는 AI 에이전트 시대에 맞춰 클라우드 인프라 전반을 재설계하고 있다. 데이터센터 건설에 소프트웨어 엔지니어링 방법론을 적용해 인프라 공급 속도를 높였다. 자체 AI 반도체와 AI 모델의 공동 설계로 연산 성능과 비용 효율을 개선했다. 데이터센터 네트워크와 스토리지의 기본 아키텍처도 바꿨다. AI 에이전트의 행동을 통제하고 소프트웨어 공급망을 보호하는 보안 기술도 강화했다.",
+        "published": "2026-12-04T09:17:18+00:00",
+        "summary": "국내 최대 서브컬처 축제 ‘AGF 2026’이 열린 일산 킨텍스는 평일 오전부터 관람객으로 북적였다. 제1전시장 외부는 물론 내부까지 입장을 기다리는 사람들로 가득했다. 오전 10시 입장이 시작되자 인파가 전시장으로 몰려들었다. 신작을 체험하려는 팬들로 인해 주요 게임사 부스 주변은 발 디딜 틈 없이 붐볐다.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "온갖 제조업 다 가진 한국, 피지컬 AI 성과 내려면",
-        "url": "https://byline.network/2026/12/3-495/",
+        "title": "정원엔시스, 김태권 대표 선임…AI·로봇 사업 강화",
+        "url": "https://byline.network/2026/12/zungwon-2/",
         "source": "ByLine Network",
-        "published": "2026-12-03T18:27:55+00:00",
-        "summary": "피지컬 AI는 다음 시대의 전세계 AI 트렌드를 한국에서 주도할 수 있는 분야로 주목된다. 실제로 많은 한국의 피지컬 AI 스타트업이 나타나 전세계적으로 주목받는 기술을 선보이고 있다. 지금까지 기술의 가능성을 보여주는 단계에서 선두권을 형성했던 한국 스타트업은 이제 실질적인 경제적 가치를 증명해야 하는 단계로 접어들고 있다. 실제 산업 현장에서 인간에 필적하는 생산성과 안정성, 비용 경쟁력을 입증해야 하는 것이다.",
+        "published": "2026-12-04T09:09:39+00:00",
+        "summary": "정원엔시스가 김태권 이사회 의장을 대표이사로 선임했다고 4일 밝혔다. 정원엔시스는 김 대표 취임을 계기로 인공지능(AI)과 로봇 중심의 성장 전략을 강화할 방침이다.\n\n이에 따라 정원엔시스는 각자 대표 체제로 운영된다. 김 대표는 AI 인프라·솔루션, 피지컬 AI 등 신규 사업과 전사 전략기획을 총괄한다. 한덕희 대표는 서버·스토리지 등 IT 인프라와 시스템 통합(SI), 유지보수 사업을 맡아 안정적인 실적 성장에 주력한다.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "“AI로 영화 만든다고, 스필버그가 많아지는 건 아니다”",
-        "url": "https://byline.network/2026/12/3-494/",
+        "title": "AI 비용이 몇 배로 늘었는데…CJ대한통운 “AI 더 쓰겠다”",
+        "url": "https://byline.network/2026/12/03_cjlogistics-2/",
         "source": "ByLine Network",
-        "published": "2026-12-03T16:57:20+00:00",
-        "summary": "“15개 영화학교를 찾아가 졸업 작품을 본 뒤 생성형 AI가 더 많은 스티븐 스필버그를 만들어냈는지 물어보라. 답은 아니다. 그런 사람들은 여전히 희소하며 이전보다 훨씬 더 가치 있는 존재가 된다. 그들은 더욱 두드러진 존재가 될 것이다. 우리가 고민해야 할 것은 그런 재능을 가진 사람들에게 무엇을 제공해야 그들의 꿈이 전 세계 사람들에게 울림을 줄 수 있느냐는 것이다.” - 조셉 카우치 오텔리아 공동창업자 겸 최고기술책임자(CTO)",
+        "published": "2026-12-04T09:00:01+00:00",
+        "summary": "물류기업의 수익성을 개선하는 방법은 크게 두 가지입니다. 물류 서비스를 제공하고 받는 돈을 늘리거나, 서비스를 제공하는 데 드는 비용을 줄이는 것이지요. 그런데 인건비와 유류비는 계속 오르는 반면 이를 서비스 가격에 반영하기는 쉽지 않습니다. CJ대한통운의 주요 사업 중 하나인 택배도 마찬가지입니다.\n\n이런 상황에서 CJ대한통운의 AI 비용은 계획보다 크게 불어났습니다. 내년에도 올해와 같거나 더 많은 돈을 쓸 것으로 보고 있는데요. 그래도 구 담당은 비용보다 효과가 더 크다고 판단합니다. 업무에 필요한 IT 시스템을 빠르게 개발해 쓸 수 있게 됐고, 사무·지원 업무에 필요한 자원도 크게 줄었다는 겁니다.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "AWS는 왜 오피스 소프트웨어를 만드는가",
-        "url": "https://byline.network/2026/12/3-493/",
-        "source": "ByLine Network",
-        "published": "2026-12-03T16:31:58+00:00",
-        "summary": "“지금까지 우리가 사용해 온 생산성 도구들은 오래 전에 만들어졌다. 데스크톱에서 사용하기 위해 만들어졌고, 이후 클라우드로 이동했으며, 협업 기능이 추가됐다. 그리고 이제 AI 시대에 도달했다. 우리의 질문은 이것이다. AI 시대에 기존 도구들이 과연 적합한가? 우리가 네이티브 문서, 스프레드시트, 프레젠테이션 도구를 만든 이유다.” -호세 쿠나칼 존 아마존웹서비스(AWS) 퀵 제품 디렉터",
+        "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds",
+        "url": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
+        "source": "Sifted (EU startups)",
+        "published": "2026-12-04T08:45:57+00:00",
+        "summary": "",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "2+1 행사인데 왜 하나만 살까, AI에게 묻는 편의점 MD",
-        "url": "https://byline.network/2026/12/03_ax/",
+        "title": "[기자의 눈] 이재명 정부도 ‘타다 금지법’의 길을 가려 하나",
+        "url": "https://byline.network/2026/12/1204-7/",
         "source": "ByLine Network",
-        "published": "2026-12-03T14:13:40+00:00",
-        "summary": "편의점에서 두유 행사를 기획하는 상품기획자(MD)는 어떤 고민을 할까요? 1+1과 2+1 중 어떤 행사를 진행하는 게 좋을지, 오피스 상권에서 잘 팔리는지 아니면 아파트 앞에서 잘 팔리는지 고객이 평소 두유를 몇개씩 사고 얼마나 편의점을 자주 찾아 두유를 사는지 등 따져볼 게 많습니다.\n\nMD 입장에서는 꼬리에 꼬리를 물며 답을 찾아야 하지만, 데이터 분석가에게 모든 걸 분석해달라 부탁하기는 쉽지 않습니다.",
+        "published": "2026-12-04T08:07:43+00:00",
+        "summary": "디지털자산거래소의 공정성을 담보해야 한다는 데 이견을 제기할 사람은 많지 않을 것이다. 거래소는 투자자의 자산과 거래를 관리하는 플랫폼인 만큼 운영 과정에서 이해상충이나 불공정 행위가 발생하지 않도록 제도적 장치를 갖춰야 한다. 문제는 그 방법이다. 금융당국이 추진하는 디지털자산거래소 대주주 지분 제한은 과연 공정성을 확보하기 위한 적절한 수단일까.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "두나무-네이버파이낸셜, 합병 무산될까…김형년 부회장 사임",
-        "url": "https://byline.network/2026/12/1203-7/",
+        "title": "싸이터 “선박 60척, 600만달러 규모 넘는 보안 사업 수주…운항선 관리 확대”",
+        "url": "https://byline.network/2026/12/4-511/",
         "source": "ByLine Network",
-        "published": "2026-12-03T14:02:39+00:00",
-        "summary": "두나무와 네이버파이낸셜의 기업결합이 무산될 가능성에 관심이 쏠리고 있다. 김형년 두나무 부회장이 공정거래위원회의 기업결합 심사 지연과 금융당국의 대주주 지분 제한 등을 이유로 경영진에서 물러나겠다고 밝히면서다. 대주주 지분 제한이 양사의 기존 지배구조뿐 아니라 두나무 창업자들의 경영 참여에도 영향을 미칠 수 있다는 점에서 합병 추진 과정에 새로운 변수가 될 전망이다.",
+        "published": "2026-12-04T06:09:16+00:00",
+        "summary": "국내 선박 사이버보안 전문기업 싸이터(대표 조용현)가 신조선 인도 전 보안 검증에 이어 운항 중인 선박의 보안 관리로 사업을 확대한다. 싸이터는 2일 서울 글래드 여의도에서 ‘2026 싸이터 연말 라운드테이블 &#038; 2027 해양 사이버보안 전망’을 열고 올해 사업 성과와 내년 사업 계획을 공유했다. 조선소의 보안 검증 수요에 대응하면서 선사와 기자재 업체로 사업을 넓히고, 해외 판매망을 확보하는 것이 핵심이다. 내년 수출 목표는 500만달러(약 65억 9000만원)로 제시했다.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "에버퓨어 “AI 데이터센터, 규모보다 전력 효율이 중요”",
-        "url": "https://byline.network/2026/12/1203-10/",
-        "source": "ByLine Network",
-        "published": "2026-12-03T12:23:17+00:00",
-        "summary": "에버퓨어는 AI 전력 수요 증가로 데이터센터 구축 기준이 규모 중심에서 전력 효율 중심으로 바뀔 것으로 전망했다. 전력 확보가 어려워지면서 데이터센터가 수도권에서 지방으로 분산되고, 수도권은 추론, 지방은 학습 중심으로 운영되는 구조가 형성될 것으로 내다봤다. 특히 기업들이 전력 1와트당 AI 결과물 생성량을 나타내는 ‘와트당 토큰 수’를 새로운 효율성 평가 지표로 도입할 것으로 예상했다.",
+        "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
+        "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+        "source": "Sifted (EU startups)",
+        "published": "2026-12-04T05:00:46+00:00",
+        "summary": "",
         "thumbnail": "",
         "extras": {}
       }
     ],
     "videos": [
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "기업이 돈을 번다고 내 주식이 오를 것이라는 순진한 생각",
+        "url": "https://www.youtube.com/watch?v=AHBvh11v4-o",
+        "source": "슈카월드",
+        "published": "2026-12-04T11:16:39+00:00",
+        "summary": "0:00 반토막 난 과창판 중국 주식 지수\n4:17 중국 주식 시장이 높게 올랐던 이유\n17:59 분노에 찬 중국 주식 투자자들의 신조어들\n23:43 국가는 성장하는데 왜 증시가 이 모양이냐?",
+        "thumbnail": "https://i2.ytimg.com/vi/AHBvh11v4-o/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "AHBvh11v4-o",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Israel’s (Likely) New Government Explained",
+        "url": "https://www.youtube.com/watch?v=sZ2OlO329cQ",
+        "source": "TLDR News Global",
+        "published": "2026-12-04T10:00:24+00:00",
+        "summary": "Check out Assembly Required: https://toolong.news/products/assembly-required \n\nOrder Too Long: Winter 2026: https://toolong.news/TL010\n\nMore than a month after Israelis headed to the polls, the country finally seems to be edging closer to forming a new government. We explain what’s been happening in",
+        "thumbnail": "https://i4.ytimg.com/vi/sZ2OlO329cQ/hqdefault.jpg",
+        "extras": {
+          "theme": "news",
+          "videoId": "sZ2OlO329cQ",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "엔비디아 TOP 10 결선 무대에 선 대구 스타트업, 그 원동력은?",
+        "url": "https://www.youtube.com/shorts/31iw0tl2UAc",
+        "source": "EO 이오",
+        "published": "2026-12-04T00:57:32+00:00",
+        "summary": "대구의 작은 로봇 스타트업 윔(WIM).\n철학과 출신 전우진 대표는 엔비디아 인셉션 그랜드 챌린지 결선 20팀에 오른 뒤, 싱가포르에서 무작정 기업들을 찾아다녔습니다.\n\"나가세요\"라는 말을 들어도, 경비가 막아서도 멈추지 않았습니다.\n\n쟁쟁한 팀들 사이, 과연 윔은 최종 TOP 10에 들 수 있을까요?\n결과는 풀영상에서 확인하세요.\n\n🌎 EO 글로벌 채널 구독하기 \n👉🏻👉🏻 https://bit.ly/3S0Pacc\n\n👽 eo PLANET 뉴스레터 구독하기\n👉🏻👉🏻 https://bit.ly/3cIKLuL",
+        "thumbnail": "https://i4.ytimg.com/vi/31iw0tl2UAc/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "31iw0tl2UAc",
+          "via": "rss"
+        }
+      },
       {
         "category": "videos",
         "kind": "video",
@@ -300,21 +345,6 @@
         "extras": {
           "theme": "kr",
           "videoId": "ggKCEx-cOrA",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "분양시장은 뜨거운데, 내 집 마련은 언제쯤 될까",
-        "url": "https://www.youtube.com/watch?v=6VvMoTf9Evc",
-        "source": "슈카월드",
-        "published": "2026-12-03T10:01:26+00:00",
-        "summary": "0:00 주택 공급, 언제 되는건가요\n4:20 핫한 3기 신도시\n10:34 청약통장은 왜 만든 것인가?\n17:19 3040의 청약통장 해지 사유\n26:02 청약통장 혜택 강화에 나선 정부\n\n*본 영상은 주택도시보증공사의 지원을 받아 제작되었습니다.\n\n청약통장, 생각보다 다양한 혜택이 있습니다.\n최근 달라진 청약통장 제도와 주요 혜택을 정리했습니다.\n\n■ 주택청약종합저축\n- 최대 연 3.1% 금리\n- 연간 최대 120만원 소득공제\n- 디딤돌대출 최대 0.5%p 우대금리\n- 급전이 필요한 경우 청약통장 담보대출 활용 가능\n\n■ 청약예금",
-        "thumbnail": "https://i3.ytimg.com/vi/6VvMoTf9Evc/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "6VvMoTf9Evc",
           "via": "rss"
         }
       },
@@ -390,36 +420,6 @@
         "extras": {
           "theme": "news",
           "videoId": "NNYsfD4xyVg",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "로보택시 전쟁의 셈법",
-        "url": "https://www.youtube.com/watch?v=oXaDD7G1NVI",
-        "source": "티타임즈TV",
-        "published": "2026-12-02T09:00:36+00:00",
-        "summary": "테슬라가 핸들도, 페달도 없는 사이버캡을 일반 소비자들에게 팔기 시작했습니다. 자율주행 요금제를 구독하지 않으면 움직이지조차 않는 차를 판매하는 건, 로보택시 시대의 개막을 알리는 신호라는 분석이 나옵니다. 실험 단계였던 로보택시가 이제 하나의 서비스로 올라섰다는 거죠. \n\n이에 로보택시 최강자의 자리를 두고 플레이어들의 셈법이 복잡해지기 시작했습니다. 자율주행 차량이 있는 웨이모는 승객 데이터를 모으기 위해 우버와의 독점 계약을 끝내고 자체 앱을 만들었고, 반대로 승객 데이터만 있는 우버는 웨이모와 결별한 뒤 차량을 확보하기 시작",
-        "thumbnail": "https://i4.ytimg.com/vi/oXaDD7G1NVI/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "oXaDD7G1NVI",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "AI 돌리고 성과 챙기려면 기억할 2가지",
-        "url": "https://www.youtube.com/shorts/AuQ0eQiovBU",
-        "source": "EO 이오",
-        "published": "2026-12-02T06:17:43+00:00",
-        "summary": "AI한테 일 맡기니까 편하긴 한데…\n\"내가 AI 쓰는 만큼 더 벌고 있을까?\" 고민되신 적 있으신가요?\n\n모두가 AI로 일하는 시대,\n2021년부터 AI 에이전트를 만들어온 인핸스 이승현 대표는\n앞으로 성과를 챙기려면 딱 2가지가 중요해진다고 말합니다.\n\n\"에이전트를 써서 좋아요가 아니라,\n인풋 대비 아웃풋이 더 좋았다를 증명해야 합니다\"\n\n삼성전자, LG, 롯데, 포스코가 실제 업무를 맡긴 인핸스,\nAI 에이전트 시대를 이끄는 이승현 대표의 인사이트는\n12월 15일 BOLD에서 이어집니다!\n\n👉 BOLD 신청은 BOLD 채널 프로",
-        "thumbnail": "https://i2.ytimg.com/vi/AuQ0eQiovBU/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "AuQ0eQiovBU",
           "via": "rss"
         }
       }
