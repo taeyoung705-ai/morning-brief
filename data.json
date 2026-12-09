@@ -1,93 +1,93 @@
 {
-  "generated_at": "2026-12-08T09:50:32.796986+00:00",
+  "generated_at": "2026-12-09T09:40:30.464893+00:00",
   "interests": "- 국제 정세를 파악할 수 있는 해외 뉴스\n- 공신력 있는 해외 매체의 분석/해설 영상\n- 혁신적인 사업, 새로운 기술 아이디어\n- 실제 혁신 기업의 케이스 스터디\n- 글로벌 테크 트렌드\n- 해외 스타트업의 기술혁신 트렌드\n- 국내 스타트업 기업 트렌드",
   "sections": {
     "world": [
       {
         "category": "world",
         "kind": "article",
-        "title": "Live Updates: Far-Right Party Loses First Vote to Run Part of Germany",
+        "title": "Manchester City financial rule breaches: The 10 most interesting findings",
+        "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-city-financial-breaches-scandal-top-10-interesting-findings?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-09T09:31:37+00:00",
+        "summary": "Man City were found guilty on all but one of 115 charges of breaching the Premier League’s financial rules.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Novak Djokovic won’t break all-time tennis Grand Slam record: Rafael Nadal",
+        "url": "https://www.aljazeera.com/sports/2026/12/9/novak-djokovic-wont-break-all-time-tennis-grand-slam-record-rafael-nadal?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-09T09:23:38+00:00",
+        "summary": "&#039;He&#039;s taken care of his body at the highest level but he has been a privileged guy,&#039; Nadal said of his longtime rival.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+        "url": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-09T09:23:10+00:00",
+        "summary": "Hezbollah has shut down the capital in its latest show of force against the political leadership.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+        "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+        "source": "The Guardian World",
+        "published": "2026-12-09T09:17:28+00:00",
+        "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administrationMeanwhile, Latvia’s State Security Service (VDD) said it is seeking criminal prosecution against ⁠two Latvian citizens ​for espionage ‌on ‌behalf of Russia, Reuters reported.The two, a ‌man and a woman, have been in detention since June on suspicion of unlawful ‌collection of information about Latvi",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
+        "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-09T09:15:54+00:00",
+        "summary": "Araghchi in Baghdad seeks to push back against US pressure on Iraq over border trade and armed groups.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
         "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
         "source": "NYT World",
-        "published": "2026-12-08T09:43:36+00:00",
-        "summary": "Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.",
+        "published": "2026-12-09T09:09:03+00:00",
+        "summary": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "Here’s the latest.",
-        "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
+        "title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
+        "url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-09T09:06:06+00:00",
+        "summary": "Ankara sees opportunity in a stronger Baghdad, while Tehran fears losing influence to Washington.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+        "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
         "source": "NYT World",
-        "published": "2026-12-08T09:34:32+00:00",
-        "summary": "",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "2026-12-08T09:33:08+00:00",
-        "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
-        "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-        "source": "The Guardian World",
-        "published": "2026-12-08T09:33:02+00:00",
-        "summary": "AfD’s Ulrich Siegmund narrowly misses required majority in first vote for new state premierFar-right AfD on verge of governing first German state as vote for premier loomsBerlin correspondentAs well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a ",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-        "source": "The Guardian World",
-        "published": "2026-12-08T09:26:48+00:00",
-        "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a yearGet our breaking news email, free app or daily news podcastThe Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullock warning rates would have to stay high and 2027 would be “a difficult year for many Australians”.“Today’s decision does n",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Could AI unlock your digital secrets? What’s at stake",
-        "url": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-08T09:23:03+00:00",
-        "summary": "Recent AI-assisted discoveries have raised questions about how secure your data could be in the future.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Wall Street extends trading hours in appeal to international investors",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-08T09:19:49+00:00",
-        "summary": "Five US stock exchanges are moving towards 23-hour-a-day trading, five days a week.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-        "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "2026-12-08T09:05:02+00:00",
-        "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+        "published": "2026-12-09T09:04:33+00:00",
+        "summary": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
         "thumbnail": "",
         "extras": {}
       }
@@ -96,88 +96,88 @@
       {
         "category": "tech",
         "kind": "article",
-        "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-        "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-        "source": "Wired",
-        "published": "2026-12-08T08:53:06+00:00",
-        "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
+        "title": "Spotify is cutting 5 percent of its global workforce",
+        "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+        "source": "The Verge",
+        "published": "2026-12-09T09:03:19+00:00",
+        "summary": "Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to workers council consultation. Spotify co-CEOs Alex Norstr&#246;m and Gustav S&#246;derstr&#246;m announced the layoffs in a blog post today, [&#8230;]",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Ten years ago I asked HN for help",
-        "url": "https://news.ycombinator.com/item?id=50805617",
+        "title": "The Intel 8087 chip: logarithm algorithms",
+        "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
         "source": "Hacker News Front",
-        "published": "2026-12-08T08:17:34+00:00",
-        "summary": "2016: https://news.ycombinator.com/item?id=131341832018: https://news.ycombinator.com/item?id=1774568810 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly\napplied to jobs in fields where I wanted to work, and within a couple of months I was applying to anyth",
+        "published": "2026-12-09T06:28:47+00:00",
+        "summary": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html\nComments URL: https://news.ycombinator.com/item?id=50819142\nPoints: 52\n# Comments: 11",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-        "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-        "source": "Hacker News Front",
-        "published": "2026-12-08T07:00:38+00:00",
-        "summary": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593\nComments URL: https://news.ycombinator.com/item?id=50805124\nPoints: 0\n# Comments: 0",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Wayfair Coupons: Up to 80% Off December 2026",
-        "url": "https://www.wired.com/story/wayfair-promo-code/",
+        "title": "Rover Promo Codes and Referral Deals for December 2026",
+        "url": "https://www.wired.com/story/rover-promo-code/",
         "source": "Wired",
-        "published": "2026-12-08T06:00:00+00:00",
-        "summary": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
+        "published": "2026-12-09T06:00:00+00:00",
+        "summary": "Score your Rover promo code for December 2026.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "NordVPN Coupons: 75% Off + 3 Months Free",
-        "url": "https://www.wired.com/story/nordvpn-coupon/",
+        "title": "Best Buy Discount Codes: 60% Off",
+        "url": "https://www.wired.com/story/best-buy-discount-code/",
         "source": "Wired",
-        "published": "2026-12-08T06:00:00+00:00",
-        "summary": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
+        "published": "2026-12-09T06:00:00+00:00",
+        "summary": "Find the latest Best Buy promo codes and offers, including 10% back in rewards for new cardmembers and free 2-day shipping with My Best Buy Plus, here at WIRED.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "50% Off DoorDash Promo Code | December 2026",
-        "url": "https://www.wired.com/story/doordash-promo-code/",
+        "title": "Walmart Promo Codes: 20% Off for December 2026",
+        "url": "https://www.wired.com/story/top-walmart-promo-codes/",
         "source": "Wired",
-        "published": "2026-12-08T06:00:00+00:00",
-        "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+        "published": "2026-12-09T06:00:00+00:00",
+        "summary": "Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Paramount+ Coupon Codes and Deals for 2026",
-        "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
+        "title": "Udemy Coupon Codes: 20% Off December 2026",
+        "url": "https://www.wired.com/story/udemy-promo-code/",
         "source": "Wired",
-        "published": "2026-12-08T06:00:00+00:00",
-        "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+        "published": "2026-12-09T06:00:00+00:00",
+        "summary": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Peacock Promo Codes: 40% Off December 2026",
-        "url": "https://www.wired.com/story/peacock-promo-code/",
+        "title": "Instacart Promo Code: $15 Off | December 2026",
+        "url": "https://www.wired.com/story/instacart-promo/code/",
         "source": "Wired",
-        "published": "2026-12-08T06:00:00+00:00",
-        "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+        "published": "2026-12-09T06:00:00+00:00",
+        "summary": "Find the best Instacart promo code for massive savings in December 2026.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Expedia Coupons: 50% Off",
+        "url": "https://www.wired.com/story/expedia-coupon/",
+        "source": "Wired",
+        "published": "2026-12-09T06:00:00+00:00",
+        "summary": "Book your next getaway with Expedia and get up to 75% off your stay, with or without a promo code.",
         "thumbnail": "",
         "extras": {}
       }
@@ -186,10 +186,54 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "The 2026 EIT Awards winners taking innovation out of the lab and into clinics, factories and city halls",
-        "url": "https://sifted.eu/articles/eit-awards-2026-winners-brnd/",
+        "title": "무신사는 왜 뷰티 사업을 키울 때마다 올리브영을 소환할까",
+        "url": "https://byline.network/2026/12/09_29818273/",
+        "source": "ByLine Network",
+        "published": "2026-12-09T09:30:06+00:00",
+        "summary": "패션 플랫폼 무신사가 또다시 올리브영을 공개적으로 비판하고 나섰습니다. 올리브영이 무신사의 오프라인 뷰티 매장에 화장품 브랜드가 입점하는 것을 방해하고 있다는 주장입니다.\n\n2년 전에도 비슷한 일이 있었습니다. 당시 무신사는 첫 오프라인 뷰티 행사를 준비하는 과정에서 올리브영의 행사 방해 의혹을 제기했습니다. 공정거래위원회가 조사에 나섰지만, 해당 사건은 무혐의로 종결됐습니다.\n\n두 사건의 공통점은 무신사가 오프라인 뷰티 사업을 확장하는 시점에 올리브영을 공개적으로 문제 삼았다는 점입니다. 2년 전에는 첫 오프라인 행사 개최를 앞두고, 이번에는 뷰티 전문 매장을 잇달아 열면서입니다. 무신사는 왜 뷰티 사업을 키울 때마다 올리브영을 끌어들이는 걸까요?",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "[플레이BN] 캐릭터는 미소녀, 전투는 정통 디펜스…‘게이트 오브 게이츠’",
+        "url": "https://byline.network/2026/12/9-537/",
+        "source": "ByLine Network",
+        "published": "2026-12-09T08:36:38+00:00",
+        "summary": "암울한 세계관과 총기로 무장한 다양한 미소녀 캐릭터들. 그들의 구심점 역할을 맡은 주인공 캐릭터와 정체불명의 현상, 미지의 적까지. 서브컬처 게임에서 자주 볼 수 있는 조합입니다. 절망적인 상황에서 캐릭터들과 유대감을 쌓아가는 과정은 게임에 더욱 몰입하게 만드는 요소죠. 웹젠이 내년 출시를 목표로 준비 중인 ‘게이트 오브 게이츠’는 여기에 정통 디펜스 게임 특유의 전략성을 더한 작품입니다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "박효대 에스넷그룹 회장 “AI·AX 사업 활발, 올 3분기까지 1600억 수주…통합 사업 가속화”",
+        "url": "https://byline.network/2026/12/9-535/",
+        "source": "ByLine Network",
+        "published": "2026-12-09T07:52:42+00:00",
+        "summary": "에스넷그룹이 기업 고객을 대상으로 인공지능(AI) 도입과 확장, 효과적인 AI 전환(AX) 전략을 공유하는 고객 초청 행사를 열었다. 9일 오후 서울 서초구 JW 메리어트 호텔 서울에서 고객, 파트너사 관계자 등 230명을 초청해 ‘AI 비전 나이트(VISION NIGHT) 2026’을 개최했다. 이번 행사는 에스넷시스템과 인성정보가 처음 함께 준비해 연 고객 행사로, 기존 IT 인프라 활용부터 추가 투자 검토까지 단계별 AI 도입 방안을 제시하기 위해 마련했다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "AI 시대, 공격자는 빠르고 광범위하게 ‘보안 사각지대’ 노린다",
+        "url": "https://byline.network/2026/12/9-534/",
+        "source": "ByLine Network",
+        "published": "2026-12-09T06:29:34+00:00",
+        "summary": "인공지능(AI)으로 사이버 공격 속도가 빨라지고 있지만, 실제 침해사고 현장에서 공격자가 파고드는 곳은 여전히 기업의 보안관리 사각지대라는 분석이 나왔다. 이현진 플레인비트 팀장은 9일 서울 강남구 포스코타워 역삼에서 열린 ‘2026년 하반기 침해사고 정보공유 세미나’에서 “공격자들은 계정정보나 웹 취약점을 악용해 접근권한을 확보하고, 이후 정상 계정이나 정상 서비스를 공격에 활용하는 사례가 많았다”고 설명했다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "12 Days of Siftmas: looking back on Sifted’s 2026 track record",
+        "url": "https://sifted.eu/articles/12-days-of-siftmas-2026/",
         "source": "Sifted (EU startups)",
-        "published": "2026-12-08T09:43:45+00:00",
+        "published": "2026-12-09T05:00:43+00:00",
         "summary": "",
         "thumbnail": "",
         "extras": {}
@@ -197,65 +241,10 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "카카오 영업이익 1000억 빠지나…카카오모빌리티 연결 대상서 제외 전망",
-        "url": "https://byline.network/2026/12/08_291828873/",
-        "source": "ByLine Network",
-        "published": "2026-12-08T09:32:19+00:00",
-        "summary": "연간 1000억원대 영업이익을 내는 카카오모빌리티가 카카오의 연결대상 회사에서 제외될 전망이다. 카카오의 연결 매출액과 영업이익 등 주요 재무지표에도 변화가 예상된다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "이상중 KISA 원장 해임 효력 정지…후임 임명까지 직무 수행",
-        "url": "https://byline.network/2026/12/8-564/",
-        "source": "ByLine Network",
-        "published": "2026-12-08T08:46:32+00:00",
-        "summary": "이상중 한국인터넷진흥원(KISA) 원장이 법원의 해임처분 집행정지 결정으로 해임 40일 만에 원장 지위를 회복했다. 임기는 내년 1월 14일까지지만, 후임자가 임명되지 않으면 임기 만료 이후에도 직무를 수행할 수 있다. 해임의 적법성을 가리는 본안소송은 별도로 이어진다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "배환국 소프트캠프 대표 “AI로 무장해 보안의 경계 넘겠다”",
-        "url": "https://byline.network/2026/12/8-560/",
-        "source": "ByLine Network",
-        "published": "2026-12-08T07:58:02+00:00",
-        "summary": "“인공지능(AI) 시대에는 소프트웨어 기업 간 경계가 무너질 것이다. 개발에 드는 시간과 비용이 크게 줄면서 고객사도 필요한 소프트웨어를 직접 만드는 시대가 됐다. 보안기업도 이제 고객이 직접 만들지 못할 수준의 소프트웨어를 개발해야 한다.” 국내 1세대 정보보안 기업인 소프트캠프가 사업 영역을 넓힌다. AI를 중심으로 사내 개발 체계를 개편하고 기존 보안 기술을 고도화하는 동시에 AI 에이전트 보안 사업을 확대한다. 투자기업인 자유소프트의 웹 오피스 기술을 활용해 보안 이외의 소프트웨어 영역으로도 진출할 구상이다. 제품에 AI 기능을 추가하는 데 그치지 않고 개발과 업무, 사업 전반에 AI를 활용하는 ‘AI 네이티브(AI Native)’ 기업으로의 전환을 꾀한다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "포트나이트 리눅스 서비스 출시의 기술적 의미",
-        "url": "https://byline.network/2026/12/8-558/",
-        "source": "ByLine Network",
-        "published": "2026-12-08T07:30:28+00:00",
-        "summary": "에픽게임즈가 포트나이트의 리눅스 베타 버전을 출시했다. 특히 리눅스 운영체제의 내장 보안 기능을 활용해 온라인 게임의 부정행위를 방지하는 기술을 구현했는데, 별도의 커널 드라이버 설치 없이 게임 프로세스를 보호하고 운영체제의 무결성을 검증한다는 점에서 의미있다. 서버에서 신뢰하기 어려웠던 리눅스 게임 클라이언트의 보안 문제를 하드웨어와 운영체제, 애플리케이션에 걸친 다층적 보안 체계로 해결하는 접근법이다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "델 테크놀로지스 “2027년은 에이전틱 거버넌스의 시대”",
-        "url": "https://byline.network/2026/12/8-557/",
-        "source": "ByLine Network",
-        "published": "2026-12-08T07:15:04+00:00",
-        "summary": "델 테크놀로지스는 2027년 기업용 AI 시장의 핵심 화두로 에이전틱 거버넌스와 토큰 경제학을 제시했다. 자율형 AI 에이전트가 기업 IT 인프라의 핵심 워크로드로 자리 잡고, 기업의 경쟁력이 에이전트의 운영 비용과 비즈니스 성과를 관리하는 능력에 좌우될 것이란 전망이다. 그에 맞춰 기업의 IT 아키텍처와 업무 체계도 에이전트 중심으로 재편될 것으로 예상했다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "The Sifted Future 50: Istanbul-based Grand Games leads ranking of Europe's fastest-growing young startups",
-        "url": "https://sifted.eu/articles/the-sifted-future-50-2026/",
+        "title": "9 new materials startups to watch, according to VCs",
+        "url": "https://sifted.eu/articles/new-materials-startups-to-watch/",
         "source": "Sifted (EU startups)",
-        "published": "2026-12-08T05:00:34+00:00",
+        "published": "2026-12-09T05:00:23+00:00",
         "summary": "",
         "thumbnail": "",
         "extras": {}
@@ -263,16 +252,162 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
-        "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
-        "source": "Sifted (EU startups)",
-        "published": "2026-12-07T16:55:35+00:00",
-        "summary": "",
+        "title": "[바스리] AI와 대화하며 만드는 결혼반지…르호사의 주얼리 혁신",
+        "url": "https://byline.network/2026/12/83904820348023/",
+        "source": "ByLine Network",
+        "published": "2026-12-09T00:46:45+00:00",
+        "summary": "주얼리 산업에도 인공지능(AI)이 쓰이고 있다. 고객이 원하는 반지 모양을 간단히 스케치하고 보석의 종류와 세팅 방식을 글로 설명하면 AI가 디자인 시안을 만든다. 시안에서 마음에 들지 않는 부분은 챗봇과 대화하며 고칠 수 있다. 컴퓨터설계(CAD) 프로그램을 다룰 줄 몰라도 원하는 주얼리를 디자인하고, 실제로 만드는 데 얼마가 들지 가늠할 수 있게 된 것이다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "캔바, 12개 에이전트 하나로 합친 디자인 AI ‘Cora’ 공개",
+        "url": "https://platum.kr/archives/300508?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25ba%2594%25eb%25b0%2594-12%25ea%25b0%259c-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8-%25ed%2595%2598%25eb%2582%2598%25eb%25a1%259c-%25ed%2595%25a9%25ec%25b9%259c-%25eb%2594%2594%25ec%259e%2590%25ec%259d%25b8-ai-cora-%25ea%25b3%25b5%25ea%25b0%259c",
+        "source": "Platum",
+        "published": "2026-12-08T18:00:00+00:00",
+        "summary": "디자인 플랫폼 캔바(Canva)가 디자인 제작과 편집을 하나의 에이전트로 처리하는 AI &#8216;Cora&#8217;를 9일 공개했다. Cora는 프레젠테이션과 문서, 스프레드시트, 화이트보드, 웹사이트, 소셜 미디어 게시물, 동영상 등 캔바가 제공하는 작업 형식 전반에서 쓸 수 있다. 기존 캔바 AI는 12개가 넘는 전문 에이전트가 플랫폼의 영역을 나눠 맡는 구조였다. Cora는 이 기능들을 하나로 합쳤고, 캔바가 모든 유형의 디자인을 같은 방식으로 ... 더 읽기",
         "thumbnail": "",
         "extras": {}
       }
     ],
     "videos": [
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "우리 동네, 얼마나 빠르게 물에 잠길지 이것만 보면 안다",
+        "url": "https://www.youtube.com/watch?v=hAfn5cjqiYQ",
+        "source": "티타임즈TV",
+        "published": "2026-12-09T05:30:18+00:00",
+        "summary": "하천이 범람하고 도시 하수관이 역류해 마을이 침수되는 상황. 홍수 때 현실의 하천, 도시, 댐을 컴퓨터 속 가상화면 안에 그대로 구현하면 어떤 판단이 가능해질까요? K-water 물관리종합상황실에서 '디지털 가람+'로 전국 56개 댐·보의 물 상황을 살피고, 디지털 트윈으로 홍수에 따른 변화를 시뮬레이션하는 방법을 확인합니다.\n\n※ 위 영상은 한국수자원공사의 지원을 통해 제작되었습니다.\n\n편집 : 강기훈 PD\n촬영 : 장민주 PD, 강기훈 PD\n진행 : 이사민 기자\n섬네일 : 박의정 영상디자이너\n\n▶티타임즈 공식 홈페이지\nhttp:",
+        "thumbnail": "https://i1.ytimg.com/vi/hAfn5cjqiYQ/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "hAfn5cjqiYQ",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+        "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+        "source": "Y Combinator",
+        "published": "2026-12-08T23:00:12+00:00",
+        "summary": "Ollama (W21) makes it easy to run open-source AI models locally and in the cloud. \n\nAt Startup School Taipei, co-founder Michael Chiang sat down with YC Managing Partner Diana Hu to share how a Kubernetes infrastructure startup became Ollama. They discuss Michael's path from hardware engineering to ",
+        "thumbnail": "https://i4.ytimg.com/vi/kVrbqGu1NQM/hqdefault.jpg",
+        "extras": {
+          "theme": "innovation",
+          "videoId": "kVrbqGu1NQM",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Crazy NEW Space Photos Just Dropped",
+        "url": "https://www.youtube.com/shorts/wRQ29bZrDl4",
+        "source": "Cleo Abram",
+        "published": "2026-12-08T22:57:13+00:00",
+        "summary": "THESE FIRST IMAGES from NASA’s new telescope just dropped!!\n\nAnd they’re HUGE! The Nancy Grace Roman space telescope can image an area 100 TIMES BIGGER than Hubble can, and faster too!\n\nThey’re the first of many as it investigates dark energy, searches for exoplanets, and does broad infrared astroph",
+        "thumbnail": "https://i4.ytimg.com/vi/wRQ29bZrDl4/hqdefault.jpg",
+        "extras": {
+          "theme": "trend",
+          "videoId": "wRQ29bZrDl4",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Mark Hyman rarely snacks.",
+        "url": "https://www.youtube.com/shorts/HqgS4PBNJdY",
+        "source": "a16z",
+        "published": "2026-12-08T17:00:06+00:00",
+        "summary": "Mark Hyman, co-founder of Function Health, on staying out of what he calls a food emergency.\n\nThe idea is that once blood sugar drops, willpower rarely wins, so the fix is to pack food before it happens.\n\nHe’s joined by a16z partner Daisy Wolf to share the routine he follows.\n\nWatch the full episode",
+        "thumbnail": "https://i1.ytimg.com/vi/HqgS4PBNJdY/hqdefault.jpg",
+        "extras": {
+          "theme": "innovation",
+          "videoId": "HqgS4PBNJdY",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+        "url": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
+        "source": "a16z",
+        "published": "2026-12-08T15:30:06+00:00",
+        "summary": "When Jeffrey Katzenberg first saw Pixar’s Luxo Jr., he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling.\n\nKatzenberg looks back at the resistance Pixar faced inside Hollywood, including the fight to get Toy Story made, and argues that today’s backlas",
+        "thumbnail": "https://i1.ytimg.com/vi/ly7cXmnB1-Y/hqdefault.jpg",
+        "extras": {
+          "theme": "innovation",
+          "videoId": "ly7cXmnB1-Y",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "금이라면 사족을 못쓰는 럼프형",
+        "url": "https://www.youtube.com/shorts/3bq2MlrBKCM",
+        "source": "슈카월드",
+        "published": "2026-12-08T13:37:42+00:00",
+        "summary": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
+        "thumbnail": "https://i4.ytimg.com/vi/3bq2MlrBKCM/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "3bq2MlrBKCM",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인가",
+        "url": "https://www.youtube.com/watch?v=gu9ISODbmKc",
+        "source": "슈카월드",
+        "published": "2026-12-08T11:13:54+00:00",
+        "summary": "0:00 어느 독일 엔지니어가 쏘아올린 작은 공\n5:14 앤트로픽, 암호 보안 체계 관련 논문 발표\n13:45 코인 지갑에 대한 시장의 불안감\n22:44 비트코인 90조원 샀던 스트래티지 근황",
+        "thumbnail": "https://i4.ytimg.com/vi/gu9ISODbmKc/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "gu9ISODbmKc",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Is North Korea’s Economy Actually Booming?",
+        "url": "https://www.youtube.com/watch?v=47XkkC56H04",
+        "source": "TLDR News Global",
+        "published": "2026-12-08T10:30:07+00:00",
+        "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr\n\nOrder Too Long: Winter 2026: https://toolong.news/TL010\n\nGiven how our audience loves when we contradict ourselves, this video takes a closer look a",
+        "thumbnail": "https://i1.ytimg.com/vi/47XkkC56H04/hqdefault.jpg",
+        "extras": {
+          "theme": "news",
+          "videoId": "47XkkC56H04",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "창업가라면 공감할 수밖에 없는 조언들 #BOLD",
+        "url": "https://www.youtube.com/shorts/uPO9YsnVO4w",
+        "source": "EO 이오",
+        "published": "2026-12-08T10:02:55+00:00",
+        "summary": "??: ㅇㄱㅈㅉㅇㅇ?\n창업가라면 공감할 수밖에 없는 조언들.\n'진짜' 조언이 듣고 싶다면 12월 15일,\nBOLD로 오세요!\n\n⚡️ BOLD SEOUL 2026\n끝까지 버티고 증명해 온 창업가와 투자자들이\n직접 겪은 '진짜' 이야기를 들려드립니다.\n\n📅 12월 15일(화) 10:00–18:00\n📍 역삼 과학기술컨벤션센터 B1 메인홀\n🎤 PROOF · DREAM · BELIEF 세션 + 투자자 라운드테이블\n➕ 데모데이, GTM 세미나 등 무료 사이드 프로그램까지\n\n👉 BOLD 신청은 BOLD 채널 프로필 링크에서\n\n#BOLD2026 ",
+        "thumbnail": "https://i2.ytimg.com/vi/uPO9YsnVO4w/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "uPO9YsnVO4w",
+          "via": "rss"
+        }
+      },
       {
         "category": "videos",
         "kind": "video",
@@ -285,141 +420,6 @@
         "extras": {
           "theme": "kr",
           "videoId": "Sd0pTef7lnU",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Thank you for an amazing time Taipei 🇹🇼",
-        "url": "https://www.youtube.com/shorts/wWvvTEZN1SU",
-        "source": "Y Combinator",
-        "published": "2026-12-08T02:09:32+00:00",
-        "summary": "",
-        "thumbnail": "https://i4.ytimg.com/vi/wWvvTEZN1SU/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "wWvvTEZN1SU",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Databricks CEO: Companies Are Afraid to Unleash AI",
-        "url": "https://www.youtube.com/shorts/Y90vhs_35ZI",
-        "source": "All-In Podcast",
-        "published": "2026-12-08T00:30:08+00:00",
-        "summary": "Thanks to our partner for making this possible:\n\nAirwallex is a leading global payments and financial platform for modern businesses, offering trusted solutions to manage everything from business accounts, payments, treasury, and spend management to embedded finance. Learn more at https://airwallex.",
-        "thumbnail": "https://i2.ytimg.com/vi/Y90vhs_35ZI/hqdefault.jpg",
-        "extras": {
-          "theme": "analysis",
-          "videoId": "Y90vhs_35ZI",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Sam Altman.",
-        "url": "https://www.youtube.com/shorts/L3HA-SeP1wo",
-        "source": "a16z",
-        "published": "2026-12-07T20:03:14+00:00",
-        "summary": "",
-        "thumbnail": "https://i1.ytimg.com/vi/L3HA-SeP1wo/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "L3HA-SeP1wo",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "The First Bluetooth Connection to Space",
-        "url": "https://www.youtube.com/shorts/IK9YQrcP9K8",
-        "source": "Y Combinator",
-        "published": "2026-12-07T18:56:55+00:00",
-        "summary": "In March 2024, Hubble Network launched its first two satellites. Then came the hard part.\n\nAfter separating from the rocket, a satellite has to stabilize itself with no contact from the ground. Hours later, the team made a connection. About 13 days after that, they turned on the payload and waited f",
-        "thumbnail": "https://i2.ytimg.com/vi/IK9YQrcP9K8/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "IK9YQrcP9K8",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Jason Calacanis: The “Bank of Jensen” Is Back in Business",
-        "url": "https://www.youtube.com/shorts/PKikBY9h5JA",
-        "source": "All-In Podcast",
-        "published": "2026-12-07T17:19:38+00:00",
-        "summary": "Data from @AlphasenseInc \n\nFollow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on L",
-        "thumbnail": "https://i1.ytimg.com/vi/PKikBY9h5JA/hqdefault.jpg",
-        "extras": {
-          "theme": "analysis",
-          "videoId": "PKikBY9h5JA",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "AI Is Changing the Future of Encryption",
-        "url": "https://www.youtube.com/shorts/My0x4AyITVk",
-        "source": "a16z",
-        "published": "2026-12-07T15:20:06+00:00",
-        "summary": "Four days before this conversation, OpenAI signed a joint statement with Amazon, Anthropic, Apple, Google, Meta, Microsoft and others backing the U.S. government's call to move faster to post-quantum encryption.\n\nHere's Sam Altman on why now, and why it isn't a reason to jump out the window.\n\nSource",
-        "thumbnail": "https://i2.ytimg.com/vi/My0x4AyITVk/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "My0x4AyITVk",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "전문성만으론 안된다. AI시대 증폭인간의 조건은? (이건복 마이크로소프트 상무)",
-        "url": "https://www.youtube.com/watch?v=Vfc4SLUmhqE",
-        "source": "티타임즈TV",
-        "published": "2026-12-07T09:00:35+00:00",
-        "summary": "AI 시대에 살아남을 인간의 역할을 무엇일까요? 이건복 마이크로소프트 상무는 고객을 직접 마주하는 일이 더 중요해질 거라고 이야기합니다. 바로 영업입니다. 고객이 무엇때문에 힘든지 공감하고 문제를 풀 해결책을 내놓을 수 있어야 한다는 것이죠.\n\n편집 : 정지원 PD\n촬영 : 강기훈 PD\n자료 : 정지원 PD\n진행 : 홍재의 기자\n섬네일 : 강채은 영상디자이너\n\n▶티타임즈 공식 홈페이지\nhttp://www.ttimes.co.kr/index.html\n▶비즈니스 문의 \nttimes6000@gmail.com\n\n[증폭 인간] 도서 구매처 \n",
-        "thumbnail": "https://i3.ytimg.com/vi/Vfc4SLUmhqE/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "Vfc4SLUmhqE",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "LEGO: The Greatest Toy of All Time (Audio)",
-        "url": "https://www.youtube.com/watch?v=1F9aMrQKhA0",
-        "source": "Acquired",
-        "published": "2026-12-07T06:15:39+00:00",
-        "summary": "The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the premier experiential platform for top-tie",
-        "thumbnail": "https://i2.ytimg.com/vi/1F9aMrQKhA0/hqdefault.jpg",
-        "extras": {
-          "theme": "deep_dive",
-          "videoId": "1F9aMrQKhA0",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "$☆♤ 합법 미국 놀이터 23시간 개장 ♤☆$",
-        "url": "https://www.youtube.com/watch?v=6aMlCrVpMMQ",
-        "source": "슈카월드",
-        "published": "2026-12-07T03:38:19+00:00",
-        "summary": "0:00 나스닥 23시간 거래 시작\n5:19 k-개미에겐 낯설지 않다\n10:04 미국 투자자들의 불안\n14:37 주7일 24시간 상시 영업 간다!\n23:14 코인의 매력은 '탈중앙화'가 아니었다?",
-        "thumbnail": "https://i3.ytimg.com/vi/6aMlCrVpMMQ/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "6aMlCrVpMMQ",
           "via": "rss"
         }
       }
