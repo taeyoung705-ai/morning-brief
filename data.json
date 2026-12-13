@@ -1,16 +1,27 @@
 {
-  "generated_at": "2026-12-12T13:41:49.638436+00:00",
+  "generated_at": "2026-12-13T11:42:07.919436+00:00",
   "interests": "- 국제 정세를 파악할 수 있는 해외 뉴스\n- 공신력 있는 해외 매체의 분석/해설 영상\n- 혁신적인 사업, 새로운 기술 아이디어\n- 실제 혁신 기업의 케이스 스터디\n- 글로벌 테크 트렌드\n- 해외 스타트업의 기술혁신 트렌드\n- 국내 스타트업 기업 트렌드",
   "sections": {
     "world": [
       {
         "category": "world",
         "kind": "article",
-        "title": "Live Updates: At Least 7 Killed in Blasts at Serbian Explosives Plant",
-        "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
-        "source": "NYT World",
-        "published": "2026-12-12T13:40:06+00:00",
-        "summary": "More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.",
+        "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
+        "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+        "source": "The Guardian World",
+        "published": "2026-12-13T11:13:54+00:00",
+        "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700The detonation and blasts that followed the explosion caused an inferno and sent people fleeing through the streets of Baric in terror.“The house is ruined. All windows were shattered, doors were knocked out of their frames, the ceiling in the attic is destroyed, and a piece of debris fell ",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "LIVE: Arsenal vs Bournemouth – Premier League",
+        "url": "https://www.aljazeera.com/sports/liveblog/2026/12/13/live-arsenal-vs-bournemouth-premier-league?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-13T11:05:33+00:00",
+        "summary": "Previews, team news and live text commentary as Arsenal host Bournemouth in football&#039;s English Premier League.",
         "thumbnail": "",
         "extras": {}
       },
@@ -20,7 +31,7 @@
         "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
         "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
         "source": "NYT World",
-        "published": "2026-12-12T13:38:58+00:00",
+        "published": "2026-12-13T11:03:41+00:00",
         "summary": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
         "thumbnail": "",
         "extras": {}
@@ -28,66 +39,55 @@
       {
         "category": "world",
         "kind": "article",
-        "title": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
-        "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-        "source": "The Guardian World",
-        "published": "2026-12-12T13:28:14+00:00",
-        "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’Full report from SerbiaThis drone footage shows the aftermath of the explosion in Barič this morning:Serbia’s health ministry said more than 1,000 people have been injured in the blasts at an explosives factory in Barič. Continue reading...",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Is This Woman UK TikTok’s New Queen of Food?",
-        "url": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
+        "title": "Death Toll Rises to 13 in Serbia Explosions",
+        "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
         "source": "NYT World",
-        "published": "2026-12-12T13:13:31+00:00",
-        "summary": "A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.",
+        "published": "2026-12-13T10:59:29+00:00",
+        "summary": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
-        "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-        "source": "NYT World",
-        "published": "2026-12-12T13:07:34+00:00",
-        "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Here’s the latest.",
-        "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-        "source": "NYT World",
-        "published": "2026-12-12T13:03:49+00:00",
-        "summary": "",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Tunisians rally in four regions for jobs, freedom and dialogue",
-        "url": "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue?traffic_source=rss",
+        "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+        "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-12T13:03:08+00:00",
-        "summary": "Protesters rally against incumbent government, demanding jobs and an end to the targeting of government critics.",
+        "published": "2026-12-13T10:53:09+00:00",
+        "summary": "Tehran seeks new markets and closer ties with African nations that have distanced themselves from the West, experts say.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
-        "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
-        "source": "The Guardian World",
-        "published": "2026-12-12T13:00:34+00:00",
-        "summary": "The AfD in Saxony-Anhalt says it ‘rejects globalist climate ideology’, but it may not be able to go as far as it wishesFor over a century, the stacks at the Leuna works have belched putrid fumes as engineers forged synthetic fuels from lignite and refined crude oil into chemicals. Now, the coal depot stores wood sourced sustainably from local forests, and a world-first biorefinery makes plastic bu",
+        "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+        "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-13T10:42:33+00:00",
+        "summary": "Oil producers from the Gulf region to Latin America have relied on Chinese demand for two decades. What happens now?",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
+        "url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-13T10:39:11+00:00",
+        "summary": "Lopes says he is &#039;in a good position&#039; in the lightweight division after moving up from featherweight.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+        "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-13T10:38:08+00:00",
+        "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
         "thumbnail": "",
         "extras": {}
       }
@@ -96,93 +96,137 @@
       {
         "category": "tech",
         "kind": "article",
-        "title": "Time to get back into Fortnite",
-        "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-        "source": "The Verge",
-        "published": "2026-12-12T13:00:00+00:00",
-        "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the [&#8230;]",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-        "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
         "source": "Wired",
-        "published": "2026-12-12T13:00:00+00:00",
-        "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+        "published": "2026-12-13T11:30:00+00:00",
+        "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "For sale: Custom space program, ready to launch",
-        "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-        "source": "Ars Technica",
-        "published": "2026-12-12T12:11:14+00:00",
-        "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "AI fan films have none of their low-budget predecessors’ human charm",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-        "source": "The Verge",
-        "published": "2026-12-12T12:00:00+00:00",
-        "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
-        "url": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+        "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+        "url": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
         "source": "Wired",
-        "published": "2026-12-12T12:00:00+00:00",
-        "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+        "published": "2026-12-13T10:45:00+00:00",
+        "summary": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "The Arctic Gets a Failing Report Card for 2026",
-        "url": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
-        "source": "Wired",
-        "published": "2026-12-12T11:30:00+00:00",
-        "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Majority of proposed data centres in Texas do not have customers",
-        "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+        "title": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
         "source": "Hacker News Front",
-        "published": "2026-12-12T11:27:47+00:00",
-        "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914\nComments URL: https://news.ycombinator.com/item?id=50864702\nPoints: 25\n# Comments: 5",
+        "published": "2026-12-13T10:42:29+00:00",
+        "summary": "Article URL: https://github.com/51bodila/all-uncensored-ai\nComments URL: https://news.ycombinator.com/item?id=50874821\nPoints: 3\n# Comments: 0",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
-        "url": "https://www.wired.com/story/gifts-for-book-lovers/",
+        "title": "Disappearing White Christmas",
+        "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+        "source": "Hacker News Front",
+        "published": "2026-12-13T10:33:27+00:00",
+        "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/\nComments URL: https://news.ycombinator.com/item?id=50874752\nPoints: 6\n# Comments: 1",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+        "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
         "source": "Wired",
-        "published": "2026-12-12T11:04:00+00:00",
-        "summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
+        "published": "2026-12-13T10:00:00+00:00",
+        "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Ace Music V1 Flash: Local open weight text to song",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "source": "Hacker News Front",
+        "published": "2026-12-13T09:30:38+00:00",
+        "summary": "Article URL: https://github.com/ACE-Music/ACE-Music-V1-Flash\nComments URL: https://news.ycombinator.com/item?id=50874344\nPoints: 27\n# Comments: 27",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+        "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+        "source": "Hacker News Front",
+        "published": "2026-12-13T08:54:24+00:00",
+        "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html\nComments URL: https://news.ycombinator.com/item?id=50874099\nPoints: 14\n# Comments: 0",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Oxford Handbooks",
+        "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+        "source": "Hacker News Front",
+        "published": "2026-12-13T06:54:47+00:00",
+        "summary": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk\nComments URL: https://news.ycombinator.com/item?id=50873458\nPoints: 42\n# Comments: 19",
         "thumbnail": "",
         "extras": {}
       }
     ],
     "startup": [
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "“의대 보낼게” 대신 “창업시킬게”가 나올 때까지…학생 창업가에게 내준 컴업 마지막 무대",
+        "url": "https://platum.kr/archives/300971?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259d%2598%25eb%258c%2580-%25eb%25b3%25b4%25eb%2582%25bc%25ea%25b2%258c-%25eb%258c%2580%25ec%258b%25a0-%25ec%25b0%25bd%25ec%2597%2585%25ec%258b%259c%25ed%2582%25ac%25ea%25b2%258c%25ea%25b0%2580-%25eb%2582%2598%25ec%2598%25ac-%25eb%2595%258c%25ea%25b9%258c%25ec%25a7%2580%25ed%2595%2599",
+        "source": "Platum",
+        "published": "2026-12-12T14:52:39+00:00",
+        "summary": "&#8211;개막식엔 중학생 대담, 마지막 순서는 학생 창업팀 시상 &#8220;아직 &#8216;언신&#8217;된 부분들이 중요하다.&#8221; 김재원 코리아스타트업포럼(코스포) 의장이 지난달 26일 &#8216;컴업 2026&#8217; 미디어데이에서 올해 슬로건 &#8216;언리시 디 언신(Unleash the Unseen)&#8217;을 설명하며 꺼낸 말이다. 보이지 않는 창업가가 시장으로 나와 실제 창업을 잘하도록 돕는 것이 올해 컴업의 방향이고, 마지막 날 고등학생과 대학생에게 창업 생태계를 미리 경험하게 하는 일이 그 취지의 ... 더 읽기",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "성공률 99%도 부족한 생산 라인…피지컬 AI가 데모에서 현장으로 가는 길",
+        "url": "https://platum.kr/archives/300967?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2584%25b1%25ea%25b3%25b5%25eb%25a5%25a0-99%25eb%258f%2584-%25eb%25b6%2580%25ec%25a1%25b1%25ed%2595%259c-%25ec%2583%259d%25ec%2582%25b0-%25eb%259d%25bc%25ec%259d%25b8%25ed%2594%25bc%25ec%25a7%2580%25ec%25bb%25ac-ai%25ea%25b0%2580-%25eb%258d%25b0%25eb%25aa%25a8%25ec%2597%2590%25ec%2584%259c-%25ed%2598%2584",
+        "source": "Platum",
+        "published": "2026-12-12T09:34:11+00:00",
+        "summary": "하루에 1,000번 조립하는 공정에서 로봇의 작업 성공률이 99%라면 평균 열 번은 실패한다. 실패할 때마다 생산 라인이 멈추고 누군가 현장에 들어가야 한다면 99%라는 성공률도 충분하지 않다. 정태영 플라잎 대표는 10일 서울 코엑스에서 열린 &#8216;컴업 2026&#8217; 무대에서 이런 가정을 들며, 데모는 한 번의 성공으로 충분할 때가 있지만 현장은 실패가 몇 번 났는지를 본다고 말했다. 함께 무대에 오른 ... 더 읽기",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "하나는 규제 특례를 받았고 하나는 의무화를 기다렸다…기후테크 스타트업 두 곳이 마주친 같은 숙제",
+        "url": "https://platum.kr/archives/300960?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2595%2598%25eb%2582%2598%25eb%258a%2594-%25ea%25b7%259c%25ec%25a0%259c-%25ed%258a%25b9%25eb%25a1%2580%25eb%25a5%25bc-%25eb%25b0%259b%25ec%2595%2598%25ea%25b3%25a0-%25ed%2595%2598%25eb%2582%2598%25eb%258a%2594-%25ec%259d%2598%25eb%25ac%25b4%25ed%2599%2594%25eb%25a5%25bc-%25ea%25b8%25b0%25eb%258b%25a4%25eb%25a0%25b8",
+        "source": "Platum",
+        "published": "2026-12-12T07:16:42+00:00",
+        "summary": "전기 택시의 배터리를 충전하지 않고 통째로 갈아 끼우는 사업은 법부터 넘어야 했다. 현행 자동차관리법으로는 차체와 배터리의 소유자를 달리하기 어려워, 배터리만 따로 빌려 쓰는 사업을 하려면 규제 특례가 필요했다. 기업의 탄소 배출량을 계산해 주는 소프트웨어는 사정이 반대였다. 쓰면 좋다는 말은 들어도 돈을 내겠다는 고객이 드물었고, 공시가 의무가 되기를 여러 해 기다려야 했다. 김세권 피트인 대표와 박광빈 ... 더 읽기",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "월드투어는 팬 데이터로 짜고 음악방송은 직접 운영한다…엔터테크 스타트업이 두 사업을 함께하는 이유",
+        "url": "https://platum.kr/archives/300954?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259b%2594%25eb%2593%259c%25ed%2588%25ac%25ec%2596%25b4%25eb%258a%2594-%25ed%258c%25ac-%25eb%258d%25b0%25ec%259d%25b4%25ed%2584%25b0%25eb%25a1%259c-%25ec%25a7%259c%25ea%25b3%25a0-%25ec%259d%258c%25ec%2595%2585%25eb%25b0%25a9%25ec%2586%25a1%25ec%259d%2580-%25ec%25a7%2581%25ec%25a0%2591-%25ec%259a%25b4%25ec%2598%2581",
+        "source": "Platum",
+        "published": "2026-12-12T06:40:27+00:00",
+        "summary": "K팝 가수가 월드투어를 돌 때 어느 나라 어느 도시에서 몇 석짜리 공연장을 잡을지는 대개 감으로 정한다는 것이 김미희 빅크 대표의 진단이다. 그는 11일 서울 코엑스에서 열린 &#8216;컴업 2026&#8217; 무대에서 이 결정을 팬 데이터로 바꾸는 사업과, 지난 6월부터 운영을 맡은 음악방송 &#8216;더 쇼&#8217;를 회사의 두 축으로 소개했다. 다른 회사의 공연을 중계하고 티켓을 팔아 주던 플랫폼 회사가 ... 더 읽기",
+        "thumbnail": "",
+        "extras": {}
+      },
       {
         "category": "startup",
         "kind": "article",
@@ -226,53 +270,84 @@
         "summary": "",
         "thumbnail": "",
         "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "Deploying AI agents in practice: guardrails, token spend, and proving value",
-        "url": "https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/",
-        "source": "Sifted (EU startups)",
-        "published": "2026-12-11T16:04:09+00:00",
-        "summary": "",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "How venture debt is supporting the next generation of healthcare and life sciences success stories",
-        "url": "https://sifted.eu/articles/venture-debt-healthcare-life-sciences-brnd/",
-        "source": "Sifted (EU startups)",
-        "published": "2026-12-11T12:04:00+00:00",
-        "summary": "",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
-        "url": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
-        "source": "Crunchbase News",
-        "published": "2026-12-11T12:00:38+00:00",
-        "summary": "Global fintech funding fell 21% year over year in the third quarter, and deal count dropped nearly 31%, our data shows. Looking ahead to 2027, venture investors see room for AI to lower the cost of lending and other financial services, but they differ on whether those opportunities will translate into funding for more startups.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "에임인텔리전스 “2027년 핵심 타깃은 피지컬 AI 보안”",
-        "url": "https://byline.network/2026/12/11-750/",
-        "source": "ByLine Network",
-        "published": "2026-12-11T08:33:27+00:00",
-        "summary": "인공지능(AI)이 로봇에 탑재되면서 보안의 점검 범위도 넓어지고 있다. 김하늘 에임인텔리전스 최고운영책임자(COO)는 바이라인네트워크와의 인터뷰에서 내년 연구개발의 핵심 대상으로 로봇을 꼽고, 피지컬 AI 보안 사업을 확대하고 있다고 밝혔다. 피지컬 AI는 주변 환경을 인식하고 판단해 물리적인 행동을 수행하는 AI다. AI 보안 기업으로 시작한 에임인텔리전스는  AI 모델의 취약점을 찾고 위험한 응답을 막는 기존 사업을 로봇으로 확장하고 있다. 로봇이 고객에게 공급되기 전 공격을 재현해 취약점을 찾는 ‘레드티밍(Red Teaming)’부터 사업 기회를 확보한다는 구상이다.",
-        "thumbnail": "",
-        "extras": {}
       }
     ],
     "videos": [
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "[슈카월드] 테슬라, 스페이스X 합병은 왜 실패했나/ 네타냐후 이스라엘 총리 실각 / 산타랠리의 조건 / 아시안계 이민자 사망사건으로 난리난 뉴욕/ 곤경에 빠진 저가항공사",
+        "url": "https://www.youtube.com/watch?v=Iw6FgfNoVnI",
+        "source": "슈카월드",
+        "published": "2026-12-13T11:21:05+00:00",
+        "summary": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
+        "thumbnail": "https://i2.ytimg.com/vi/Iw6FgfNoVnI/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "Iw6FgfNoVnI",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Canada’s New ‘North Star’ Foreign Policy Explained",
+        "url": "https://www.youtube.com/watch?v=uZ-HIhkAnl4",
+        "source": "TLDR News Global",
+        "published": "2026-12-13T10:00:15+00:00",
+        "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr\n\nOrder Too Long: Winter 2026: https://toolong.news/TL010\n\nThe Canadian government unveiled it's new \"North Star\" foreign policy this week in an attem",
+        "thumbnail": "https://i2.ytimg.com/vi/uZ-HIhkAnl4/hqdefault.jpg",
+        "extras": {
+          "theme": "news",
+          "videoId": "uZ-HIhkAnl4",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "David Sacks: “There's a very high chance of there actually being a trade war next year.”",
+        "url": "https://www.youtube.com/shorts/unSwfBnLDkU",
+        "source": "All-In Podcast",
+        "published": "2026-12-12T22:30:22+00:00",
+        "summary": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
+        "thumbnail": "https://i2.ytimg.com/vi/unSwfBnLDkU/hqdefault.jpg",
+        "extras": {
+          "theme": "analysis",
+          "videoId": "unSwfBnLDkU",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "‘Good Enough’ 기술이 AI 시장 2기 열었다 (강정수 박사)",
+        "url": "https://www.youtube.com/watch?v=f4rPFUc3el0",
+        "source": "티타임즈TV",
+        "published": "2026-12-12T22:00:23+00:00",
+        "summary": "강정수 박사는 AI 경쟁이 시즌 1을 지나 시즌 2로 넘어왔다고 말합니다. 기술이 놀라워서 주가가 오르던 시대는 끝났고, 이제는 실제로 돈을 버는지가 전부라는 겁니다. 그래서 앤스로픽 상장에서 봐야 할 것도 매출이 아니라 비용 구조라고 짚고요.\n\n강 박사는 이런 시즌 2를 여는 키워드로는 '굿 이너프 테크놀로지'를 꼽습니다. 3위, 4위 기술도 쓸 만해지면서 AI가 대중 시장으로 넘어가고, 바로 그 지점에서 에이전트 수요가 폭발한다는 건데요. 중국 모델의 확산이 오히려 판을 키우는 이유까지 들어봅니다.\n\n편집 : 강기훈 PD\n촬영 ",
+        "thumbnail": "https://i3.ytimg.com/vi/f4rPFUc3el0/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "f4rPFUc3el0",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Jason Calacanis on Anthropic: “I don’t trust them. They’re using fear tactics to stop open source.”",
+        "url": "https://www.youtube.com/shorts/_7D2xRTjLbg",
+        "source": "All-In Podcast",
+        "published": "2026-12-12T16:30:21+00:00",
+        "summary": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
+        "thumbnail": "https://i4.ytimg.com/vi/_7D2xRTjLbg/hqdefault.jpg",
+        "extras": {
+          "theme": "analysis",
+          "videoId": "_7D2xRTjLbg",
+          "via": "rss"
+        }
+      },
       {
         "category": "videos",
         "kind": "video",
@@ -285,21 +360,6 @@
         "extras": {
           "theme": "kr",
           "videoId": "rf4jGjNm0H8",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
-        "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
-        "source": "All-In Podcast",
-        "published": "2026-12-12T02:02:43+00:00",
-        "summary": "(0:00) Episode 300 and Dario wins TIME Person of the Year!\n(4:07) Open source surging vs closed model token usage and spend\n(16:45) Anthropic's power grab, the end of open source?\n(44:13) Massive negative impact of potential open source restrictions\n(55:11) Nvidia's new business model: end-to-end co",
-        "thumbnail": "https://i3.ytimg.com/vi/6wnC6cTiHW0/hqdefault.jpg",
-        "extras": {
-          "theme": "analysis",
-          "videoId": "6wnC6cTiHW0",
           "via": "rss"
         }
       },
@@ -360,66 +420,6 @@
         "extras": {
           "theme": "trend",
           "videoId": "sq1IuYiQ660",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "나도 65세까지 다닐 수 있을까?",
-        "url": "https://www.youtube.com/watch?v=Q1WH_V74n24",
-        "source": "슈카월드",
-        "published": "2026-12-11T13:10:04+00:00",
-        "summary": "0:00 대호황을 맞은 대한민국\n10:40 대호황에도 불구하고 아픈 손가락\n17:15 65세 정년 연장법 공식 발의",
-        "thumbnail": "https://i2.ytimg.com/vi/Q1WH_V74n24/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "Q1WH_V74n24",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "피클, 뮤즈, 닷츠, 클로드 듀엣, 그록봇까지...'AI 개인 에이전트' 누굴 막고, 누굴 열어줄 것인가?",
-        "url": "https://www.youtube.com/watch?v=bE3Pi05kFRE",
-        "source": "티타임즈TV",
-        "published": "2026-12-11T09:38:15+00:00",
-        "summary": "식당을 찾아 전화로 예약하고, 쇼핑몰에 들어가 물건까지 사 주는 개인 AI 에이전트 '피클'이 한국을 흔들고 있습니다. 한국인 창업자가 실리콘밸리에서 세운 작은 스타트업의 서비스인데, 사람처럼 화면을 보고 클릭하는 방식이라 따로 제휴하지 않은 사이트에도 들어갈 수 있죠. 뮤즈와 닷츠도 같은 방식을 쓰지만, 피클은 눈치 보지 않고 어디든 간다는 점이 다릅니다. 그러자 코레일과 통신 3사, 네이버, 쿠팡, 무신사가 잇따라 피클 같은 AI 에이전트의 접근을 막았습니다. 해외에서도 뮤즈와 그록봇 같은 에이전트가 대형 사이트에서 막히고 있습",
-        "thumbnail": "https://i3.ytimg.com/vi/bE3Pi05kFRE/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "bE3Pi05kFRE",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Ship before it feels ready",
-        "url": "https://www.youtube.com/shorts/qrvfXwGx5n4",
-        "source": "a16z",
-        "published": "2026-12-10T17:00:00+00:00",
-        "summary": "Ben Silbermann, co-founder of Pinterest, on when a product is ready to ship.\n\nBy January 2010, he and co-founders Paul Sciarra and Evan Sharp were emailing friends and family to try it. Four months in, it had a few hundred users.\n\nSource: Y Combinator Startup School, 2012.",
-        "thumbnail": "https://i2.ytimg.com/vi/qrvfXwGx5n4/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "qrvfXwGx5n4",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Lightning Strikes This Spot 300 Days A Year",
-        "url": "https://www.youtube.com/shorts/vVvPtfCukBE",
-        "source": "Cleo Abram",
-        "published": "2026-12-10T15:00:53+00:00",
-        "summary": "There’s a place in the world where lightning strikes up to 300 days a year. Sometimes it will strike up to 28 times a minute, lighting up the surrounding area and making it look like daytime in the middle of the night. It’s been dubbed the “lightning capital of the world,” but what is it about this ",
-        "thumbnail": "https://i3.ytimg.com/vi/vVvPtfCukBE/hqdefault.jpg",
-        "extras": {
-          "theme": "trend",
-          "videoId": "vVvPtfCukBE",
           "via": "rss"
         }
       }
