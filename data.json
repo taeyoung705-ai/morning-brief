@@ -1,93 +1,93 @@
 {
-  "generated_at": "2026-12-15T18:19:55.830264+00:00",
+  "generated_at": "2026-12-16T10:59:41.250245+00:00",
   "interests": "- 국제 정세를 파악할 수 있는 해외 뉴스\n- 공신력 있는 해외 매체의 분석/해설 영상\n- 혁신적인 사업, 새로운 기술 아이디어\n- 실제 혁신 기업의 케이스 스터디\n- 글로벌 테크 트렌드\n- 해외 스타트업의 기술혁신 트렌드\n- 국내 스타트업 기업 트렌드",
   "sections": {
     "world": [
       {
         "category": "world",
         "kind": "article",
-        "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
-        "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+        "title": "These Countries Are Trying to Keep Children Off Social Media",
+        "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
         "source": "NYT World",
-        "published": "2026-12-15T18:15:17+00:00",
-        "summary": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
+        "published": "2026-12-16T10:57:50+00:00",
+        "summary": "Italy has barred anyone under 13 from using social media, joining other nations making similar efforts. Whether the bans will work is not yet clear.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "2026-12-15T18:12:59+00:00",
-        "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
-        "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
-        "source": "NYT World",
-        "published": "2026-12-15T18:08:06+00:00",
-        "summary": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-        "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+        "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+        "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
         "source": "The Guardian World",
-        "published": "2026-12-15T17:42:51+00:00",
-        "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of UkraineUK politics live – latest updatesDowning Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position.Burnham insisted he took a firm line ",
+        "published": "2026-12-16T10:14:40+00:00",
+        "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit We are getting first pictures from the prisoners swap in Belarus, which should be well under way by now…But the ⁠Kremlin said that there ⁠are no ⁠plans for Kushner and Witkoff to come to ⁠Moscow after ​a ‌large-scale ‌US-brokered exchange of Russian ‌and Ukrainian ",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
-        "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+        "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+        "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
         "source": "NYT World",
-        "published": "2026-12-15T17:39:51+00:00",
-        "summary": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
+        "published": "2026-12-16T10:11:10+00:00",
+        "summary": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "2026-12-15T17:38:11+00:00",
-        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "UN decries Haiti raids that killed nearly 300 people",
-        "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "2026-12-15T17:32:27+00:00",
-        "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
-        "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+        "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+        "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
         "source": "NYT World",
-        "published": "2026-12-15T17:32:10+00:00",
-        "summary": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
+        "published": "2026-12-16T10:07:06+00:00",
+        "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Tribal protesters demanding land and jobs storm India state parliament",
+        "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-16T10:02:47+00:00",
+        "summary": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-16T10:02:36+00:00",
+        "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+        "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-16T10:01:50+00:00",
+        "summary": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+        "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-16T09:48:44+00:00",
+        "summary": "Prime Minister Andy Burnham has promised a &#039;robust&#039; response to the cyberattack, allegedly carried out by Russia.",
         "thumbnail": "",
         "extras": {}
       }
@@ -96,88 +96,88 @@
       {
         "category": "tech",
         "kind": "article",
-        "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-        "source": "The Verge",
-        "published": "2026-12-15T18:12:17+00:00",
-        "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [&#8230;]",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-        "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-        "source": "Ars Technica",
-        "published": "2026-12-15T18:00:31+00:00",
-        "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-        "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-        "source": "Ars Technica",
-        "published": "2026-12-15T17:39:31+00:00",
-        "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now",
-        "url": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
-        "source": "The Verge",
-        "published": "2026-12-15T17:36:09+00:00",
-        "summary": "Thanks to Woot’s ongoing Super Awesome Holiday Gaming Sale, you can now save on a number of excellent items, including Nintendo’s Switch 2 Pro Controller. That brings the price down to $82.99 with a 90-day warranty, which is $7 off its usual tag and one of the lowest prices we’ve seen for a non-refurbished edition [&#8230;]",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-        "url": "https://github.com/rfgplk/fibmalloc",
-        "source": "Hacker News Front",
-        "published": "2026-12-15T17:26:23+00:00",
-        "summary": "Article URL: https://github.com/rfgplk/fibmalloc\nComments URL: https://news.ycombinator.com/item?id=50907779\nPoints: 30\n# Comments: 7",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Tesla gets green light to sell its assisted driving software across the EU",
-        "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-        "source": "TechCrunch",
-        "published": "2026-12-15T17:25:56+00:00",
-        "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
-        "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+        "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
+        "url": "https://www.wired.com/story/best-laptop-deals-december-2026/",
         "source": "Wired",
-        "published": "2026-12-15T17:24:20+00:00",
-        "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
+        "published": "2026-12-16T10:45:00+00:00",
+        "summary": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
-        "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+        "title": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
+        "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
+        "source": "Wired",
+        "published": "2026-12-16T10:30:00+00:00",
+        "summary": "Popular far-right figures like Nick Fuentes believe they control the youth vote the GOP needs to win the presidency in 2028—and they may have found their candidate in John McEntee.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Pwned Rewind: Your Data Breach History in Review",
+        "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
         "source": "Hacker News Front",
-        "published": "2026-12-15T17:11:48+00:00",
-        "summary": "Article URL: https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/\nComments URL: https://news.ycombinator.com/item?id=50907564\nPoints: 6\n# Comments: 1",
+        "published": "2026-12-16T10:19:51+00:00",
+        "summary": "Article URL: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/\nComments URL: https://news.ycombinator.com/item?id=50917420\nPoints: 6\n# Comments: 0",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+        "url": "https://cloud-lab-lovis.vercel.app",
+        "source": "Hacker News Front",
+        "published": "2026-12-16T10:14:21+00:00",
+        "summary": "Article URL: https://cloud-lab-lovis.vercel.app\nComments URL: https://news.ycombinator.com/item?id=50917360\nPoints: 16\n# Comments: 0",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Introducing AI @ Work",
+        "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+        "source": "MIT Technology Review",
+        "published": "2026-12-16T10:00:00+00:00",
+        "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Fiat EV for €9990",
+        "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+        "source": "Hacker News Front",
+        "published": "2026-12-16T09:57:20+00:00",
+        "summary": "Article URL: https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore\nComments URL: https://news.ycombinator.com/item?id=50917218\nPoints: 59\n# Comments: 62",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+        "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+        "source": "Hacker News Front",
+        "published": "2026-12-16T09:15:56+00:00",
+        "summary": "Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444\nComments URL: https://news.ycombinator.com/item?id=50916885\nPoints: 26\n# Comments: 7",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+        "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+        "source": "Hacker News Front",
+        "published": "2026-12-16T09:09:48+00:00",
+        "summary": "Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/\nComments URL: https://news.ycombinator.com/item?id=50916849\nPoints: 55\n# Comments: 25",
         "thumbnail": "",
         "extras": {}
       }
@@ -186,43 +186,10 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "[점프업G] 개발자 단 두 명, ‘이펙트웨이브’의 글로벌 게임 도전기",
-        "url": "https://byline.network/2026/12/15-692/",
-        "source": "ByLine Network",
-        "published": "2026-12-15T15:10:00+00:00",
-        "summary": "두 명의 개발자만으로 글로벌 모바일 게임 시장에 뛰어든 국내 인디게임 개발사가 있다. 회사가 선보인 모바일 게임은 출시 약 한 달 만에 누적 다운로드 6만건을 기록했다. 전체 다운로드 중 30% 이상은 브라질에서 발생했고 매출 절반가량은 국내에서 나왔다. 국가별 성향에 따라 전략을 달리하며 글로벌 시장을 공략 중인 이펙트웨이브 얘기다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "로그프레소 “오픈 XDR에 AI 관제 결합…2027년 ‘자율 방어’ 추진”",
-        "url": "https://byline.network/2026/12/15-691/",
-        "source": "ByLine Network",
-        "published": "2026-12-15T13:32:55+00:00",
-        "summary": "“기계의 속도로 막지 않으면 더 이상 사이버 팬데믹에 대응할 수가 없습니다. 보안 장비가 어떤 공격을 왜 놓쳤는지 AI가 스스로 분석하고, 탐지 규칙을 보완한 뒤 다시 검증하는 일까지 맡아야 합니다. 양봉열 로그프레소 대표는 15일 서울 마포구 본사에서 열린 ‘로그프레소 미디어데이 2026’에서 이같이 강조했다. 인공지능(AI)으로 사이버 공격은 빨라지고 공격 범위도 넓어졌지만 기업의 대응은 여전히 더디다는 진단이다. 공격자는 새로 드러난 취약점을 곧바로 노릴 수 있다. 반면 기업은 보안 패치가 나와도 기존 시스템과 호환되는지, 서비스에 지장이 없는지부터 살펴야 한다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
-        "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
-        "source": "Crunchbase News",
-        "published": "2026-12-15T12:00:50+00:00",
-        "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "Efficiency over scale: How European AI startups are rethinking sovereignty",
-        "url": "https://sifted.eu/articles/european-ai-startups-rethinking-sovereignty-brnd/",
+        "title": "The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires",
+        "url": "https://sifted.eu/articles/the-2027-burn-list/",
         "source": "Sifted (EU startups)",
-        "published": "2026-12-15T11:58:17+00:00",
+        "published": "2026-12-16T10:40:07+00:00",
         "summary": "",
         "thumbnail": "",
         "extras": {}
@@ -230,10 +197,43 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "What does the digital euro mean for fintech?",
-        "url": "https://sifted.eu/articles/what-does-the-digital-euro-mean-for-fintech/",
+        "title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’",
+        "url": "https://byline.network/2026/12/16-762/",
+        "source": "ByLine Network",
+        "published": "2026-12-16T09:49:54+00:00",
+        "summary": "마이크로소프트가 기업의 인공지능(AI) 전환 전략으로 모델 자체의 성능 경쟁을 넘어 기업 고유의 인텔리전스와 업무 환경을 결합한 ‘프런티어 생태계(Frontier Ecosystem)’ 구축 중요성을 강조했다. AI를 단순한 업무 보조 도구가 아닌 기업의 운영체계로 발전시키고, 사람의 역량과 기업의 지식 자산을 AI에 연결해 실질적인 비즈니스 성과를 창출해야 한다는 것이다. 이를 실현하기 위한 프런티어 생태계 주요 요소로 ▲휴먼 앰비션(Human Ambition, 인간의 야망) ▲인텔리전스(Intelligence, 지능) ▲트러스트(Trust, 신뢰) 3가지를 제시했다. 한국마이크로소프트는 16일 서울 여의도 콘래드 호텔에서 ‘마이크로소프트 이그나이트: 새로운 가능성의 시작(Ignite 2026 Korea R",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "살을 내주고 뼈를 취한다…카카오의 AI 커머스 전략",
+        "url": "https://byline.network/2026/12/kakao-ai-agent/",
+        "source": "ByLine Network",
+        "published": "2026-12-16T09:46:40+00:00",
+        "summary": "카카오가 인공지능(AI) 에이전트를 앞세워 카카오톡을 외부 사업자의 판매 채널로 개방합니다. 톡스토어 등 카카오의 자체 커머스 서비스에 입점하지 않고도 자사몰을 카카오의 AI 에이전트와 연동하면 상품을 판매할 수 있습니다. 소비자는 카카오톡 채팅방을 벗어나지 않고 AI에 상품을 추천받고 주문부터 결제까지 마칠 수 있습니다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "홍승균 에브리존 대표 “일상이 된 AI 해킹 시대, 공장 중단만은 막아야”",
+        "url": "https://byline.network/2026/12/14-689/",
+        "source": "ByLine Network",
+        "published": "2026-12-16T05:31:30+00:00",
+        "summary": "최근 인공지능(AI)을 활용한 해킹과 잇따른 정보 유출 사고로, 어떤 정보가 얼마나 빠져 나갔는지에 많은 관심이 쏠린다. 하지만 당장 기업에 더 큰 피해를 안길 수 있는 게 있다. 바로 데이터를 암호화해 업무를 마비시키는 랜섬웨어다. 생산과 업무에 필요한 데이터가 암호화되면 정보가 밖으로 새지 않아도 공장의 시스템은 멈춘다. 홍승균 에브리존 대표는 바이라인네트워크와의 인터뷰에서 “랜섬웨어가 해킹 사고 대응에 필요한 시스템까지 멈춰 세울 수 있다”며 “메일도 열 수 없고, 유출 신고도 기관에 해야 되는데 통보도 못한다”라고 말했다. 이메일과 백업 시스템까지 암호화하면 피해 사실을 알리는 일과 데이터 복구 모두 차질을 빚을 수 있다는 설명이다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "The DeepMind ethos reshaping London's tech scene",
+        "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/",
         "source": "Sifted (EU startups)",
-        "published": "2026-12-15T11:00:09+00:00",
+        "published": "2026-12-16T05:00:37+00:00",
         "summary": "",
         "thumbnail": "",
         "extras": {}
@@ -241,38 +241,83 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "정부가 ‘보안 특화 AI’에 1200억을 투자하는 이유",
-        "url": "https://byline.network/2026/12/15-684/",
-        "source": "ByLine Network",
-        "published": "2026-12-15T07:29:02+00:00",
-        "summary": "정부가 내년 1200억원을 투입해 국산 사이버보안 특화 인공지능(AI) 생태계 구축에 나선다. AI를 활용한 사이버 공격이 고도화하는 가운데 국내 보안산업의 기술 자립 기반을 마련하고, 국산 AI를 실제 보안 현장에 정착시키겠다는 구상이다. 과학기술정보통신부(과기정통부)와 한국인터넷진흥원(KISA)은 15일 서울 중구 한국프레스센터에서 사이버보안 특화 AI 모델 연계 사업설명회를 열고 구체적인 사업 추진 방향을 공개했다.",
+        "title": "The corporates that made their first bets on European tech in 2026",
+        "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/",
+        "source": "Sifted (EU startups)",
+        "published": "2026-12-16T05:00:29+00:00",
+        "summary": "",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "[인터뷰] AI가 일하는 시대, 소프트웨어 회사는 무엇을 팔아야 할까",
-        "url": "https://byline.network/2026/12/crewon-ai/",
-        "source": "ByLine Network",
-        "published": "2026-12-15T07:26:25+00:00",
-        "summary": "대부분의 기업은 업무에 필요한 소프트웨어를 구매한다. 전사적자원관리(ERP), 고객관계관리(CRM), 인사관리(HCM), 그룹웨어 등이 대표적이다. 이들 소프트웨어를 이용하는 주체는 사람이다. 회계 담당자는 ERP로 매출과 원가를 분석하고, 영업 및 마케팅 담당자는 CRM을 활용해 고객을 관리하는 식이다.\n\n앞으로는 사람이 하던 업무의 상당 부분을 인공지능(AI) 에이전트가 수행하는 시대가 올 것이다. 자연스럽게 소프트웨어를 이용하는 주체도 달라진다.",
+        "title": "Inside the British Business Bank’s £2.5bn-a-year investment push as it becomes UK tech’s top growth investor",
+        "url": "https://sifted.eu/articles/british-business-bank-2026-investments/",
+        "source": "Sifted (EU startups)",
+        "published": "2026-12-16T05:00:15+00:00",
+        "summary": "",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "[주간 리포트 500호] 아마존 에르고, 48시간의 열기와 그 후",
-        "url": "https://byline.network/2026/12/13-733/",
-        "source": "ByLine Network",
-        "published": "2026-12-15T06:24:06+00:00",
-        "summary": "바이라인 주간 프리미엄 트렌드 리포트 500호가 발간됐습니다. 2016년 12월 초 첫 호를 발행해 무려 만 10년을 넘겨 꾸준히 발행하게 되었습니다. 일간 바이라인과 별개의 유료 구독 서비스인 주간 트렌드 리포트를 구독해주신 독자여러분께 진심으로 감사드립니다. 이번 호 딥다이브에서는 ‘아마존 에르고, 48시간의 열기와 그 후’를 다뤘습니다. 그밖에 놓치지 말았어야 할 국내외 IT 이슈들이 무엇이 있었는지 ▲전기·전자 ▲인터넷·콘텐츠·게임 ▲커머스 물류 ▲디지털 금융 ▲인공지능 ▲엔터프라이즈 IT 등 분야별 핫토픽과 옐로스토리에서 확인하세요.",
+        "title": "출범 10년 코스포 “2027년을 글로벌 스타트업 강국 원년으로”…정책·실증·글로벌 등 5대 실행 방향 제시",
+        "url": "https://platum.kr/archives/301343?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b6%259c%25eb%25b2%2594-10%25eb%2585%2584-%25ec%25bd%2594%25ec%258a%25a4%25ed%258f%25ac-2027%25eb%2585%2584%25ec%259d%2584-%25ea%25b8%2580%25eb%25a1%259c%25eb%25b2%258c-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ea%25b0%2595%25ea%25b5%25ad-%25ec%259b%2590%25eb%2585%2584",
+        "source": "Platum",
+        "published": "2026-12-16T04:39:57+00:00",
+        "summary": "출범 10년을 맞은 코리아스타트업포럼(코스포)이 내년을 &#8216;글로벌 스타트업 강국으로 가는 원년&#8217;으로 삼겠다며 5대 실행 방향을 내놨다. 정책·입법, AI 기술 실증, 지역·글로벌 확장, 창업가 신뢰, 맞춤형 멤버십이다. 김재원 코스포 의장은 15일 서울 팁스타운에서 열린 연말 행사에서 이를 소개하고, &#8216;스타트업 강국을 만드는 압도적 실행조직&#8217;을 코스포의 내년 지향점으로 제시했다. 다섯 방향은 코스포가 올해 해 온 일의 연장선에 있다. 최지영 ... 더 읽기",
         "thumbnail": "",
         "extras": {}
       }
     ],
     "videos": [
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Could Israel Be Headed for Civil War?",
+        "url": "https://www.youtube.com/watch?v=qSIP1Jv0Z2Y",
+        "source": "TLDR News Global",
+        "published": "2026-12-16T10:00:14+00:00",
+        "summary": "Take back your privacy - start using Proton Mail for free: http://proton.me/tldr\n\nOrder Too Long: Winter 2026: https://toolong.news/TL010\n\nIsrael has been rocked by violent protests led by Netanyahu against Gadi Eisenkot's new government, with no sign of stopping. In this video, we're taking a look ",
+        "thumbnail": "https://i2.ytimg.com/vi/qSIP1Jv0Z2Y/hqdefault.jpg",
+        "extras": {
+          "theme": "news",
+          "videoId": "qSIP1Jv0Z2Y",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "상용 AI글래스로 컨닝하면 걸릴 수밖에 없는 이유 (전진수 볼드스텝 대표)",
+        "url": "https://www.youtube.com/watch?v=KSNVLhYRkSc",
+        "source": "티타임즈TV",
+        "published": "2026-12-16T09:00:10+00:00",
+        "summary": "올해 수능부터 스마트 안경은 시험장 반입 금지 물품이 됐습니다. 대학 논술 시험에서 AI 안경을 쓴 수험생이 적발되면서, 삼성 AI 안경이 막 나온 한국에서 AI 안경은 '커닝 안경'이라는 꼬리표부터 달았죠. \n\n그런데 AI 안경을 먼저 쓰기 시작한 중국의 분위기는 조금 다릅니다. 중국도 시험 부정은 철저히 막지만, AI 안경을 누구나 AI를 쓸 수 있게 해주는 중요한 도구로 받아들입니다. 회의에 안경을 쓰고 들어가 자연스럽게 이야기하고, 사진이나 영상을 찍을 땐 \"찍어도 됩니까?\" 하고 먼저 묻는 식으로 쓰는 법이 문화가 돼 가고",
+        "thumbnail": "https://i4.ytimg.com/vi/KSNVLhYRkSc/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "KSNVLhYRkSc",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "The Best Startup Ideas Pick You",
+        "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
+        "source": "Y Combinator",
+        "published": "2026-12-15T22:13:03+00:00",
+        "summary": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to. Larry and Sergey wanted to find things on the internet.\n\nPG on where great startup ideas come from:\n\n“Ideally, the way founders find ideas is the idea grows very organically out of their own experience, right? They'",
+        "thumbnail": "https://i3.ytimg.com/vi/b4smxP8kHJo/hqdefault.jpg",
+        "extras": {
+          "theme": "innovation",
+          "videoId": "b4smxP8kHJo",
+          "via": "rss"
+        }
+      },
       {
         "category": "videos",
         "kind": "video",
@@ -306,7 +351,7 @@
       {
         "category": "videos",
         "kind": "video",
-        "title": "AI Startups Need To Find Product Market Fit Every Quarter",
+        "title": "How DoorDash Is Building For The Agentic Era",
         "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
         "source": "Y Combinator",
         "published": "2026-12-15T15:00:13+00:00",
@@ -375,51 +420,6 @@
         "extras": {
           "theme": "analysis",
           "videoId": "lzlI-O3it9c",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "The Earth Is Crashing Into Something",
-        "url": "https://www.youtube.com/shorts/dHW0eJA9cwA",
-        "source": "Cleo Abram",
-        "published": "2026-12-14T15:17:22+00:00",
-        "summary": "The Earth is about to crash through with a billion tons of rock…\n\nIt’s left behind by a cosmic neighbor. Meteor showers are most commonly trails of dust and rock thrown from icy comets as they creep closer to the sun and graze our orbit. We pass through these events annually, but the Geminid Meteor ",
-        "thumbnail": "https://i1.ytimg.com/vi/dHW0eJA9cwA/hqdefault.jpg",
-        "extras": {
-          "theme": "trend",
-          "videoId": "dHW0eJA9cwA",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Why America’s Two-Party System Is So Hard to Break",
-        "url": "https://www.youtube.com/watch?v=aFsXaS3C7_I",
-        "source": "TLDR News Global",
-        "published": "2026-12-14T10:00:09+00:00",
-        "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr\n\nOrder Too Long: Winter 2026: https://toolong.news/TL010\n\nWe take a closer look at the US’s two-party system, understand why smaller parties have str",
-        "thumbnail": "https://i2.ytimg.com/vi/aFsXaS3C7_I/hqdefault.jpg",
-        "extras": {
-          "theme": "news",
-          "videoId": "aFsXaS3C7_I",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "머스크가 K-주식시장에서 배워야 하는 것",
-        "url": "https://www.youtube.com/watch?v=8v6IGo-qLr8",
-        "source": "슈카월드",
-        "published": "2026-12-14T09:23:13+00:00",
-        "summary": "0:00 12월 7일, 스페이스X 테슬라 합병 실패 발표\n3:01 이 합병은 누구를 위한 합병인가?\n9:18 합병은 왜 실패했는가\n19:46 '의무공개매수제도' 국회 논의 중",
-        "thumbnail": "https://i1.ytimg.com/vi/8v6IGo-qLr8/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "8v6IGo-qLr8",
           "via": "rss"
         }
       }
