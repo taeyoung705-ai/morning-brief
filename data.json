@@ -1,93 +1,93 @@
 {
-  "generated_at": "2026-12-16T10:59:41.250245+00:00",
+  "generated_at": "2026-12-17T04:40:28.279301+00:00",
   "interests": "- 국제 정세를 파악할 수 있는 해외 뉴스\n- 공신력 있는 해외 매체의 분석/해설 영상\n- 혁신적인 사업, 새로운 기술 아이디어\n- 실제 혁신 기업의 케이스 스터디\n- 글로벌 테크 트렌드\n- 해외 스타트업의 기술혁신 트렌드\n- 국내 스타트업 기업 트렌드",
   "sections": {
     "world": [
       {
         "category": "world",
         "kind": "article",
-        "title": "These Countries Are Trying to Keep Children Off Social Media",
-        "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
-        "source": "NYT World",
-        "published": "2026-12-16T10:57:50+00:00",
-        "summary": "Italy has barred anyone under 13 from using social media, joining other nations making similar efforts. Whether the bans will work is not yet clear.",
+        "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+        "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-17T04:29:46+00:00",
+        "summary": "South Korea is offering its entire population free AI agents that can make calls, book train tickets and more.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
-        "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+        "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
+        "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
         "source": "The Guardian World",
-        "published": "2026-12-16T10:14:40+00:00",
-        "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit We are getting first pictures from the prisoners swap in Belarus, which should be well under way by now…But the ⁠Kremlin said that there ⁠are no ⁠plans for Kushner and Witkoff to come to ⁠Moscow after ​a ‌large-scale ‌US-brokered exchange of Russian ‌and Ukrainian ",
+        "published": "2026-12-17T04:29:22+00:00",
+        "summary": "Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new yearGet our breaking news email, free app or daily news podcastThe unemployment rate has dropped to 4.8% in November from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year.The number of employed Australians climbed by 1",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
-        "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+        "title": "Arabs bear the brunt of anti-govt protests in Israel",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-17T04:17:18+00:00",
+        "summary": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "PSG beat Sundowns to retain Intercontinental Cup title",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-17T03:48:46+00:00",
+        "summary": "Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Victorian Labor accused of ‘learning nothing’ from election drubbing as members denied a say in picking new leader",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-labor-election-defeat-new-leadership-vote-uncontested",
+        "source": "The Guardian World",
+        "published": "2026-12-17T03:47:53+00:00",
+        "summary": "Labor sources say former deputy premier Gabrielle Williams and St Albans MP Natalie Suleyman will be elected unopposed by the party’s caucusVictorian election results: map and seat countsGet our daily political email, free app or daily news podcast Victorian Labor has been accused of having “learned nothing” from its brutal election drubbing, with rank and file members denied a say in who becomes ",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
+        "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+        "source": "The Guardian World",
+        "published": "2026-12-17T03:46:24+00:00",
+        "summary": "Follow the latest news about data breaches todayParliamentary inquiry weighing up Australia’s preparedness in face of crisesLiberal senator Dave Sharma, who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important.In Australia, we do have a relatively concentrated market structure, particularly in areas like supermar",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "India and EU sign trade deal covering 2 billion people",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-17T03:35:09+00:00",
+        "summary": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+        "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
         "source": "NYT World",
-        "published": "2026-12-16T10:11:10+00:00",
-        "summary": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
-        "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-        "source": "NYT World",
-        "published": "2026-12-16T10:07:06+00:00",
-        "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Tribal protesters demanding land and jobs storm India state parliament",
-        "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-16T10:02:47+00:00",
-        "summary": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "2026-12-16T10:02:36+00:00",
-        "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
-        "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-16T10:01:50+00:00",
-        "summary": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-        "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-16T09:48:44+00:00",
-        "summary": "Prime Minister Andy Burnham has promised a &#039;robust&#039; response to the cyberattack, allegedly carried out by Russia.",
+        "published": "2026-12-17T03:24:27+00:00",
+        "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
         "thumbnail": "",
         "extras": {}
       }
@@ -96,88 +96,88 @@
       {
         "category": "tech",
         "kind": "article",
-        "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
-        "url": "https://www.wired.com/story/best-laptop-deals-december-2026/",
-        "source": "Wired",
-        "published": "2026-12-16T10:45:00+00:00",
-        "summary": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
-        "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
-        "source": "Wired",
-        "published": "2026-12-16T10:30:00+00:00",
-        "summary": "Popular far-right figures like Nick Fuentes believe they control the youth vote the GOP needs to win the presidency in 2028—and they may have found their candidate in John McEntee.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Pwned Rewind: Your Data Breach History in Review",
-        "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+        "title": "A woman buried in France 23k years ago carried Siberian DNA",
+        "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
         "source": "Hacker News Front",
-        "published": "2026-12-16T10:19:51+00:00",
-        "summary": "Article URL: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/\nComments URL: https://news.ycombinator.com/item?id=50917420\nPoints: 6\n# Comments: 0",
+        "published": "2026-12-17T01:49:38+00:00",
+        "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\nComments URL: https://news.ycombinator.com/item?id=50929378\nPoints: 22\n# Comments: 3",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-        "url": "https://cloud-lab-lovis.vercel.app",
+        "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+        "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+        "source": "TechCrunch",
+        "published": "2026-12-17T01:25:21+00:00",
+        "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+        "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
         "source": "Hacker News Front",
-        "published": "2026-12-16T10:14:21+00:00",
-        "summary": "Article URL: https://cloud-lab-lovis.vercel.app\nComments URL: https://news.ycombinator.com/item?id=50917360\nPoints: 16\n# Comments: 0",
+        "published": "2026-12-17T01:12:08+00:00",
+        "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x\nComments URL: https://news.ycombinator.com/item?id=50928992\nPoints: 84\n# Comments: 10",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Introducing AI @ Work",
-        "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-        "source": "MIT Technology Review",
-        "published": "2026-12-16T10:00:00+00:00",
-        "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;",
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "source": "TechCrunch",
+        "published": "2026-12-17T01:09:22+00:00",
+        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Fiat EV for €9990",
-        "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "source": "TechCrunch",
+        "published": "2026-12-17T00:21:58+00:00",
+        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214",
         "source": "Hacker News Front",
-        "published": "2026-12-16T09:57:20+00:00",
-        "summary": "Article URL: https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore\nComments URL: https://news.ycombinator.com/item?id=50917218\nPoints: 59\n# Comments: 62",
+        "published": "2026-12-17T00:04:32+00:00",
+        "summary": "https://agus.red/DirtyWrap\n\nComments URL: https://news.ycombinator.com/item?id=50928210\nPoints: 207\n# Comments: 69",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-        "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+        "title": "CU scientists discover first new land mammal from the US in 8 decades",
+        "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
         "source": "Hacker News Front",
-        "published": "2026-12-16T09:15:56+00:00",
-        "summary": "Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444\nComments URL: https://news.ycombinator.com/item?id=50916885\nPoints: 26\n# Comments: 7",
+        "published": "2026-12-16T23:45:36+00:00",
+        "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades\nComments URL: https://news.ycombinator.com/item?id=50927987\nPoints: 58\n# Comments: 5",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-        "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "url": "https://news.ycombinator.com/item?id=50927980",
         "source": "Hacker News Front",
-        "published": "2026-12-16T09:09:48+00:00",
-        "summary": "Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/\nComments URL: https://news.ycombinator.com/item?id=50916849\nPoints: 55\n# Comments: 25",
+        "published": "2026-12-16T23:44:46+00:00",
+        "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up",
         "thumbnail": "",
         "extras": {}
       }
@@ -186,93 +186,168 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires",
-        "url": "https://sifted.eu/articles/the-2027-burn-list/",
-        "source": "Sifted (EU startups)",
-        "published": "2026-12-16T10:40:07+00:00",
-        "summary": "",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’",
-        "url": "https://byline.network/2026/12/16-762/",
+        "title": "디캠프, 스케일업 프로그램 ‘배치’ 9기 스타트업 10개사 선정",
+        "url": "https://byline.network/2026/12/32427842392734/",
         "source": "ByLine Network",
-        "published": "2026-12-16T09:49:54+00:00",
-        "summary": "마이크로소프트가 기업의 인공지능(AI) 전환 전략으로 모델 자체의 성능 경쟁을 넘어 기업 고유의 인텔리전스와 업무 환경을 결합한 ‘프런티어 생태계(Frontier Ecosystem)’ 구축 중요성을 강조했다. AI를 단순한 업무 보조 도구가 아닌 기업의 운영체계로 발전시키고, 사람의 역량과 기업의 지식 자산을 AI에 연결해 실질적인 비즈니스 성과를 창출해야 한다는 것이다. 이를 실현하기 위한 프런티어 생태계 주요 요소로 ▲휴먼 앰비션(Human Ambition, 인간의 야망) ▲인텔리전스(Intelligence, 지능) ▲트러스트(Trust, 신뢰) 3가지를 제시했다. 한국마이크로소프트는 16일 서울 여의도 콘래드 호텔에서 ‘마이크로소프트 이그나이트: 새로운 가능성의 시작(Ignite 2026 Korea R",
+        "published": "2026-12-17T04:35:14+00:00",
+        "summary": "스타트업 성장 파트너 디캠프는 스케일업 프로그램인  ‘디캠프 배치’ 9기에 참여할 스타트업 총 10개를 선정했다고 17일 밝혔다.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "살을 내주고 뼈를 취한다…카카오의 AI 커머스 전략",
-        "url": "https://byline.network/2026/12/kakao-ai-agent/",
+        "title": "Revolut launches credit cards in the UK",
+        "url": "https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/",
+        "source": "Sifted (EU startups)",
+        "published": "2026-12-17T00:01:40+00:00",
+        "summary": "",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "Announcing YC Top Companies 2026",
+        "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/",
+        "source": "Y Combinator Blog",
+        "published": "2026-12-16T17:29:00+00:00",
+        "summary": "Today we're excited to share the 2026 YC Top Companies list. The list includes the 100 most valuable private YC companies as of November 1, 2026.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
+        "url": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
+        "source": "Sifted (EU startups)",
+        "published": "2026-12-16T15:53:23+00:00",
+        "summary": "",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion",
+        "url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
+        "source": "Sifted (EU startups)",
+        "published": "2026-12-16T14:25:09+00:00",
+        "summary": "",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "“해외 AI 모델에만 의존해선 안 돼”…K-콘텐츠의 AI 전환 과제는",
+        "url": "https://byline.network/2026/12/16-766/",
         "source": "ByLine Network",
-        "published": "2026-12-16T09:46:40+00:00",
-        "summary": "카카오가 인공지능(AI) 에이전트를 앞세워 카카오톡을 외부 사업자의 판매 채널로 개방합니다. 톡스토어 등 카카오의 자체 커머스 서비스에 입점하지 않고도 자사몰을 카카오의 AI 에이전트와 연동하면 상품을 판매할 수 있습니다. 소비자는 카카오톡 채팅방을 벗어나지 않고 AI에 상품을 추천받고 주문부터 결제까지 마칠 수 있습니다.",
+        "published": "2026-12-16T13:04:38+00:00",
+        "summary": "16일 국회의원회관 제2세미나실에서 열린 ‘AI 전환 시대, 콘텐츠 산업의 미래를 설계하다’ 정책 토론회에서 나온 말이다. 이날 행사는 국회 문화체육관광위원장 이재정 의원실이 주최하고 한국인공지능콘텐츠산업협회 준비위원회가 주관했다. 참석자들은 K-콘텐츠가 AI 시대에 경쟁력을 유지하려면 콘텐츠 산업과 AI 기술이 함께 성장할 수 있는 생태계를 구축해야 한다고 입을 모았다. 콘텐츠 제작에 특화된 AI 기술을 확보하고 이를 사업화로 연결하며 기업과 창작자를 뒷받침할 진흥 체계를 마련해야 한다는 것이다.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "홍승균 에브리존 대표 “일상이 된 AI 해킹 시대, 공장 중단만은 막아야”",
-        "url": "https://byline.network/2026/12/14-689/",
-        "source": "ByLine Network",
-        "published": "2026-12-16T05:31:30+00:00",
-        "summary": "최근 인공지능(AI)을 활용한 해킹과 잇따른 정보 유출 사고로, 어떤 정보가 얼마나 빠져 나갔는지에 많은 관심이 쏠린다. 하지만 당장 기업에 더 큰 피해를 안길 수 있는 게 있다. 바로 데이터를 암호화해 업무를 마비시키는 랜섬웨어다. 생산과 업무에 필요한 데이터가 암호화되면 정보가 밖으로 새지 않아도 공장의 시스템은 멈춘다. 홍승균 에브리존 대표는 바이라인네트워크와의 인터뷰에서 “랜섬웨어가 해킹 사고 대응에 필요한 시스템까지 멈춰 세울 수 있다”며 “메일도 열 수 없고, 유출 신고도 기관에 해야 되는데 통보도 못한다”라고 말했다. 이메일과 백업 시스템까지 암호화하면 피해 사실을 알리는 일과 데이터 복구 모두 차질을 빚을 수 있다는 설명이다.",
+        "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+        "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+        "source": "Crunchbase News",
+        "published": "2026-12-16T12:00:45+00:00",
+        "summary": "A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year. The board’s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropic went public last month and took its nearly $1 trillion private valuation with it.  Thirteen of November’s [&#8230;]",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "The DeepMind ethos reshaping London's tech scene",
-        "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/",
+        "title": "The hidden cost of deciding fast: why leaders misread their own pressure",
+        "url": "https://sifted.eu/articles/hidden-cost-of-deciding-fast-brnd/",
         "source": "Sifted (EU startups)",
-        "published": "2026-12-16T05:00:37+00:00",
+        "published": "2026-12-16T11:11:39+00:00",
         "summary": "",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "The corporates that made their first bets on European tech in 2026",
-        "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/",
-        "source": "Sifted (EU startups)",
-        "published": "2026-12-16T05:00:29+00:00",
-        "summary": "",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "Inside the British Business Bank’s £2.5bn-a-year investment push as it becomes UK tech’s top growth investor",
-        "url": "https://sifted.eu/articles/british-business-bank-2026-investments/",
-        "source": "Sifted (EU startups)",
-        "published": "2026-12-16T05:00:15+00:00",
-        "summary": "",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "출범 10년 코스포 “2027년을 글로벌 스타트업 강국 원년으로”…정책·실증·글로벌 등 5대 실행 방향 제시",
-        "url": "https://platum.kr/archives/301343?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b6%259c%25eb%25b2%2594-10%25eb%2585%2584-%25ec%25bd%2594%25ec%258a%25a4%25ed%258f%25ac-2027%25eb%2585%2584%25ec%259d%2584-%25ea%25b8%2580%25eb%25a1%259c%25eb%25b2%258c-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ea%25b0%2595%25ea%25b5%25ad-%25ec%259b%2590%25eb%2585%2584",
-        "source": "Platum",
-        "published": "2026-12-16T04:39:57+00:00",
-        "summary": "출범 10년을 맞은 코리아스타트업포럼(코스포)이 내년을 &#8216;글로벌 스타트업 강국으로 가는 원년&#8217;으로 삼겠다며 5대 실행 방향을 내놨다. 정책·입법, AI 기술 실증, 지역·글로벌 확장, 창업가 신뢰, 맞춤형 멤버십이다. 김재원 코스포 의장은 15일 서울 팁스타운에서 열린 연말 행사에서 이를 소개하고, &#8216;스타트업 강국을 만드는 압도적 실행조직&#8217;을 코스포의 내년 지향점으로 제시했다. 다섯 방향은 코스포가 올해 해 온 일의 연장선에 있다. 최지영 ... 더 읽기",
         "thumbnail": "",
         "extras": {}
       }
     ],
     "videos": [
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Go deep on one thing.",
+        "url": "https://www.youtube.com/shorts/QLEO98fUQZY",
+        "source": "a16z",
+        "published": "2026-12-16T18:00:34+00:00",
+        "summary": "Mira Murati CEO of Thinking Machines on why going deep on one subject pays off well beyond that subject.\n\nThe argument: the payoff isn't just the expertise. Going all the way into one topic teaches a way of learning, and that carries over to whatever comes next.",
+        "thumbnail": "https://i2.ytimg.com/vi/QLEO98fUQZY/hqdefault.jpg",
+        "extras": {
+          "theme": "innovation",
+          "videoId": "QLEO98fUQZY",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+        "url": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
+        "source": "All-In Podcast",
+        "published": "2026-12-16T17:00:35+00:00",
+        "summary": "(0:00) Amazon CEO Andy Jassy joins Friedberg!\n(1:25) Building AWS and Who Wins Enterprise AI\n(8:54) How AI Is Rewriting Software Engineering\n(13:17) Amazon's AI Stack and the $220B Infrastructure Bet\n(22:28) Power Limits, Data Center Backlash, and the China Race\n(33:15) AI's Near-Term Risk: Cybersec",
+        "thumbnail": "https://i4.ytimg.com/vi/cvQpGNXe4kw/hqdefault.jpg",
+        "extras": {
+          "theme": "analysis",
+          "videoId": "cvQpGNXe4kw",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "What is “El Niño” Anyway?",
+        "url": "https://www.youtube.com/shorts/LmwPeAITfZU",
+        "source": "Cleo Abram",
+        "published": "2026-12-16T15:04:44+00:00",
+        "summary": "Every 2 to 7 years meteorologists start talking about an “El Niño year.” We get the idea that this is going to create some weird weather, but what exactly drives this force? The answer lies in the Pacific ocean and some strange weather patterns that we still don’t fully understand. \n\nFor more, subsc",
+        "thumbnail": "https://i1.ytimg.com/vi/LmwPeAITfZU/hqdefault.jpg",
+        "extras": {
+          "theme": "trend",
+          "videoId": "LmwPeAITfZU",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
+        "url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
+        "source": "a16z",
+        "published": "2026-12-16T14:55:08+00:00",
+        "summary": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously learning software to biocomputing, medical robotics, and a new approac",
+        "thumbnail": "https://i4.ytimg.com/vi/GYrXuzZLoP4/hqdefault.jpg",
+        "extras": {
+          "theme": "innovation",
+          "videoId": "GYrXuzZLoP4",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "아시아 이민자 사망사건으로 도마 위에 오른 촉법소년 제도",
+        "url": "https://www.youtube.com/watch?v=9hx55f67KIE",
+        "source": "슈카월드",
+        "published": "2026-12-16T11:26:04+00:00",
+        "summary": "0:00 아시아 이민자 사망 사건으로 난리난 미국 뉴욕\n8:03 미국 촉법 연령에 대한 문제의식\n14:57 트럼프 '폭력 범죄 퇴치 위한 국가 협약 수립' 행정서명\n16:26 소위 '참교육' 컨텐츠로 가득했던 요즘\n21:10 대한민국 촉법소년 연령 13세로 하향",
+        "thumbnail": "https://i2.ytimg.com/vi/9hx55f67KIE/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "9hx55f67KIE",
+          "via": "rss"
+        }
+      },
       {
         "category": "videos",
         "kind": "video",
@@ -307,45 +382,15 @@
         "category": "videos",
         "kind": "video",
         "title": "The Best Startup Ideas Pick You",
-        "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
+        "url": "https://www.youtube.com/watch?v=b4smxP8kHJo",
         "source": "Y Combinator",
-        "published": "2026-12-15T22:13:03+00:00",
-        "summary": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to. Larry and Sergey wanted to find things on the internet.\n\nPG on where great startup ideas come from:\n\n“Ideally, the way founders find ideas is the idea grows very organically out of their own experience, right? They'",
-        "thumbnail": "https://i3.ytimg.com/vi/b4smxP8kHJo/hqdefault.jpg",
+        "published": "2026-12-15T22:13:03Z",
+        "summary": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to. Larry and Sergey wanted to find things on ...",
+        "thumbnail": "https://i.ytimg.com/vi/b4smxP8kHJo/mqdefault.jpg",
         "extras": {
           "theme": "innovation",
           "videoId": "b4smxP8kHJo",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "How a Bottle of Hot Sauce Started Instacart",
-        "url": "https://www.youtube.com/shorts/2ajG3xHUcoU",
-        "source": "a16z",
-        "published": "2026-12-15T17:00:19+00:00",
-        "summary": "Apoorva Mehta, co-founder of Instacart, on the bet behind Instacart.\n\nSource: Fireside chat with Elad Gil, 2023.",
-        "thumbnail": "https://i3.ytimg.com/vi/2ajG3xHUcoU/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "2ajG3xHUcoU",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
-        "url": "https://www.youtube.com/watch?v=1VSE7szTivg",
-        "source": "a16z",
-        "published": "2026-12-15T15:30:30+00:00",
-        "summary": "Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensity of AI is forcing Silicon Valley to rethink a playbook built for businesses where the marginal cost of adding a customer was close to zero.\n\nAlan explains how bottlenecks in power, ",
-        "thumbnail": "https://i2.ytimg.com/vi/1VSE7szTivg/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "1VSE7szTivg",
-          "via": "rss"
+          "via": "api"
         }
       },
       {
@@ -354,13 +399,13 @@
         "title": "How DoorDash Is Building For The Agentic Era",
         "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
         "source": "Y Combinator",
-        "published": "2026-12-15T15:00:13+00:00",
-        "summary": "DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual engineers at the company are using AI to complete migrations in two weeks that would once have taken a team an entire quarter.\n\nIn this conversation from Startup School Taipei, co-f",
-        "thumbnail": "https://i4.ytimg.com/vi/cg-hhrSNXtg/hqdefault.jpg",
+        "published": "2026-12-15T15:00:13Z",
+        "summary": "DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual ...",
+        "thumbnail": "https://i.ytimg.com/vi/cg-hhrSNXtg/mqdefault.jpg",
         "extras": {
           "theme": "innovation",
           "videoId": "cg-hhrSNXtg",
-          "via": "rss"
+          "via": "api"
         }
       },
       {
@@ -375,51 +420,6 @@
         "extras": {
           "theme": "news",
           "videoId": "4-TazdqyAbU",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "19년 권력에서 내려간 네타냐후 전 총리",
-        "url": "https://www.youtube.com/watch?v=eWecZQo_Hsw",
-        "source": "슈카월드",
-        "published": "2026-12-15T09:05:39+00:00",
-        "summary": "0:00 네타냐후 실각, 신임 총리 아이젠코트는 누구인가\n18:45 이번 선거의 최대 이슈 : 정부와 사법부 간의 관계",
-        "thumbnail": "https://i2.ytimg.com/vi/eWecZQo_Hsw/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "eWecZQo_Hsw",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "엔비디아가 SSD를 HBM처럼 쓰는 법",
-        "url": "https://www.youtube.com/watch?v=rE0ZylQ25Bo",
-        "source": "티타임즈TV",
-        "published": "2026-12-15T09:00:26+00:00",
-        "summary": "AI가 다뤄야 할 데이터가 늘면서 HBM만으로는 감당이 어려워지고 있습니다. GPU 옆에 붙일 수 있는 자리는 정해져 있고, 더 높이 쌓는 데도 한계가 있죠. 같은 용량이면 SSD보다 수십 배 비싸고, 물량도 모자랍니다.\n\n그래서 나온 게 SSD를 HBM처럼 써보자는 실험입니다. 엔비디아와 키옥시아가 GPU 72개짜리 서버에 SSD 144개를 붙였더니, GPU가 쓸 수 있는 공간이 80배 넘게 넓어졌습니다. 국내에서는 이게 HBM을 대체할 거라는 보도까지 나왔는데요. 정말 그런 건지, 오히려 그동안 조명을 덜 받았던 낸드에 열린 기",
-        "thumbnail": "https://i3.ytimg.com/vi/rE0ZylQ25Bo/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "rE0ZylQ25Bo",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "“Yikes”: Chamath Explains Why the Smart Money is Starting to Panic About AI",
-        "url": "https://www.youtube.com/shorts/lzlI-O3it9c",
-        "source": "All-In Podcast",
-        "published": "2026-12-14T20:01:12+00:00",
-        "summary": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
-        "thumbnail": "https://i1.ytimg.com/vi/lzlI-O3it9c/hqdefault.jpg",
-        "extras": {
-          "theme": "analysis",
-          "videoId": "lzlI-O3it9c",
           "via": "rss"
         }
       }
