@@ -1,93 +1,93 @@
 {
-  "generated_at": "2026-12-18T03:56:39.135014+00:00",
+  "generated_at": "2026-12-19T03:52:43.246776+00:00",
   "interests": "- 국제 정세를 파악할 수 있는 해외 뉴스\n- 공신력 있는 해외 매체의 분석/해설 영상\n- 혁신적인 사업, 새로운 기술 아이디어\n- 실제 혁신 기업의 케이스 스터디\n- 글로벌 테크 트렌드\n- 해외 스타트업의 기술혁신 트렌드\n- 국내 스타트업 기업 트렌드",
   "sections": {
     "world": [
       {
         "category": "world",
         "kind": "article",
-        "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-        "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-        "source": "The Guardian World",
-        "published": "2026-12-18T03:33:59+00:00",
-        "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leaderThe US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing.After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-        "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-        "source": "The Guardian World",
-        "published": "2026-12-18T03:18:18+00:00",
-        "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businessesAustralia cyber-attacks: what we know so farReader callout: tell us your experience with the Woolworths online outage and other cyber-attacksGet our breaking news email, free app or daily news podcastColes has urged customers",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
-        "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+        "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+        "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-18T03:11:46+00:00",
-        "summary": "Unpaid wages and job losses expose the human cost of Zimbabwe&#039;s diamond crisis.",
+        "published": "2026-12-19T03:28:14+00:00",
+        "summary": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres&#039;s term ends on December 31.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
-        "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-        "source": "The Guardian World",
-        "published": "2026-12-18T03:04:53+00:00",
-        "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarketGet our breaking news email, free app or daily news podcastWoolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia.More than 60 companies and government agencies have reported cyber-attacks so far in December,",
+        "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+        "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+        "source": "NYT World",
+        "published": "2026-12-19T03:25:47+00:00",
+        "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
-        "source": "The Guardian World",
-        "published": "2026-12-18T03:03:05+00:00",
-        "summary": "Virginia Bell’s report into antisemitism and social cohesion makes series of recommendations, including that all police forces establish armed rapid-response capacityGet our breaking news email, free app or daily news podcastThe royal commission into antisemitism says failures by New South Wales police and firearms licensing contributed to the Bondi beach terror attack, but cleared Asio and the fe",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Gabrielle Williams elected new Victorian Labor leader after crushing state election loss",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
-        "source": "The Guardian World",
-        "published": "2026-12-18T03:02:25+00:00",
-        "summary": "Natalie Suleyman named deputy leader as party of just nine MPs seeks to rebuildGet our breaking news email, free app or daily news podcastThe former Victorian deputy premier, Gabrielle Williams, has been elected to lead the Labor party following its crushing state election loss.The diminished Labor caucus met on Friday morning to elevate Williams to leader and St Albans MP, Natalie Suleyman, to de",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-        "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+        "title": "Bolivian teachers clash with police at rally against education reforms",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-18T02:37:58+00:00",
-        "summary": "Here is what to know about New York&#039;s juvenile justice laws and how they shape the cases of the three suspects.",
+        "published": "2026-12-19T03:16:04+00:00",
+        "summary": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "Rescue teams search for survivors after deadly landslide in Peru",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+        "title": "Secret burial sites found in Mexico amid outcry over missing",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-18T02:33:21+00:00",
-        "summary": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
+        "published": "2026-12-19T03:06:36+00:00",
+        "summary": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+        "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-19T02:44:29+00:00",
+        "summary": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+        "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-19T01:58:10+00:00",
+        "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "2026 in Pictures",
+        "url": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
+        "source": "NYT World",
+        "published": "2026-12-19T01:51:33+00:00",
+        "summary": "New York Times photographers showcase some of their most powerful images of 2026.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Belgian inmates stage prison break worthy of cinema",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-19T01:34:42+00:00",
+        "summary": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
         "thumbnail": "",
         "extras": {}
       }
@@ -96,88 +96,88 @@
       {
         "category": "tech",
         "kind": "article",
-        "title": "GCC, Clang and Rust string sorting is quadratically slow",
-        "url": "https://github.com/tczajka/slow-sort",
+        "title": "Ask HN: How can one help improve open models?",
+        "url": "https://news.ycombinator.com/item?id=50960937",
         "source": "Hacker News Front",
-        "published": "2026-12-18T02:14:33+00:00",
-        "summary": "Article URL: https://github.com/tczajka/slow-sort\nComments URL: https://news.ycombinator.com/item?id=50946046\nPoints: 4\n# Comments: 1",
+        "published": "2026-12-19T03:07:18+00:00",
+        "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\n\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 11\n# Comments: 1",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-        "source": "The Verge",
-        "published": "2026-12-18T02:01:55+00:00",
-        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "title": "Cybersecurity leaders are not alright",
+        "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
         "source": "TechCrunch",
-        "published": "2026-12-18T01:32:25+00:00",
-        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+        "published": "2026-12-19T02:45:00+00:00",
+        "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+        "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+        "source": "Hacker News Front",
+        "published": "2026-12-19T01:31:44+00:00",
+        "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 68\n# Comments: 39",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Muse Video 2",
+        "url": "https://dev.meta.ai/models/muse-video",
+        "source": "Hacker News Front",
+        "published": "2026-12-19T01:23:13+00:00",
+        "summary": "Article URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 56\n# Comments: 33",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "What Colossal didn’t say about its dire wolves",
+        "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
         "source": "TechCrunch",
-        "published": "2026-12-18T01:02:00+00:00",
-        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "published": "2026-12-19T01:10:18+00:00",
+        "summary": "The dire wolf story is coming apart.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Mathocalypse Tracker",
-        "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-        "source": "Hacker News Front",
-        "published": "2026-12-18T00:33:39+00:00",
-        "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/\nComments URL: https://news.ycombinator.com/item?id=50945279\nPoints: 77\n# Comments: 58",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "Π1: Expanding the Horizon of Physical Autonomy",
-        "url": "https://www.pi.website/blog/pi1",
-        "source": "Hacker News Front",
-        "published": "2026-12-18T00:32:18+00:00",
-        "summary": "Article URL: https://www.pi.website/blog/pi1\nComments URL: https://news.ycombinator.com/item?id=50945268\nPoints: 60\n# Comments: 9",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "tech",
-        "kind": "article",
-        "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-        "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+        "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+        "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
         "source": "The Verge",
-        "published": "2026-12-17T23:52:44+00:00",
-        "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
+        "published": "2026-12-18T23:47:42+00:00",
+        "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-        "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "source": "TechCrunch",
+        "published": "2026-12-18T23:43:27+00:00",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "tech",
+        "kind": "article",
+        "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+        "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
         "source": "Wired",
-        "published": "2026-12-17T23:18:08+00:00",
-        "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+        "published": "2026-12-18T23:41:56+00:00",
+        "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
         "thumbnail": "",
         "extras": {}
       }
@@ -186,21 +186,76 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "연쇄 AI 해킹 피해에…국가 사이버보안 체계, ‘상시 예방·능동 방어’ 중심 전환",
-        "url": "https://byline.network/2026/12/18-657/",
-        "source": "ByLine Network",
-        "published": "2026-12-18T02:39:32+00:00",
-        "summary": "정부가 AI 시대 전방위로 확산·고도화되는 사이버위협에 맞서 상시 예방과 능동 방어 중심으로 국가 보호 체계를 전환한다. 기존의 정기점검·사후제재 중심 대책에서 탈피해 선제적이고 능동적인 국가 보호역량을 확보한다는 목표로 ‘사이버보안·개인정보보호 종합대책’을 내놨다. 과학기술정보통신부와 개인정보보호위원회는 관계부처와 함께 논의, 의결한 ‘선제적·회복력 중심 사이버보안·개인정보보호 종합대책’을 18일 발표했다.",
+        "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+        "source": "Crunchbase News",
+        "published": "2026-12-18T20:53:14+00:00",
+        "summary": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "Burnham pushes AI sovereignty in 10-year plan for UK",
-        "url": "https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/",
+        "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+        "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+        "source": "Crunchbase News",
+        "published": "2026-12-18T12:00:56+00:00",
+        "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "[커머스BN] 카카오 비즈니스는 왜 AI에 공을 들이나",
+        "url": "https://byline.network/2026/12/18_29182773-2/",
+        "source": "ByLine Network",
+        "published": "2026-12-18T09:31:42+00:00",
+        "summary": "카카오는 이러한 변화 속에서도 소비자와 사업자가 만나는 공간이 카카오톡이 되도록 양측의 AI 에이전트를 연결하는 데 공을 들이고 있습니다. 지난 14일 카카오 비즈니스 페어와 ‘모두의 AI’ 발표, 16일 카나나 비즈니스 커넥트 출범식까지 일련의 행사를 관통하는 카카오의 비즈니스 전략입니다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "[현장] 인디게임 100팀 모은 스마일게이트…전시 넘어 창작자 육성",
+        "url": "https://byline.network/2026/12/18-660/",
+        "source": "ByLine Network",
+        "published": "2026-12-18T08:26:58+00:00",
+        "summary": "18일 오전 서울 강남구 세텍(SETEC) 제1·2전시장 앞. 매서운 추위에도 행사 개막 전부터 ‘비버롹스 2026’을 찾은 관람객들로 붐볐다. 전시장을 가득 채운 것은 크고 화려한 대형 게임사 부스가 아니었다. 저마다 개성 넘치는 작품을 선보인 인디게임 개발사 부스가 현장을 메웠다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "나뿐 아니라 내 친구까지 아는 AI…해시드 ‘부이’의 도전",
+        "url": "https://byline.network/2026/12/16_2918273-4/",
+        "source": "ByLine Network",
+        "published": "2026-12-18T07:17:34+00:00",
+        "summary": "오픈AI의 닷츠, 메타의 뮤즈, 피클에 이어 네이버도 지난 16일 버드를 출시하는 등 국내 개인용 AI 에이전트 시장의 경쟁이 치열해지고 있는데요. 같은 날 열린 ‘부이 커넥트(Vooy Connect)’에서 부이는 소셜을 중심으로 한 제품 및 사업 전략을 공개했습니다. 부이는 일반적인 AI 에이전트를 넘어 AI 에이전트의 소셜 플랫폼을 꿈꿉니다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "피클 박채근 “AI에 일을 맡기는 능력이 국가 경쟁력 된다”",
+        "url": "https://byline.network/2026/12/18_pickle/",
+        "source": "ByLine Network",
+        "published": "2026-12-18T06:50:07+00:00",
+        "summary": "인공지능(AI) 에이전트 서비스 피클의 박채근 대표가 국민 개개인의 AI 에이전트 활용 능력이 국가 경쟁력으로 이어질 것이라고 강조했다. AI에 얼마나 많은 일을 맡겨봤느냐에 따라 개인의 문제 해결 능력과 생산성 격차가 빠르게 벌어질 수 있다는 이유에서다. 이를 위해 국가 차원의 AI 인프라 구축과 독자 AI 모델 확보, 개방형 표준 프로토콜 마련을 서둘러야 한다고 제언했다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "Europe’s most active deeptech investors of 2026",
+        "url": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
         "source": "Sifted (EU startups)",
-        "published": "2026-12-17T15:26:30+00:00",
+        "published": "2026-12-18T05:00:50+00:00",
         "summary": "",
         "thumbnail": "",
         "extras": {}
@@ -208,71 +263,121 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "AI 에이전트 홍수 시대, 당신에게 필요한 AI는?",
-        "url": "https://byline.network/2026/12/17_28172763/",
-        "source": "ByLine Network",
-        "published": "2026-12-17T15:01:20+00:00",
-        "summary": "모두 이용자를 대신해 일하는 비서를 자처하지만 자세히 들여다보면 조금씩 잘하는 일이 다르다. 지금 시점에서는 어떤 AI가 가장 똑똑한지버다 내가 무엇을 대신 맡기고 싶은지에 따라 에이전트를 선택할 필요가 있다. 국내에서 쓸 수 있는 AI 에이전트들을 살펴봤다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "[플레이BN] 게임이 노동이 된 시대, ‘쁘띠플래닛’이 주는 휴식",
-        "url": "https://byline.network/2026/12/17-646/",
-        "source": "ByLine Network",
-        "published": "2026-12-17T14:47:32+00:00",
-        "summary": "하루 일과를 마치고 게임에 접속하면 또다른 일이 시작됩니다. 일일·주간 임무와 같은 숙제를 하고, 이를 통해 얻은 한정된 재화를 어떻게 효율적으로 사용할지 고민합니다. 다른 이용자에게 뒤처지지 않으려 매일 시간과 노력을 쏟던 제 과거 모습입니다. 재미와 휴식을 위해 시작한 게임이 어느새 노동이 돼 있었죠. 호요버스가 최근 선보인 생활 시뮬레이션 게임 ‘쁘띠플래닛’은 조금 다릅니다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "Why This VC Plans His Exit Before He Even Invests",
-        "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
-        "source": "Crunchbase News",
-        "published": "2026-12-17T12:00:51+00:00",
-        "summary": "Here's why Navigate Ventures typically invests $1 million to $2 million in enterprise software startups, then helps those companies find a growth investor willing to buy Navigate’s shares alongside a fresh investment in the company.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "시놀로지, 기업 프라이빗AI·보안 수요에 한국 매출 30%↑…데이터 관리·영상보안 사업 강화",
-        "url": "https://byline.network/2026/12/17-644/",
-        "source": "ByLine Network",
-        "published": "2026-12-17T09:44:21+00:00",
-        "summary": "글로벌 데이터 관리 솔루션 기업 시놀로지(Synology)가 국내 기업용 스토리지를 비롯한 데이터 관리·보호, 영상보안 솔루션 사업을 한층 강화한다. 올해 한국 시장에서 전년 대비 약 30%의 매출 성장을 거둔 시놀로지는 AI 시대 기업들이 데이터를 안전하게 저장·보호해 업무에 활용해 생산성을 높일 수 있도록 적극 지원할 계획이다. 더욱이 올해 전년 대비 4배가량 급성장한 영상보안 사업에 힘을 실어, 현장 영상 데이터까지 아우르는 엔터프라이즈 데이터 인프라 구축을 지원한다는 방침이다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "이소영 중기부 장관이 2026 코스포 타운홀에서 약속한 것들",
-        "url": "https://byline.network/2026/12/83942809240204234/",
-        "source": "ByLine Network",
-        "published": "2026-12-17T07:31:02+00:00",
-        "summary": "이소영 중소벤처기업부 장관은 지난 15일 서울 강남구 마루180에서 열린 스타트업 타운홀 미팅에서 내년 초부터 코스포 방문을 예고했다. 코리아스타트업포럼(이하 코스포)이 주최한 이날 행사에는 이 장관을 비롯해 목승환 중기부 창업벤처혁신실장, 김재원 코스포 의장 겸 엘리스그룹 대표, 이도경 본에이아이 대표, 이재원 NXN랩스 대표, 임혜민 크리에이트립 대표, 정진웅 닥터나우 대표, 서호성 어글리랩 대표 등이 참석했다.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "기업 AI 교육, 리터러시에서 코딩 에이전트로…중급 과정 비중 절반 넘어",
-        "url": "https://platum.kr/archives/301514?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b8%25b0%25ec%2597%2585-ai-%25ea%25b5%2590%25ec%259c%25a1-%25eb%25a6%25ac%25ed%2584%25b0%25eb%259f%25ac%25ec%258b%259c%25ec%2597%2590%25ec%2584%259c-%25ec%25bd%2594%25eb%2594%25a9-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8%25eb%25a1%259c%25ec%25a4%2591%25ea%25b8%2589-%25ea%25b3%25bc",
-        "source": "Platum",
-        "published": "2026-12-17T06:37:51+00:00",
-        "summary": "기업이 임직원에게 시키는 AI 교육이 기초 리터러시에서 AI 개발과 에이전트 활용 쪽으로 옮겨 가고 있다. AI 업스킬링 기업 팀스파르타가 올해 진행한 기업 AX(AI 전환) 교육 과정을 분석해 보니, AI 개발·에이전트 관련 과정은 1분기 10개에서 3분기 49개로 약 5배 늘었다. 앤트로픽의 AI 코딩 도구 &#8216;클로드 코드(Claude Code)&#8217; 활용 과정은 2분기 3개에서 4분기 45개로 15배가 됐다. 팀스파르타는 ... 더 읽기",
+        "title": "The European startups which became unicorns in 2026",
+        "url": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
+        "source": "Sifted (EU startups)",
+        "published": "2026-12-18T05:00:31+00:00",
+        "summary": "",
         "thumbnail": "",
         "extras": {}
       }
     ],
     "videos": [
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+        "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk",
+        "source": "All-In Podcast",
+        "published": "2026-12-19T00:54:45+00:00",
+        "summary": "(0:00) Bestie intros!\n(0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem\n(23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction\n(40:35) Mamdani scores big win over Amazon in NYC over DSP drivers\n(49:55) Reacting to Warren Buffett's leaked $16",
+        "thumbnail": "https://i2.ytimg.com/vi/5MY_uE3aTmk/hqdefault.jpg",
+        "extras": {
+          "theme": "analysis",
+          "videoId": "5MY_uE3aTmk",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "피클, 뮤즈, 닷츠 각각 어떨 때 사용하면 좋을까? (강수진 박사)",
+        "url": "https://www.youtube.com/watch?v=PDHSgAsz_IE",
+        "source": "티타임즈TV",
+        "published": "2026-12-18T22:00:15+00:00",
+        "summary": "피클, 뮤즈, 닷츠와 같은 개인용 AI 에이전트는 어떤 원리로 작동하기에 나를 알고 나한테 딱딱 맞춰 제안하고, 시키는 일을 수행할까요? 최근 인기를 끌고 있는 에이전트들 각각은 어떤 특징들이 있을까요? 프롬프트 엔지니어 강수진 박사와 AI 에이전트의 작동설계도, 각 에이전트의 특징을 살펴봅니다.\n\n편집 : 강기훈 PD\n촬영 : 장민주 PD\n자료 : 강기훈 PD\n진행 : 홍재의 기자\n섬네일 : 이소민 영상디자이너\n\n▶티타임즈 공식 홈페이지\nhttp://www.ttimes.co.kr/index.html\n▶비즈니스 문의 \nttimes6",
+        "thumbnail": "https://i1.ytimg.com/vi/PDHSgAsz_IE/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "PDHSgAsz_IE",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "What Does Floating In Space Feel Like?",
+        "url": "https://www.youtube.com/shorts/e0wJmTByrsk",
+        "source": "Cleo Abram",
+        "published": "2026-12-18T21:21:00+00:00",
+        "summary": "#GooglePartner What does floating in space FEEL like? Not what you think! This was a top trending Google search of 2026 …",
+        "thumbnail": "https://i2.ytimg.com/vi/e0wJmTByrsk/hqdefault.jpg",
+        "extras": {
+          "theme": "trend",
+          "videoId": "e0wJmTByrsk",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Controlling a Computer With Just Your Thoughts?",
+        "url": "https://www.youtube.com/shorts/_ZH7srJVw20",
+        "source": "Y Combinator",
+        "published": "2026-12-18T20:16:41+00:00",
+        "summary": "",
+        "thumbnail": "https://i4.ytimg.com/vi/_ZH7srJVw20/hqdefault.jpg",
+        "extras": {
+          "theme": "innovation",
+          "videoId": "_ZH7srJVw20",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Bridgit Mendler’s advice for young founders",
+        "url": "https://www.youtube.com/shorts/QxgbH4tW0-Q",
+        "source": "a16z",
+        "published": "2026-12-18T18:00:24+00:00",
+        "summary": "Bridgit Mendler’s advice for young founders on the gap between wanting to do something and doing it well.\n\nTreat the work as a craft, and give it the time it takes.",
+        "thumbnail": "https://i2.ytimg.com/vi/QxgbH4tW0-Q/hqdefault.jpg",
+        "extras": {
+          "theme": "innovation",
+          "videoId": "QxgbH4tW0-Q",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta",
+        "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
+        "source": "a16z",
+        "published": "2026-12-18T15:30:34+00:00",
+        "summary": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars.\n\na16z’s David Haber sits down with Blue Owl co-CEO Marc Lipschultz to discuss how private markets evolved from a niche corner of finance into a major source of long-durati",
+        "thumbnail": "https://i1.ytimg.com/vi/TBuAG_EuwH4/hqdefault.jpg",
+        "extras": {
+          "theme": "innovation",
+          "videoId": "TBuAG_EuwH4",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
+        "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
+        "source": "슈카월드",
+        "published": "2026-12-18T10:17:24+00:00",
+        "summary": "0:00 유가 상승에 치명타를 받은 항공료 상승\n6:14 프리미엄 좌석을 늘리는 대형 항공사들\n16:20 경쟁이 사라지면, 소비자는 불리해진다.\n22:19 대한항공 아시아나 합병 근황",
+        "thumbnail": "https://i4.ytimg.com/vi/WEfJhskBwx0/hqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "WEfJhskBwx0",
+          "via": "rss"
+        }
+      },
       {
         "category": "videos",
         "kind": "video",
@@ -315,111 +420,6 @@
         "extras": {
           "theme": "trend",
           "videoId": "GZ5yON9Bhpk",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Why Venture Capital May Still Be Too Small",
-        "url": "https://www.youtube.com/watch?v=3lLpaKWWtYQ",
-        "source": "a16z",
-        "published": "2026-12-17T16:46:29+00:00",
-        "summary": "Venture capital is getting bigger, but Brian Borton argues the opportunity is expanding even faster.\n\na16z’s Jen Kha and David George sit down with Borton, a partner at StepStone Group focused on venture capital and growth equity, to discuss why dismissing large venture funds simply because of their",
-        "thumbnail": "https://i4.ytimg.com/vi/3lLpaKWWtYQ/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "3lLpaKWWtYQ",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "[BOLD 2026] 무료 공개ㅣ토스 공동창업자가 말하는 미친 꿈을 위대하게 만드는 법ㅣ베이스벤처스 이태양",
-        "url": "https://www.youtube.com/watch?v=YYgOBc64_L4",
-        "source": "EO 이오",
-        "published": "2026-12-17T14:30:06+00:00",
-        "summary": "2026년 12월 15일, 서울 역삼.\nBOLD 2026 현장의 열기는 정말 뜨거웠습니다.\n자신만의 대담한 도전을 품은 사람들이 모여, 연사의 한마디 한마디에 귀 기울였는데요.\n\n그 열기 속에서 토스 공동창업자 출신 이태양 베이스벤처스 대표님이 무대에 올랐습니다.\n주제는 바로 미친 꿈을 위대하게 만드는 방법 🚀\n\n현장의 이 세션을, 지금 무료로 공개합니다.\n함께하지 못한 분들도, 그날의 울림을 다시 느끼고 싶은 분들도 편하게 만나보세요.\n남들이 고개를 젓는 꿈을 꾸고 있다면, 이 영상이 다음 한 걸음을 내딛는 계기가 되길 바랍니다.",
-        "thumbnail": "https://i2.ytimg.com/vi/YYgOBc64_L4/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "YYgOBc64_L4",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "AI 안경은 돌파구가 될 수 있을까?",
-        "url": "https://www.youtube.com/watch?v=qP4qddEBSBg",
-        "source": "슈카월드",
-        "published": "2026-12-17T10:26:51+00:00",
-        "summary": "0:00 산타랠리, 올 수 있을까?\n14:24 각종 분야에서 인간의 고정관념을 부수고 있는 AI\n19:55 AI 안경 내돈내산 체험\n25:31 말이 안되는 수준의 나노 바나나3 공개\n\n셀카 한 장으로 K-POP 아이돌 엔딩 요정이 될 수 있다면?\n구글 제미나이 K-POP 메이크업 스타일팩으로 지금 확인해 보세요 ➡ https://goo.gle/stylepack_syukaworld\n\n#구글제미나이 #나노바나나3 #스타일팩 #GoogleGemini #NanoBanana3 #Stylepack",
-        "thumbnail": "https://i2.ytimg.com/vi/qP4qddEBSBg/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "qP4qddEBSBg",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Why Australia’s Populist Right Is on the Rise",
-        "url": "https://www.youtube.com/watch?v=QLxHbha72is",
-        "source": "TLDR News Global",
-        "published": "2026-12-17T09:45:25+00:00",
-        "summary": "Take back your privacy - start using Proton Mail for free: http://proton.me/tldr\n\nOrder Too Long: Winter 2026: https://toolong.news/TL010\n\nIn this video we’re going to explain One Nation’s rise, the apparent demise of the two-party system in Australia, and what it means going forward.\n\n📰 Too Long: h",
-        "thumbnail": "https://i2.ytimg.com/vi/QLxHbha72is/hqdefault.jpg",
-        "extras": {
-          "theme": "news",
-          "videoId": "QLxHbha72is",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "왜 비트코인은 AI 앞에서 무력한가? (천정희 서울대 수리과학부 교수)",
-        "url": "https://www.youtube.com/watch?v=zmuwfouG-qU",
-        "source": "티타임즈TV",
-        "published": "2026-12-17T09:00:40+00:00",
-        "summary": "AI가 인간 수학자들이 수십 년에 걸쳐 풀어야 할 난제를 훨씬 빠르게 풀어내면서 AI가 지금의 암호체계를 위협할 수 있다는 우려가 나오고 있습니다. 특히 최근 미국 국가안보국(NSA)이 “현재 사용 중인 일부 암호체계의 안전성에 영향을 미치는 새로운 발견이 있었다”며 양자내성암호로의 전환을 서두르라고 권고해 긴장감이 더욱 높아지고 있죠. \n\nNSA의 경고를 암호학계는 어떻게 해석하고 있을까요? 모바일 금융거래부터 비트코인까지 기존 암호체계는 어떤 영향을 받게 될까요? 박영선의 테크토크에서 세계적인 암호학 권위자 천정희 서울대 교수와",
-        "thumbnail": "https://i3.ytimg.com/vi/zmuwfouG-qU/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "zmuwfouG-qU",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Go deep on one thing.",
-        "url": "https://www.youtube.com/shorts/QLEO98fUQZY",
-        "source": "a16z",
-        "published": "2026-12-16T18:00:34+00:00",
-        "summary": "Mira Murati CEO of Thinking Machines on why going deep on one subject pays off well beyond that subject.\n\nThe argument: the payoff isn't just the expertise. Going all the way into one topic teaches a way of learning, and that carries over to whatever comes next.",
-        "thumbnail": "https://i2.ytimg.com/vi/QLEO98fUQZY/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "QLEO98fUQZY",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
-        "url": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
-        "source": "All-In Podcast",
-        "published": "2026-12-16T17:00:35+00:00",
-        "summary": "(0:00) Amazon CEO Andy Jassy joins Friedberg!\n(1:25) Building AWS and Who Wins Enterprise AI\n(8:54) How AI Is Rewriting Software Engineering\n(13:17) Amazon's AI Stack and the $220B Infrastructure Bet\n(22:28) Power Limits, Data Center Backlash, and the China Race\n(33:15) AI's Near-Term Risk: Cybersec",
-        "thumbnail": "https://i4.ytimg.com/vi/cvQpGNXe4kw/hqdefault.jpg",
-        "extras": {
-          "theme": "analysis",
-          "videoId": "cvQpGNXe4kw",
           "via": "rss"
         }
       }
