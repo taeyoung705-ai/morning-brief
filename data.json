@@ -1,93 +1,93 @@
 {
-  "generated_at": "2026-12-20T03:40:50.600023+00:00",
+  "generated_at": "2026-12-21T03:58:18.419873+00:00",
   "interests": "- 국제 정세를 파악할 수 있는 해외 뉴스\n- 공신력 있는 해외 매체의 분석/해설 영상\n- 혁신적인 사업, 새로운 기술 아이디어\n- 실제 혁신 기업의 케이스 스터디\n- 글로벌 테크 트렌드\n- 해외 스타트업의 기술혁신 트렌드\n- 국내 스타트업 기업 트렌드",
   "sections": {
     "world": [
       {
         "category": "world",
         "kind": "article",
-        "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-        "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+        "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
         "source": "The Guardian World",
-        "published": "2026-12-20T03:19:54+00:00",
-        "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flightsGet our breaking news email, free app or daily news podcastSome Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and its pilots.The dispute affects only QantasLink’s fleet of 18 Airbus A220",
+        "published": "2026-12-21T03:42:43+00:00",
+        "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treatyGet our breaking news email, free app or daily news podcastIn their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La T",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-        "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+        "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+        "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-20T03:14:20+00:00",
-        "summary": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+        "published": "2026-12-21T03:41:30+00:00",
+        "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-        "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-        "source": "The Guardian World",
-        "published": "2026-12-20T03:07:36+00:00",
-        "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadershipGet our breaking news email, free app or daily news podcastPrince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize.William on Sunday revealed Sydney had been p",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T02:47:23+00:00",
-        "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-        "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-        "source": "The Guardian World",
-        "published": "2026-12-20T02:27:23+00:00",
-        "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breachesReader callout: tell us your experience with the Woolworths online outage and other cyber-attacksAs December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” ",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Thousands join Israel’s biggest protest yet against new government",
-        "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T02:13:56+00:00",
-        "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "13 year old Iranian girl invades pitch to hug favourite player",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T01:41:09+00:00",
-        "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-        "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "2026-12-20T01:15:27+00:00",
-        "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+        "published": "2026-12-21T03:20:39+00:00",
+        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "The giant winter waves of Nazare, Portugal are back",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-21T03:19:13+00:00",
+        "summary": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Copper mine in Chile still spilling contaminated water into river",
+        "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-21T03:15:23+00:00",
+        "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
+        "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-21T03:07:43+00:00",
+        "summary": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+        "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-21T03:03:25+00:00",
+        "summary": "ChatGPT creator says agents created by experimental model took steps to preserve &#039;self and collective identity&#039;.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+        "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+        "source": "NYT World",
+        "published": "2026-12-21T02:50:08+00:00",
+        "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
         "thumbnail": "",
         "extras": {}
       }
@@ -96,88 +96,88 @@
       {
         "category": "tech",
         "kind": "article",
-        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+        "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
         "source": "Hacker News Front",
-        "published": "2026-12-20T02:44:21+00:00",
-        "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash\nComments URL: https://news.ycombinator.com/item?id=50972876\nPoints: 21\n# Comments: 7",
+        "published": "2026-12-21T03:14:44+00:00",
+        "summary": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661\nComments URL: https://news.ycombinator.com/item?id=50984976\nPoints: 12\n# Comments: 3",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Claudnt: A chatbot that refuses every request",
-        "url": "https://www.daniellitt.com/research-preview/",
+        "title": "Anthropic designed Rattle to prevent ML research",
+        "url": "https://twitter.com/macintogdev/status/2134722652149358923",
         "source": "Hacker News Front",
-        "published": "2026-12-20T02:16:33+00:00",
-        "summary": "Article URL: https://www.daniellitt.com/research-preview/\nComments URL: https://news.ycombinator.com/item?id=50972693\nPoints: 124\n# Comments: 22",
+        "published": "2026-12-21T03:09:08+00:00",
+        "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923\nComments URL: https://news.ycombinator.com/item?id=50984921\nPoints: 37\n# Comments: 6",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-        "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+        "title": "Pink Noise Cleans Your Brain During Sleep",
+        "url": "https://health-signals-report.blogspot.com/2026/12/how-pink-noise-cleans-your-brain-sleep-mit-discovery.html",
         "source": "Hacker News Front",
-        "published": "2026-12-20T01:22:26+00:00",
-        "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\nComments URL: https://news.ycombinator.com/item?id=50972351\nPoints: 76\n# Comments: 22",
+        "published": "2026-12-21T02:22:16+00:00",
+        "summary": "Article URL: https://health-signals-report.blogspot.com/2026/12/how-pink-noise-cleans-your-brain-sleep-mit-discovery.html\nComments URL: https://news.ycombinator.com/item?id=50984437\nPoints: 4\n# Comments: 0",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-        "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-        "source": "Hacker News Front",
-        "published": "2026-12-20T00:59:15+00:00",
-        "summary": "Article URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture\nComments URL: https://news.ycombinator.com/item?id=50972208\nPoints: 93\n# Comments: 51",
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "source": "The Verge",
+        "published": "2026-12-21T02:03:04+00:00",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Finding a zero-day RCE in Zoom's custom video codec",
-        "url": "https://mrbruh.com/zoom/#exploitation",
+        "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
         "source": "Hacker News Front",
-        "published": "2026-12-19T23:40:53+00:00",
-        "summary": "Article URL: https://mrbruh.com/zoom/#exploitation\nComments URL: https://news.ycombinator.com/item?id=50971585\nPoints: 21\n# Comments: 2",
+        "published": "2026-12-21T01:58:31+00:00",
+        "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned\nComments URL: https://news.ycombinator.com/item?id=50984235\nPoints: 52\n# Comments: 20",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Don't pay Claude API rates",
-        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+        "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
         "source": "Hacker News Front",
-        "published": "2026-12-19T22:47:07+00:00",
-        "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 520\n# Comments: 244",
+        "published": "2026-12-21T01:45:19+00:00",
+        "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/\nComments URL: https://news.ycombinator.com/item?id=50984133\nPoints: 78\n# Comments: 31",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "SSHush – a policy-aware SSH agent",
-        "url": "https://sshu.sh/",
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
         "source": "Hacker News Front",
-        "published": "2026-12-19T22:27:57+00:00",
-        "summary": "Article URL: https://sshu.sh/\nComments URL: https://news.ycombinator.com/item?id=50970919\nPoints: 42\n# Comments: 11",
+        "published": "2026-12-21T01:30:52+00:00",
+        "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\nComments URL: https://news.ycombinator.com/item?id=50984048\nPoints: 159\n# Comments: 31",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-        "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-        "source": "Ars Technica",
-        "published": "2026-12-19T21:46:30+00:00",
-        "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "source": "TechCrunch",
+        "published": "2026-12-21T01:00:00+00:00",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
         "thumbnail": "",
         "extras": {}
       }
@@ -186,11 +186,55 @@
       {
         "category": "startup",
         "kind": "article",
+        "title": "인간 행동 시뮬레이션 AI 달파, 470억 원 시리즈 A 유치…누적 603억 원",
+        "url": "https://platum.kr/archives/301688?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259d%25b8%25ea%25b0%2584-%25ed%2596%2589%25eb%258f%2599-%25ec%258b%259c%25eb%25ae%25ac%25eb%25a0%2588%25ec%259d%25b4%25ec%2585%2598-ai-%25eb%258b%25ac%25ed%258c%258c-470%25ec%2596%25b5-%25ec%259b%2590-%25ec%258b%259c%25eb%25a6%25ac%25ec%25a6%2588-a-%25ec%259c%25a0%25ec%25b9%2598-%25eb%2588%2584%25ec%25a0%2581",
+        "source": "Platum",
+        "published": "2026-12-20T23:39:47+00:00",
+        "summary": "인공지능(AI) 스타트업 달파가 470억 원 규모의 시리즈 A 투자를 유치했다. 지난 2024년 상반기 120억 원 규모의 프리 시리즈 A 투자 이후 2년여 만의 후속 투자로, 이번 투자를 통해 회사의 누적 투자금은 603억 원으로 늘었다. 이번 투자에는 케이투인베스트먼트, 레전드캐피탈, 크래프톤, 나우아이비캐피탈, 피노파트너스, 미래에셋벤처투자, DSC인베스트먼트, 사제파트너스 등이 참여했다. 국내외 주요 벤처캐피탈과 전략적 투자자가 함께 이름을 올렸다. 2023년 ... 더 읽기",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "[Startup’s Story #552] “우리를 IT 팀으로 써 달라” 운동 커뮤니티 운영진과 손잡은 스타트업",
+        "url": "https://platum.kr/archives/301660?utm_source=rss&utm_medium=rss&utm_campaign=startups-story-552-%25ec%259a%25b0%25eb%25a6%25ac%25eb%25a5%25bc-it-%25ed%258c%2580%25ec%259c%25bc%25eb%25a1%259c-%25ec%258d%25a8-%25eb%258b%25ac%25eb%259d%25bc-%25ec%259a%25b4%25eb%258f%2599-%25ec%25bb%25a4%25eb%25ae%25a4%25eb%258b%2588%25ed%258b%25b0-%25ec%259a%25b4%25ec%2598%2581",
+        "source": "Platum",
+        "published": "2026-12-20T23:00:00+00:00",
+        "summary": "&#8211;구글폼과 단톡방 이후, 한 번 모인 사람을 다시 모이게 하는 일 인스타그램으로 사람을 모으고 설문 폼으로 신청을 받는다. 공지는 단체 채팅방에 올리고, 행사 날 아침에는 엑셀 명단과 참가자가 내미는 휴대전화 화면을 하나씩 대조한다. 행사가 끝나면 사진을 나눌 곳이 또 필요하다. 그렇게 수백 명을 모아도 지난번에 온 사람이 이번에도 왔는지는 운영진이 명단을 직접 맞춰 봐야 안다. ... 더 읽기",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "[커머스BN] 네이버 물류는 왜 ‘배민1’의 길을 가나",
+        "url": "https://byline.network/2026/12/20_naver/",
+        "source": "ByLine Network",
+        "published": "2026-12-20T06:25:39+00:00",
+        "summary": "2021년 쿠팡이츠의 공세에 배달의민족은 자체 배달 서비스를 강화하는 선택을 했습니다. 최근 네이버의 행보에서도 그 시절 배민의 모습이 겹쳐 보입니다. 쿠팡에 맞서 거래 중개를 넘어 상품이 소비자에게 전달되는 과정에 대한 통제력을 높이고 있기 때문입니다. 공교롭게도 당시 배민을 이끌었던 김범준 대표가 이제 네이버의 물류 자회사 네이버로직스를 이끌고 있습니다. 네이버는 어떻게 물류 사업의 주도권을 확보하고 있으며, 기존 물류업계에는 어떤 변화가 일어나고 있을까요? 업계 관계자들의 이야기를 들어봤습니다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
         "title": "[인터뷰] 시즌 바뀌어도 장비 가치 지킨다…21년 차 던파의 약속",
         "url": "https://byline.network/2026/12/19-697/",
         "source": "ByLine Network",
         "published": "2026-12-19T13:30:27+00:00",
         "summary": "서비스 21주년을 맞은 넥슨 장수 게임 ‘던전앤파이터’가 본연의 재미를 되살리기 위해 대대적인 변화에 나선다. 파밍·경제 시스템을 개편해 아이템 획득 재미를 높이고 이용자가 게임에 투자한 시간과 노력의 가치를 지킨다는 구상이다. 콘텐츠 공급 주기를 재정비하고 개발진과 이용자 간 소통도 강화한다.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "‘모두의 AI’ 출시 사흘 성적표, 내년 GPU 예산은 이용 실적 따라 나눈다",
+        "url": "https://platum.kr/archives/301678?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25aa%25a8%25eb%2591%2590%25ec%259d%2598-ai-%25ec%25b6%259c%25ec%258b%259c-%25ec%2582%25ac%25ed%259d%2598-%25ec%2584%25b1%25ec%25a0%2581%25ed%2591%259c-%25eb%2582%25b4%25eb%2585%2584-gpu-%25ec%2598%2588%25ec%2582%25b0%25ec%259d%2580-%25ec%259d%25b4%25ec%259a%25a9-%25ec%258b%25a4%25ec%25a0%2581-%25eb%2594%25b0",
+        "source": "Platum",
+        "published": "2026-12-19T12:58:35+00:00",
+        "summary": "대국민 AI 서비스 &#8216;모두의 AI&#8217;가 15일 출시 이후 사흘간 하루 평균 203만3,000명의 이용자를 모았다. 과학기술정보통신부 집계에 따르면 이 가운데 실제로 질문(프롬프트)을 입력한 활성 이용자는 하루 평균 63만1,000명으로, 전체 이용자의 약 31%다. 전체 이용자는 서비스에 접속한 사람을 모두 센 수치다. 모바일 앱은 누적 120만1,000건 내려받기를 기록했다. 별도 앱 없이 카카오톡에서 쓰는 카카오 컨소시엄의 &#8216;톡톡박사&#8217;는 이 수치에서 ... 더 읽기",
         "thumbnail": "",
         "extras": {}
       },
@@ -226,66 +270,52 @@
         "summary": "매서운 추위도 로스트아크 속 세상 ‘아크라시아’를 지켜온 모험가들의 발걸음을 막지 못했다. 19일 일산 킨텍스 제2전시장 9홀. 다중접속역할수행게임(MMORPG) ‘로스트아크’ 겨울 쇼케이스 전시장 안팎은 행사를 즐기러 온 인파로 가득했다. 행사장 안쪽부터 입구 바깥까지 입장을 기다리는 군중 행렬이 길게 이어졌다.",
         "thumbnail": "",
         "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "전화 걸고 환불받는 AI 비서, 피클에 이용자가 몰린 이유",
-        "url": "https://platum.kr/archives/301667?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25a0%2584%25ed%2599%2594-%25ea%25b1%25b8%25ea%25b3%25a0-%25ed%2599%2598%25eb%25b6%2588%25eb%25b0%259b%25eb%258a%2594-ai-%25eb%25b9%2584%25ec%2584%259c-%25ed%2594%25bc%25ed%2581%25b4%25ec%2597%2590-%25ec%259d%25b4%25ec%259a%25a9%25ec%259e%2590%25ea%25b0%2580-%25eb%25aa%25b0%25eb%25a6%25b0-%25ec%259d%25b4%25ec%259c%25a0",
-        "source": "Platum",
-        "published": "2026-12-19T04:11:30+00:00",
-        "summary": "이용자 대신 식당과 병원에 전화를 걸고 잘못 결제된 구독료를 환불받는 개인용 AI 비서 &#8216;피클(Pickle)&#8217;의 국내 하루 이용자가 150만 명을 넘어섰다. 와이즈앱·리테일의 모바일 앱 이용자 표본 추정치에 따르면 피클의 일간 활성 이용자(DAU)는 11월 2일 6만896명에서 12월 15일 150만4543명으로 한 달 반 사이 약 25배가 됐다. 피클은 한국인 창업자들이 2024년 9월 미국 실리콘밸리에 세운 스타트업 피클이 만든 ... 더 읽기",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
-        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
-        "source": "Crunchbase News",
-        "published": "2026-12-18T20:53:14+00:00",
-        "summary": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
-        "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
-        "source": "Crunchbase News",
-        "published": "2026-12-18T12:00:56+00:00",
-        "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "[커머스BN] 카카오 비즈니스는 왜 AI에 공을 들이나",
-        "url": "https://byline.network/2026/12/18_29182773-2/",
-        "source": "ByLine Network",
-        "published": "2026-12-18T09:31:42+00:00",
-        "summary": "카카오는 이러한 변화 속에서도 소비자와 사업자가 만나는 공간이 카카오톡이 되도록 양측의 AI 에이전트를 연결하는 데 공을 들이고 있습니다. 지난 14일 카카오 비즈니스 페어와 ‘모두의 AI’ 발표, 16일 카나나 비즈니스 커넥트 출범식까지 일련의 행사를 관통하는 카카오의 비즈니스 전략입니다.",
-        "thumbnail": "",
-        "extras": {}
       }
     ],
     "videos": [
       {
         "category": "videos",
         "kind": "video",
+        "title": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507",
+        "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+        "source": "Lex Fridman",
+        "published": "2026-12-20T21:24:17Z",
+        "summary": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.",
+        "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
+        "extras": {
+          "theme": "interview",
+          "videoId": "Ghu6Od2nCuA",
+          "via": "api"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Jason Calacanis: Amazon’s crony capitalism is the reason people are turning to socialism",
+        "url": "https://www.youtube.com/shorts/jvAgmpuIq24",
+        "source": "All-In Podcast",
+        "published": "2026-12-20T15:30:37+00:00",
+        "summary": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
+        "thumbnail": "https://i3.ytimg.com/vi/jvAgmpuIq24/hqdefault.jpg",
+        "extras": {
+          "theme": "analysis",
+          "videoId": "jvAgmpuIq24",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
         "title": "“미리 팀장이 된 상태로 신입 입사해야 한다” (김덕진 소장)",
         "url": "https://www.youtube.com/watch?v=4R-grAsjJYc",
         "source": "티타임즈TV",
-        "published": "2026-12-19T22:00:30+00:00",
-        "summary": "“입사는 안했지만 미리 팀장이 돼야 해.”\n\n김덕진 IT커뮤니케이션연구소장이 대학생들에게 하는 조언입니다. 100달러짜리 AI 서비스를 구독해 에이전트 팀을 꾸리고 일을 시켜보라는 것이죠. AI로 딸깍 한 번 하면 누구나 80점짜리 결과물을 만들어낼 수 있는 시대, AI를 쓸수록 더 똑똑해지는 사람과 오히려 생각하는 힘을 잃어가는 사람의 차이는 무엇일까요? 나만의 경쟁력은 또 어떻게 키워야 할까요? 김덕진 소장과 짚어봅니다.\n\n편집 : 박의정 영상디자이너\n촬영 : 강기훈 PD\n자료 : 박의정 영상디자이너\n진행 : 홍재의 기자\n섬네일",
-        "thumbnail": "https://i1.ytimg.com/vi/4R-grAsjJYc/hqdefault.jpg",
+        "published": "2026-12-19T22:00:30Z",
+        "summary": "입사는 안했지만 미리 팀장이 돼야 해.” 김덕진 IT커뮤니케이션연구소장이 대학생들에게 하는 조언입니다. 100달러짜리 AI 서비스를 ...",
+        "thumbnail": "https://i.ytimg.com/vi/4R-grAsjJYc/mqdefault.jpg",
         "extras": {
           "theme": "kr",
           "videoId": "4R-grAsjJYc",
-          "via": "rss"
+          "via": "api"
         }
       },
       {
@@ -321,31 +351,16 @@
       {
         "category": "videos",
         "kind": "video",
-        "title": "David Friedberg: Congress Is Using Fear of China to Seize Control of AI",
-        "url": "https://www.youtube.com/shorts/9IgoKn2Joto",
-        "source": "All-In Podcast",
-        "published": "2026-12-19T16:30:30+00:00",
-        "summary": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
-        "thumbnail": "https://i2.ytimg.com/vi/9IgoKn2Joto/hqdefault.jpg",
-        "extras": {
-          "theme": "analysis",
-          "videoId": "9IgoKn2Joto",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
         "title": "Why Ethiopia and Sudan are Edging Towards War",
         "url": "https://www.youtube.com/watch?v=D68NCiF9ELM",
         "source": "TLDR News Global",
-        "published": "2026-12-19T10:38:20+00:00",
-        "summary": "Take back your privacy - start using Proton Mail for free: http://proton.me/tldr\n\nOrder Too Long: Winter 2026: https://toolong.news/TL010\n\nTensions between Sudan and Ethiopia are rising as it seems the Abiy Ahmed government is supporting the RSF in the Sudanese Civil War, allowing them to launch off",
-        "thumbnail": "https://i1.ytimg.com/vi/D68NCiF9ELM/hqdefault.jpg",
+        "published": "2026-12-19T10:38:20Z",
+        "summary": "Take back your privacy - start using Proton Mail for free: http://proton.me/tldr Order Too Long: Winter 2026: ...",
+        "thumbnail": "https://i.ytimg.com/vi/D68NCiF9ELM/mqdefault.jpg",
         "extras": {
           "theme": "news",
           "videoId": "D68NCiF9ELM",
-          "via": "rss"
+          "via": "api"
         }
       },
       {
@@ -354,13 +369,13 @@
         "title": "피클, 뮤즈, 닷츠 각각 어떨 때 사용하면 좋을까? (강수진 박사)",
         "url": "https://www.youtube.com/watch?v=PDHSgAsz_IE",
         "source": "티타임즈TV",
-        "published": "2026-12-18T22:00:15+00:00",
-        "summary": "피클, 뮤즈, 닷츠와 같은 개인용 AI 에이전트는 어떤 원리로 작동하기에 나를 알고 나한테 딱딱 맞춰 제안하고, 시키는 일을 수행할까요? 최근 인기를 끌고 있는 에이전트들 각각은 어떤 특징들이 있을까요? 프롬프트 엔지니어 강수진 박사와 AI 에이전트의 작동설계도, 각 에이전트의 특징을 살펴봅니다.\n\n편집 : 강기훈 PD\n촬영 : 장민주 PD\n자료 : 강기훈 PD\n진행 : 홍재의 기자\n섬네일 : 이소민 영상디자이너\n\n▶티타임즈 공식 홈페이지\nhttp://www.ttimes.co.kr/index.html\n▶비즈니스 문의 \nttimes6",
-        "thumbnail": "https://i1.ytimg.com/vi/PDHSgAsz_IE/hqdefault.jpg",
+        "published": "2026-12-18T22:00:15Z",
+        "summary": "피클, 뮤즈, 닷츠와 같은 개인용 AI 에이전트는 어떤 원리로 작동하기에 나를 알고 나한테 딱딱 맞춰 제안하고, 시키는 일을 수행할까요 ...",
+        "thumbnail": "https://i.ytimg.com/vi/PDHSgAsz_IE/mqdefault.jpg",
         "extras": {
           "theme": "kr",
           "videoId": "PDHSgAsz_IE",
-          "via": "rss"
+          "via": "api"
         }
       },
       {
@@ -382,45 +397,30 @@
         "category": "videos",
         "kind": "video",
         "title": "Controlling a Computer With Just Your Thoughts?",
-        "url": "https://www.youtube.com/shorts/_ZH7srJVw20",
+        "url": "https://www.youtube.com/watch?v=_ZH7srJVw20",
         "source": "Y Combinator",
-        "published": "2026-12-18T20:16:41+00:00",
+        "published": "2026-12-18T20:16:41Z",
         "summary": "",
-        "thumbnail": "https://i4.ytimg.com/vi/_ZH7srJVw20/hqdefault.jpg",
+        "thumbnail": "https://i.ytimg.com/vi/_ZH7srJVw20/mqdefault.jpg",
         "extras": {
           "theme": "innovation",
           "videoId": "_ZH7srJVw20",
-          "via": "rss"
+          "via": "api"
         }
       },
       {
         "category": "videos",
         "kind": "video",
         "title": "Bridgit Mendler’s advice for young founders",
-        "url": "https://www.youtube.com/shorts/QxgbH4tW0-Q",
+        "url": "https://www.youtube.com/watch?v=QxgbH4tW0-Q",
         "source": "a16z",
-        "published": "2026-12-18T18:00:24+00:00",
-        "summary": "Bridgit Mendler’s advice for young founders on the gap between wanting to do something and doing it well.\n\nTreat the work as a craft, and give it the time it takes.",
-        "thumbnail": "https://i2.ytimg.com/vi/QxgbH4tW0-Q/hqdefault.jpg",
+        "published": "2026-12-18T18:00:24Z",
+        "summary": "Bridgit Mendler's advice for young founders on the gap between wanting to do something and doing it well. Treat the work as a ...",
+        "thumbnail": "https://i.ytimg.com/vi/QxgbH4tW0-Q/mqdefault.jpg",
         "extras": {
           "theme": "innovation",
           "videoId": "QxgbH4tW0-Q",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
-        "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
-        "source": "a16z",
-        "published": "2026-12-18T15:30:34+00:00",
-        "summary": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars.\n\na16z’s David Haber sits down with Blue Owl co-CEO Marc Lipschultz to discuss how private markets evolved from a niche corner of finance into a major source of long-durati",
-        "thumbnail": "https://i1.ytimg.com/vi/TBuAG_EuwH4/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "TBuAG_EuwH4",
-          "via": "rss"
+          "via": "api"
         }
       }
     ]
