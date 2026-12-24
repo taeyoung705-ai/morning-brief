@@ -1,93 +1,93 @@
 {
-  "generated_at": "2026-12-23T04:48:24.557684+00:00",
+  "generated_at": "2026-12-24T04:53:48.704291+00:00",
   "interests": "- 국제 정세를 파악할 수 있는 해외 뉴스\n- 공신력 있는 해외 매체의 분석/해설 영상\n- 혁신적인 사업, 새로운 기술 아이디어\n- 실제 혁신 기업의 케이스 스터디\n- 글로벌 테크 트렌드\n- 해외 스타트업의 기술혁신 트렌드\n- 국내 스타트업 기업 트렌드",
   "sections": {
     "world": [
       {
         "category": "world",
         "kind": "article",
-        "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+        "title": "US and China agree to extend trade truce by six months",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-24T04:50:47+00:00",
+        "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+        "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-24T04:36:40+00:00",
+        "summary": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+        "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
         "source": "The Guardian World",
-        "published": "2026-12-23T04:42:33+00:00",
-        "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposedGet our breaking news email, free app or daily news podcastAustralia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December.It follows the first ",
+        "published": "2026-12-24T04:17:18+00:00",
+        "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safetySingapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities say.The 40-year-old Indian national, who police said had a history of mental illness, ",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "UK man filmed threatening to ‘go to mosque and kill’",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-23T04:38:18+00:00",
-        "summary": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Clint Eastwood dead at 96",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-23T04:34:14+00:00",
-        "summary": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Plane’s dicey landing in Las Vegas",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-23T03:10:49+00:00",
-        "summary": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-        "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-23T02:55:49+00:00",
-        "summary": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-        "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-23T02:55:23+00:00",
-        "summary": "AI agents had &#039;many straightforward opportunities&#039; to subvert oversight, METR report says.",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "world",
-        "kind": "article",
-        "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+        "title": "Cyber breach of employment services provider includes jobseekers’ medical data",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
         "source": "The Guardian World",
-        "published": "2026-12-23T02:50:06+00:00",
-        "summary": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas faltersGet our breaking news email, free app or daily news podcastThe Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26 January has been derailed, after the Greens, Labor and One Nation joined forces to delay deba",
+        "published": "2026-12-24T04:10:09+00:00",
+        "summary": "Hackers also claim to have obtained information including disability, homelessness, refugee status and criminal history from government-contracted provider MatchworksFederal employment services provider Matchworks is the latest in the onslaught of Australian organisations to report a data breach, with hackers obtaining the personal information of jobseekers including their medical information.Matc",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "world",
         "kind": "article",
-        "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
-        "url": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
-        "source": "NYT World",
-        "published": "2026-12-23T02:33:02+00:00",
-        "summary": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
+        "title": "Finland shoots down flying object, probes suspected airspace violation",
+        "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-24T03:46:57+00:00",
+        "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Trump signs $1.4 trillion farm bill into law",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-24T03:43:41+00:00",
+        "summary": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Two Indigenous people die in custody on the same day in Western Australia",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
+        "source": "The Guardian World",
+        "published": "2026-12-24T03:43:01+00:00",
+        "summary": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979•Warning: this article contains references to Indigenous Australians who have diedGet our breaking news email, free app or daily news podcastTwo Indigenous people have died in custody on the same day in Western Australia, as advocates warn the ",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "world",
+        "kind": "article",
+        "title": "Peru landslide death toll jumps as rescue efforts continue",
+        "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-24T03:38:18+00:00",
+        "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
         "thumbnail": "",
         "extras": {}
       }
@@ -96,88 +96,88 @@
       {
         "category": "tech",
         "kind": "article",
-        "title": "Can decoding dog DNA explain how genes influence personality?",
-        "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+        "title": "A sonnet for another machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
         "source": "Hacker News Front",
-        "published": "2026-12-23T04:04:57+00:00",
-        "summary": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality\nComments URL: https://news.ycombinator.com/item?id=51018215\nPoints: 8\n# Comments: 0",
+        "published": "2026-12-24T02:13:48+00:00",
+        "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/\nComments URL: https://news.ycombinator.com/item?id=51032133\nPoints: 182\n# Comments: 168",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "What one person can operate",
-        "url": "https://blog.leonbecker.de/what-one-person-can-actually-operate/",
+        "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+        "url": "https://news.ycombinator.com/item?id=51031812",
         "source": "Hacker News Front",
-        "published": "2026-12-23T03:39:38+00:00",
-        "summary": "Article URL: https://blog.leonbecker.de/what-one-person-can-actually-operate/\nComments URL: https://news.ycombinator.com/item?id=51018034\nPoints: 5\n# Comments: 1",
+        "published": "2026-12-24T01:38:28+00:00",
+        "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tickets and received zero response or explanation. The instance is still being billed.The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be acces",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "The bitter lesson is still upon us",
-        "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+        "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+        "url": "https://nissestyrelsen.dk/en/index.html",
         "source": "Hacker News Front",
-        "published": "2026-12-23T02:59:09+00:00",
-        "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/\nComments URL: https://news.ycombinator.com/item?id=51017768\nPoints: 14\n# Comments: 1",
+        "published": "2026-12-24T00:50:46+00:00",
+        "summary": "Article URL: https://nissestyrelsen.dk/en/index.html\nComments URL: https://news.ycombinator.com/item?id=51031398\nPoints: 16\n# Comments: 6",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Ask HN: AI Labs, are there adults in the room?",
-        "url": "https://news.ycombinator.com/item?id=51017485",
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
         "source": "Hacker News Front",
-        "published": "2026-12-23T02:26:06+00:00",
-        "summary": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing.I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what (the hell) is going on at the labs.Ex:- \"Executives at OpenAI & Meta are reportedly hiring \"witches,\" astrologers, & psychics for business guidance amid the AI race",
+        "published": "2026-12-23T23:53:32+00:00",
+        "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/\nComments URL: https://news.ycombinator.com/item?id=51030873\nPoints: 323\n# Comments: 183",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Clint Eastwood Dead at 96",
-        "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "url": "https://devin.ai/blog/neon-vs-opus",
         "source": "Hacker News Front",
-        "published": "2026-12-23T01:42:43+00:00",
-        "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\nComments URL: https://news.ycombinator.com/item?id=51017091\nPoints: 353\n# Comments: 92",
+        "published": "2026-12-23T23:51:07+00:00",
+        "summary": "Article URL: https://devin.ai/blog/neon-vs-opus\nComments URL: https://news.ycombinator.com/item?id=51030851\nPoints: 177\n# Comments: 57",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "2027 will be a pivotal year for Rust",
-        "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+        "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+        "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
         "source": "Hacker News Front",
-        "published": "2026-12-23T01:28:56+00:00",
-        "summary": "Article URL: https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/\nComments URL: https://news.ycombinator.com/item?id=51016989\nPoints: 28\n# Comments: 11",
+        "published": "2026-12-23T23:22:17+00:00",
+        "summary": "Article URL: https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/\nComments URL: https://news.ycombinator.com/item?id=51030561\nPoints: 23\n# Comments: 0",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Tiny Hat Linux – the new distro for old computers",
-        "url": "https://github.com/xyproto/tinyhat",
-        "source": "Hacker News Front",
-        "published": "2026-12-23T01:16:36+00:00",
-        "summary": "Article URL: https://github.com/xyproto/tinyhat\nComments URL: https://news.ycombinator.com/item?id=51016887\nPoints: 41\n# Comments: 14",
+        "title": "In Memoriam: Clint Eastwood",
+        "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+        "source": "Ars Technica",
+        "published": "2026-12-23T23:10:59+00:00",
+        "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "tech",
         "kind": "article",
-        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-        "url": "https://news.ycombinator.com/item?id=51016411",
+        "title": "I Stand with ASML",
+        "url": "https://lithowar.com/stand-with-asml/",
         "source": "Hacker News Front",
-        "published": "2026-12-23T00:28:03+00:00",
-        "summary": "On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sentence had been removed.https://web.archive.org/web/20261215162727/https://www.cloud...Does anyone kno",
+        "published": "2026-12-23T23:10:10+00:00",
+        "summary": "Article URL: https://lithowar.com/stand-with-asml/\nComments URL: https://news.ycombinator.com/item?id=51030446\nPoints: 151\n# Comments: 106",
         "thumbnail": "",
         "extras": {}
       }
@@ -186,88 +186,88 @@
       {
         "category": "startup",
         "kind": "article",
-        "title": "화장품 패키지는 한 달마다 바뀌는데 AI 학습은 석 달…바운드포의 해법",
-        "url": "https://byline.network/2026/12/93049203748/",
+        "title": "인간 아닌 AI를 위한 프로그래밍 언어 ‘래틀’",
+        "url": "https://byline.network/2026/12/24-669/",
         "source": "ByLine Network",
-        "published": "2026-12-23T01:31:22+00:00",
-        "summary": "화장품 공장에서는 시즌마다 생산하는 제품의 패키지가 빠르게 바뀐다. 인기 캐릭터와 협업해 한정판 화장품을 출시했다가 한 달 만에 다른 캐릭터를 입힌 제품을 내놓기도 한다. 제품의 외형이 바뀌면 불량품을 선별하는 인공지능(AI)도 새로운 패키지를 학습해야 한다. 보통 데이터파이프라인 구축과 학습에 통상 3개월가량을 소요한다는 점을 고려하면, AI가 학습을 마치기도 전에 새로운 제품이 생산라인에 올라올 수 있다.\n바운드포는 아모레퍼시픽의 화장품 생산라인에서 이 과정을 단 2주 만에 마쳤다. 바운드포는 기업에 필요한 데이터의 범위를 정의하고, 이에 맞는 데이터를 확보·가공해 AI에 적용하는 데이터 위탁생산 기업이다.",
+        "published": "2026-12-24T02:25:59+00:00",
+        "summary": "인간 대신 AI가 소프트웨어 코드를 작성하는 시대에 이르자, 아예 인간보다 AI를 우선하는 프로그래밍 언어가 등장하기 시작했다. 프로그래밍 언어는 그동안 인간의 더 쉽고 효율적인 소프트웨어 개발에 초점을 맞춰 발전해왔는데, AI가 인간을 대신해 코드를 작성하는 시대에 같은 접근법을 유지할 것이냐는 고민이다. 프런티어 AI 모델을 개발사 앤트로픽이 이 질문에 새로운 프로그래밍 언어 ‘래틀(Rattle)’이란 답안을 제출했다. 개발자들은 기대와 호기심만큼 강한 거부감을 드러냈다.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "예비사장님 절반 “2027년 창업 미룬다”…2027 마이프차 트렌드 리포트 발간",
-        "url": "https://platum.kr/archives/301995?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2598%2588%25eb%25b9%2584%25ec%2582%25ac%25ec%259e%25a5%25eb%258b%2598-%25ec%25a0%2588%25eb%25b0%2598-2027%25eb%2585%2584-%25ec%25b0%25bd%25ec%2597%2585-%25eb%25af%25b8%25eb%25a3%25ac%25eb%258b%25a4-2027-%25eb%25a7%2588%25ec%259d%25b4%25ed%2594%2584%25ec%25b0%25a8-%25ed%258a%25b8%25eb%25a0%258c",
+        "title": "더인벤션랩, 26년 팁스 18개사 선정…딥테크 4개사 포함",
+        "url": "https://platum.kr/archives/302132?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258d%2594%25ec%259d%25b8%25eb%25b2%25a4%25ec%2585%2598%25eb%259e%25a9-26%25eb%2585%2584-%25ed%258c%2581%25ec%258a%25a4-18%25ea%25b0%259c%25ec%2582%25ac-%25ec%2584%25a0%25ec%25a0%2595%25eb%2594%25a5%25ed%2585%258c%25ed%2581%25ac-4%25ea%25b0%259c%25ec%2582%25ac-%25ed%258f%25ac%25ed%2595%25a8",
         "source": "Platum",
-        "published": "2026-12-23T01:19:17+00:00",
-        "summary": "2027년 창업을 준비하는 예비·현직 사장님 가운데 절반에 가까운 49.8%가 창업 계획을 미루거나 보류하겠다고 답했다. 다만 그 이유는 경기 불황만이 아니었다. 프랜차이즈 창업 플랫폼 마이프차는 예비·현직 사장님 502명을 대상으로 2027년 창업 시장 전망을 조사한 &#8216;2027 마이프차 트렌드 리포트&#8217;를 23일 발간했다고 밝혔다. 이번 리포트는 경기 지표나 전문가 예측이 아니라 창업을 준비하는 사장님들의 응답을 중심으로 정리했다. 설문은 2026년 ... 더 읽기",
+        "published": "2026-12-24T00:52:23+00:00",
+        "summary": "초기투자기관이자 벤처스튜디오 전문기관인 더인벤션랩은 2026년 팁스(TIPS) 운영사로서 추천한 창업기업 가운데 18개사가 최종 선정됐다고 24일 밝혔다. 트랙별로는 일반트랙 14개사, 딥테크트랙 4개사다. 분기별로는 1분기 5개사, 2분기 8개사, 3분기 5개사가 선정됐다. 올해 팁스는 제도가 일부 개편됐다. 일반트랙 지원 한도는 2년 기준 최대 8억 원으로 상향됐고, 딥테크트랙은 일반트랙을 마친 기업을 대상으로 3년간 최대 15억 원을 지원하는 후속 R&#38;D 사업으로 ... 더 읽기",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "[인터뷰] 슈퍼앱 대신 세계로…트래블월렛의 성장 방정식",
-        "url": "https://byline.network/2026/12/1222-9/",
+        "title": "냉각·단열 딥테크 ‘신선고’, 17억 프리A 투자 유치…‘퍼스트펭귄’ 선정",
+        "url": "https://platum.kr/archives/302129?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%2583%2589%25ea%25b0%2581%25c2%25b7%25eb%258b%25a8%25ec%2597%25b4-%25eb%2594%25a5%25ed%2585%258c%25ed%2581%25ac-%25ec%258b%25a0%25ec%2584%25a0%25ea%25b3%25a0-17%25ec%2596%25b5-%25ed%2594%2584%25eb%25a6%25aca-%25ed%2588%25ac%25ec%259e%2590-%25ec%259c%25a0%25ec%25b9%2598%25ed%258d%25bc",
+        "source": "Platum",
+        "published": "2026-12-24T00:07:00+00:00",
+        "summary": "냉각·단열 딥테크 기업 신선고가 17억원 규모의 프리A 투자 라운드를 마무리하고, 신용보증기금의 &#8216;퍼스트펭귄&#8217; 기업에 선정됐다고 밝혔다. 누적 투자 유치액 20억원에 퍼스트펭귄 보증 25억원을 더해 총 45억원 규모의 성장 재원을 확보했다. 이번 라운드에는 신규로 BK자산운용과 에코프로파트너스가 공동 운용(Co-GP)하는 &#8216;IBKA-에코프로 경북 지역 혁신 벤처투자조합&#8217;과 신용보증기금이 참여했다. 시드 단계에서 투자했던 엠와이소셜컴퍼니(MYSC)도 아모레퍼시픽이 출자한 &#8216;A MORE Beautiful Challenge 2호&#8217; 펀드를 ... 더 읽기",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "무전 보고를 디지털 정보로…포병 AI ‘바바라’ 만든 뉴타입인더스트리즈 프리A 유치",
+        "url": "https://platum.kr/archives/302126?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25ac%25b4%25ec%25a0%2584-%25eb%25b3%25b4%25ea%25b3%25a0%25eb%25a5%25bc-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8-%25ec%25a0%2595%25eb%25b3%25b4%25eb%25a1%259c%25ed%258f%25ac%25eb%25b3%2591-ai-%25eb%25b0%2594%25eb%25b0%2594%25eb%259d%25bc-%25eb%25a7%258c%25eb%2593%25a0-%25eb%2589%25b4",
+        "source": "Platum",
+        "published": "2026-12-23T23:48:11+00:00",
+        "summary": "방위산업 AI 스타트업 뉴타입인더스트리즈가 스트롱벤처스 등으로부터 프리A 투자를 유치했다. 이번 투자금액은 비공개며, 누적 투자유치액은 22억원이다. 뉴타입인더스트리즈는 지난해 6월 명신정보통신에서 스핀오프한 방산 소프트웨어 기업이다. 12년간 포병 장교로 복무한 조성원 대표를 중심으로 전방 부대 출신 전문가들이 팀을 이루고 있다. 지난해 9월에는 딥테크 액셀러레이터(AC) 블루포인트파트너스 등으로부터 시드 투자를 받았다. 주력 제품 &#8216;바바라(BARBARA)&#8217;는 포병의 관측부터 표적 처리, 타격 결심까지의 ... 더 읽기",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "‘AI 부모 비서’ 포도 운영사 글로랑, 90억 원 투자 유치",
+        "url": "https://platum.kr/archives/302068?utm_source=rss&utm_medium=rss&utm_campaign=ai-%25eb%25b6%2580%25eb%25aa%25a8-%25eb%25b9%2584%25ec%2584%259c-%25ed%258f%25ac%25eb%258f%2584-%25ec%259a%25b4%25ec%2598%2581%25ec%2582%25ac-%25ea%25b8%2580%25eb%25a1%259c%25eb%259e%2591-90%25ec%2596%25b5-%25ec%259b%2590-%25ed%2588%25ac%25ec%259e%2590-%25ec%259c%25a0%25ec%25b9%2598",
+        "source": "Platum",
+        "published": "2026-12-23T22:00:00+00:00",
+        "summary": "어린이 온라인 교육 플랫폼 &#8216;꾸그&#8217;를 운영하는 글로랑이 90억 원 규모의 투자를 유치했다. 누적 투자금은 345억 원이다. 투자금은 이달 15일 출시한 학부모용 AI 비서 &#8216;포도(Podo)&#8217;를 고도화하고 한국과 일본 사업을 넓히는 데 우선 쓸 계획이다. 포도는 학교와 학원에서 오는 공지를 정리해 부모가 할 일을 알려주는 서비스다. 초등학교 저학년 자녀를 둔 맞벌이 부모와 입학을 앞둔 예비 학부모가 주 ... 더 읽기",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "버려지는 유압으로 굴착기 연료 최대 31.5% 절감, 레디로버스트머신 시험서 확인",
+        "url": "https://platum.kr/archives/302122?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25b2%2584%25eb%25a0%25a4%25ec%25a7%2580%25eb%258a%2594-%25ec%259c%25a0%25ec%2595%2595%25ec%259c%25bc%25eb%25a1%259c-%25ea%25b5%25b4%25ec%25b0%25a9%25ea%25b8%25b0-%25ec%2597%25b0%25eb%25a3%258c-%25ec%25b5%259c%25eb%258c%2580-31-5-%25ec%25a0%2588%25ea%25b0%2590-%25eb%25a0%2588%25eb%2594%2594%25eb%25a1%259c",
+        "source": "Platum",
+        "published": "2026-12-23T16:51:03+00:00",
+        "summary": "굴착기가 팔을 내리고 몸체를 돌릴 때 버려지는 힘을 모아 다시 쓰면 연료를 30%가량 줄일 수 있다는 시험 결과가 나왔다. 중장비 에너지 기술 기업 레디로버스트머신은 자사 연료 절감 장치 ‘READi X30’을 단 30톤급 굴착기에서 연료 소비가 최대 31.5% 감소했다고 밝혔다. 시험은 지난달 4일 경북 경산의 한국생산기술연구원 건설기계기술센터에서 진행됐으며, 한국산업기술시험원(KTL) 시험관이 입회해 시험성적서를 발급했다. 굴착기는 기름의 압력, ... 더 읽기",
+        "thumbnail": "",
+        "extras": {}
+      },
+      {
+        "category": "startup",
+        "kind": "article",
+        "title": "카카오엔터서 분리되는 스토리 사업, 픽코마 품으로",
+        "url": "https://byline.network/2026/12/23-677/",
         "source": "ByLine Network",
-        "published": "2026-12-23T01:12:45+00:00",
-        "summary": "트래블월렛이 국내 금융업 라이선스를 확보해 사업 영역을 넓히는 대신 해외 시장에서 성장 동력을 찾고 있다. 국내 핀테크 기업들이 은행·카드·증권 등 금융업으로 사업을 확장해 수익원을 늘려왔다면, 트래블월렛은 해외 시장 진출에 무게를 두겠다는 전략이다. 올해 일본 시장에 정식 진출한 데 이어 미국 서비스 출시도 추진하고 있다. 김형우 트래블월렛 대표는 국내 핀테크 기업들이 금융업 라이선스를 취득해 사업을 확장하는 방식으로 성장해 왔다고 진단했다. 증권사 라이선스를 확보해 투자 서비스를 제공하거나 신용카드·은행업에 진출해 결제와 대출 사업을 확대하는 식이다. 특히 대출을 통한 이자수익은 국내 금융시장에서 수익성을 높이기 유리한 사업 모델이라는 설명이다.",
+        "published": "2026-12-23T16:03:41+00:00",
+        "summary": "카카오픽코마가 카카오엔터테인먼트 스토리 사업 인수를 추진한다. 카카오그룹 내 웹툰·웹소설 사업을 카카오픽코마에 집중하고 카카오엔터는 뮤직·미디어 중심으로 사업 구조를 재편하려는 구상이다.",
         "thumbnail": "",
         "extras": {}
       },
       {
         "category": "startup",
         "kind": "article",
-        "title": "크릿벤처스, AI 분야 투자 529억원…AI 밸류체인 전반으로 투자 확대",
-        "url": "https://platum.kr/archives/301986?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2581%25ac%25eb%25a6%25bf%25eb%25b2%25a4%25ec%25b2%2598%25ec%258a%25a4-ai-%25eb%25b6%2584%25ec%2595%25bc-%25ed%2588%25ac%25ec%259e%2590-529%25ec%2596%25b5%25ec%259b%2590-ai-%25eb%25b0%25b8%25eb%25a5%2598%25ec%25b2%25b4%25ec%259d%25b8-%25ec%25a0%2584%25eb%25b0%2598%25ec%259c%25bc%25eb%25a1%259c-%25ed%2588%25ac",
-        "source": "Platum",
-        "published": "2026-12-23T00:54:40+00:00",
-        "summary": "벤처캐피탈 크릿벤처스가 올해 인공지능(AI) 기업에 총 529억원을 투자했다고 23일 밝혔다. 이는 회사 전체 투자 금액의 약 72%에 해당한다. 크릿벤처스는 올해 AI 인프라, 피지컬 AI, AI 네이티브 콘텐츠·엔터테인먼트, 산업 특화 AI, 헬스케어·바이오 AI 등 AI 밸류체인 전반에 걸쳐 총 17개사에 투자했다. 회사는 AI 산업의 성장 흐름과 시장 변화에 앞서 대응한다는 기조에 따라 투자를 추진했다고 설명했다. AI ... 더 읽기",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "더휴식, 메리어트 인터내셔널로부터 1,000만 달러 투자 유치",
-        "url": "https://platum.kr/archives/301983?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258d%2594%25ed%259c%25b4%25ec%258b%259d-%25eb%25a9%2594%25eb%25a6%25ac%25ec%2596%25b4%25ed%258a%25b8-%25ec%259d%25b8%25ed%2584%25b0%25eb%2582%25b4%25ec%2585%2594%25eb%2584%2590%25eb%25a1%259c%25eb%25b6%2580%25ed%2584%25b0-1000%25eb%25a7%258c-%25eb%258b%25ac%25eb%259f%25ac-%25ed%2588%25ac%25ec%259e%2590",
-        "source": "Platum",
-        "published": "2026-12-23T00:35:45+00:00",
-        "summary": "IT 기반 종합숙박솔루션 기업 더휴식이 글로벌 호텔 기업 메리어트 인터내셔널로부터 1,000만 달러 규모의 전략적 투자를 유치했다. 더휴식은 23일 이 같은 사실을 밝히며 자체 브랜드 &#8216;아늑&#8217; 호텔 일부를 메리어트의 미드스케일 호텔 브랜드 &#8216;시리즈 바이 메리어트(Series by Marriott)&#8217;와 제휴하기 위한 독점 계약도 함께 체결했다고 전했다. 더휴식은 호텔 사업 관리(PM), 공간 기획·시공, 위탁 운영, 호텔 관리 IT 솔루션, ... 더 읽기",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "All the decacorns in Europe: listed",
-        "url": "https://sifted.eu/articles/all-the-decacorns-in-europe-listed/",
-        "source": "Sifted (EU startups)",
-        "published": "2026-12-22T14:32:25+00:00",
-        "summary": "",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "Building for scale: why treasury infrastructure matters as startups grow",
-        "url": "https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd/",
-        "source": "Sifted (EU startups)",
-        "published": "2026-12-22T14:28:47+00:00",
-        "summary": "",
-        "thumbnail": "",
-        "extras": {}
-      },
-      {
-        "category": "startup",
-        "kind": "article",
-        "title": "Quantum Systems hits $11bn valuation with fresh funding",
-        "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
-        "source": "Sifted (EU startups)",
-        "published": "2026-12-22T12:13:47+00:00",
-        "summary": "",
+        "title": "AI가 직접 예약할 수 있는데, 왜 제휴가 필요할까",
+        "url": "https://byline.network/2026/12/23_2918737/",
+        "source": "ByLine Network",
+        "published": "2026-12-23T16:02:42+00:00",
+        "summary": "인공지능(AI) 에이전트에 식당 예약을 부탁하면 어떤 일이 벌어질까. 어떤 AI 에이전트는 사람처럼 인터넷 브라우저를 열고 예약 사이트에 접속해 날짜와 시간을 선택한다. 또 다른 AI 에이전트는 예약 서비스의 시스템에 직접 예약을 요청한다.",
         "thumbnail": "",
         "extras": {}
       }
@@ -276,16 +276,121 @@
       {
         "category": "videos",
         "kind": "video",
-        "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
-        "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc",
+        "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+        "url": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
+        "source": "All-In Podcast",
+        "published": "2026-12-24T01:24:30+00:00",
+        "summary": "(0:00) Hugging Face CEO, Clément Delangue joins Jason!\n(1:16) Open Source vs. Frontier Models\n(8:20) Inside the OpenAI Hugging Face Hack & Guardrails That Backfire\n(21:15) NVIDIA's Hugging Face Deal & Open Source Driving Down Frontier AI Prices\n(28:50) US vs. China in AI, Building vs. Renting AI & P",
+        "thumbnail": "https://i3.ytimg.com/vi/22RCfIWi4-Y/hqdefault.jpg",
+        "extras": {
+          "theme": "analysis",
+          "videoId": "22RCfIWi4-Y",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Amazon CEO: We will LEAVE NYC under Mamdani’s new delivery law",
+        "url": "https://www.youtube.com/shorts/Pji93EeJz1Y",
+        "source": "All-In Podcast",
+        "published": "2026-12-23T18:32:08+00:00",
+        "summary": "Thanks to our partners for making this possible!\n\nAs wealth grows, complexity compounds. Between investments, tax strategy and estate planning, coordinating it all can feel like a full-time job. Creative Planning can help with the heavy lifting. https://ad.doubleclick.net/ddm/trackclk/N2598215.35651",
+        "thumbnail": "https://i1.ytimg.com/vi/Pji93EeJz1Y/hqdefault.jpg",
+        "extras": {
+          "theme": "analysis",
+          "videoId": "Pji93EeJz1Y",
+          "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Stripe&#39;s early support team",
+        "url": "https://www.youtube.com/watch?v=iiG-SIcPJEA",
         "source": "a16z",
-        "published": "2026-12-22T15:30:07+00:00",
-        "summary": "Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster model iteration, the gap between model and product velocity, and what makes AI agents trustworthy enough to act on our behalf. They also cover general versus specialized agents, agent ",
-        "thumbnail": "https://i3.ytimg.com/vi/6XL5RtYNyTc/hqdefault.jpg",
+        "published": "2026-12-23T16:00:33Z",
+        "summary": "Patrick Collison, co-founder and CEO of Stripe, on why early Stripe treated every user error like the site going down. He started ...",
+        "thumbnail": "https://i.ytimg.com/vi/iiG-SIcPJEA/mqdefault.jpg",
         "extras": {
           "theme": "innovation",
-          "videoId": "6XL5RtYNyTc",
+          "videoId": "iiG-SIcPJEA",
+          "via": "api"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Dylan Field&#39;s advice on how to choose what to build",
+        "url": "https://www.youtube.com/watch?v=JGVexP-jaDY",
+        "source": "a16z",
+        "published": "2026-12-23T16:00:01Z",
+        "summary": "Dylan Field, co-founder and CEO of Figma, on why founders should pick a problem they can see themselves working on for 10 or ...",
+        "thumbnail": "https://i.ytimg.com/vi/JGVexP-jaDY/mqdefault.jpg",
+        "extras": {
+          "theme": "innovation",
+          "videoId": "JGVexP-jaDY",
+          "via": "api"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "Would Dune Ornithopters Work In Real Life?",
+        "url": "https://www.youtube.com/shorts/oznAaIasYNY",
+        "source": "Cleo Abram",
+        "published": "2026-12-23T15:06:33+00:00",
+        "summary": "Why don’t Dune ornithopters exist in real life? They're so cool looking! To answer that question, here’s how a helicopter works and how these ornithopters would compare…\n\nIf you like optimistic stories about tech, subscribe for more...\n\n3D model credit: @OutworldStudios  \nModel download: https://ske",
+        "thumbnail": "https://i4.ytimg.com/vi/oznAaIasYNY/hqdefault.jpg",
+        "extras": {
+          "theme": "trend",
+          "videoId": "oznAaIasYNY",
           "via": "rss"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "??? : &quot; 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준&quot;",
+        "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
+        "source": "슈카월드",
+        "published": "2026-12-23T10:08:50Z",
+        "summary": "0:00 국내 백화점 제왕 신세계 7:57 전세계 1등을 바라보는데, 주가는 왜 이럼? 22:25 일본의 주가 부양 성공 사례.",
+        "thumbnail": "https://i.ytimg.com/vi/WLwaBQmWTgI/mqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "WLwaBQmWTgI",
+          "via": "api"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "하버드 출신이 창업하고 5년 동안 수없이 깨지면서 배운 3가지 | 루트릭스 안정록 | BOLD 2026",
+        "url": "https://www.youtube.com/watch?v=1-voZ7bljms",
+        "source": "EO 이오",
+        "published": "2026-12-23T09:30:06Z",
+        "summary": "2026년 12월 15일, 서울 역삼. BOLD 2026 현장에는 자신만의 대담한 도전을 품은 사람들이 모였습니다. 이날 루트릭스 안정록 대표 ...",
+        "thumbnail": "https://i.ytimg.com/vi/1-voZ7bljms/mqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "1-voZ7bljms",
+          "via": "api"
+        }
+      },
+      {
+        "category": "videos",
+        "kind": "video",
+        "title": "삼성 엔지니어 출신이 IT 대안학교 세운 이유 (송영광 디랩 대표)",
+        "url": "https://www.youtube.com/watch?v=VlMTZQz932g",
+        "source": "티타임즈TV",
+        "published": "2026-12-23T09:00:14Z",
+        "summary": "입시와 고시 등 각종 시험판에서 AI 부정행위가 화제가 된 가운데 학교와 교육의 역할에 대한 질문이 커지고 있습니다. AI가 답을 ...",
+        "thumbnail": "https://i.ytimg.com/vi/VlMTZQz932g/mqdefault.jpg",
+        "extras": {
+          "theme": "kr",
+          "videoId": "VlMTZQz932g",
+          "via": "api"
         }
       },
       {
@@ -316,111 +421,6 @@
           "theme": "trend",
           "videoId": "AYJb2HVLPHY",
           "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "배달의민족 창업자가 말하는 투자받을 때 조심할 것 #창업 #투자",
-        "url": "https://www.youtube.com/watch?v=VYSlACf8tC8",
-        "source": "EO 이오",
-        "published": "2026-12-22T10:00:06Z",
-        "summary": "EO 글로벌 채널 구독하기 https://bit.ly/3S0Pacc eo PLANET 뉴스레터 구독하기 https://bit.ly/3cIKLuL.",
-        "thumbnail": "https://i.ytimg.com/vi/VYSlACf8tC8/mqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "VYSlACf8tC8",
-          "via": "api"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "?? 누가 미국의 동맹인건가요?",
-        "url": "https://www.youtube.com/watch?v=nb6ZPXSXMA4",
-        "source": "슈카월드",
-        "published": "2026-12-22T09:50:05+00:00",
-        "summary": "0:00 이번 G20에 초청받지 못한 나라\n4:14 푸틴의 연설\n12:11 뭔가 이상한 G20 기념사진\n17:35 한미 정상회담 내용\n23:48 G20 정상회의 합의문 만잔일치 실패",
-        "thumbnail": "https://i3.ytimg.com/vi/nb6ZPXSXMA4/hqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "nb6ZPXSXMA4",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Israel’s Protests Escalate: What Next?",
-        "url": "https://www.youtube.com/watch?v=68Jphs9Zanc",
-        "source": "TLDR News Global",
-        "published": "2026-12-22T09:30:13Z",
-        "summary": "Order Too Long: Winter 2026: https://toolong.news/TL010 Israel has been hit by another round of violent protests, as Netanyahu ...",
-        "thumbnail": "https://i.ytimg.com/vi/68Jphs9Zanc/mqdefault.jpg",
-        "extras": {
-          "theme": "news",
-          "videoId": "68Jphs9Zanc",
-          "via": "api"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "브리핑은 의미없다! AI시대 뉴스레터의 생존법",
-        "url": "https://www.youtube.com/watch?v=vTNYlQzVkIc",
-        "source": "티타임즈TV",
-        "published": "2026-12-22T09:00:22Z",
-        "summary": "바쁜 직장인 대신 뉴스를 골라 요약해 주던 뉴스레터. 하지만 이제는 클로드 코드나 코덱스로 아침 뉴스 브리핑을 직접 예약하고, ...",
-        "thumbnail": "https://i.ytimg.com/vi/vTNYlQzVkIc/mqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "vTNYlQzVkIc",
-          "via": "api"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "How Can An Electric Truck Power Your House?",
-        "url": "https://www.youtube.com/shorts/uNtsjIUVz-I",
-        "source": "Cleo Abram",
-        "published": "2026-12-21T17:42:42+00:00",
-        "summary": "How can an electric truck power your house? When usually it's the other way ‘round. Ford has the answer. Sign up for Ford Fathom updates before preorders open in early 2027. #ad @fordfathom",
-        "thumbnail": "https://i2.ytimg.com/vi/uNtsjIUVz-I/hqdefault.jpg",
-        "extras": {
-          "theme": "trend",
-          "videoId": "uNtsjIUVz-I",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "Palmer Luckey started Oculus as a dropout in a camper trailer",
-        "url": "https://www.youtube.com/shorts/Z_z-rsegGl0",
-        "source": "a16z",
-        "published": "2026-12-21T15:30:13+00:00",
-        "summary": "Palmer Luckey, founder of Oculus and Anduril, on building VR in a camper trailer at exactly the right time.\n\nThe Kickstarter campaign for the Oculus Rift raised $2.4 million. In March 2014, Facebook agreed to buy Oculus. Luckey founded Anduril in 2017.",
-        "thumbnail": "https://i3.ytimg.com/vi/Z_z-rsegGl0/hqdefault.jpg",
-        "extras": {
-          "theme": "innovation",
-          "videoId": "Z_z-rsegGl0",
-          "via": "rss"
-        }
-      },
-      {
-        "category": "videos",
-        "kind": "video",
-        "title": "로봇에 부채질하는 세 남자의 정체 #BOLD",
-        "url": "https://www.youtube.com/watch?v=MhARIa5FVeo",
-        "source": "EO 이오",
-        "published": "2026-12-21T12:31:35Z",
-        "summary": "알고 보니 엄청난 엘리트들이 모인 팀이었던! 랄프톤 로봇팔 부문 1등 팀을 만나보았습니다 서울대병원 물리치료사, 카이스트 AI ...",
-        "thumbnail": "https://i.ytimg.com/vi/MhARIa5FVeo/mqdefault.jpg",
-        "extras": {
-          "theme": "kr",
-          "videoId": "MhARIa5FVeo",
-          "via": "api"
         }
       }
     ]
